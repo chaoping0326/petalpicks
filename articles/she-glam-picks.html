@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHEGLAM: Choose the Finish First, Then the Shade | Petal Picks</title>
+    <meta name="description" content="A finish-first way through SHEGLAM: two blur primers, two powders, three lip textures and the shades that suit them, with prices read from the page.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --bg:#FFF6F9; --card:#fff; --ink:#3D2E44; --ink-soft:#6E5C72; --rose:#F27FB0; --rose-soft:#FFDCEA; --lav:#B49BE6; --lav-soft:#ECE6FF; --mint-soft:#DFF6EE; --peach-soft:#FFE9DC; --shadow:0 18px 40px rgba(186,140,180,.18); --t:all .3s cubic-bezier(.2,.8,.2,1); }
+        body { font-family:'Nunito',sans-serif; background:var(--bg); color:var(--ink); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Fredoka',sans-serif; font-weight:600; line-height:1.15; }
+        .container { max-width:1060px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:99; padding:14px 0; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; background:rgba(255,255,255,.78); backdrop-filter:blur(14px); border-radius:999px; padding:10px 12px 10px 24px; box-shadow:var(--shadow); }
+        .logo { font-family:'Fredoka',sans-serif; font-size:22px; font-weight:700; text-decoration:none; color:var(--ink); }
+        .logo span { color:var(--rose); }
+        .nav-links a { text-decoration:none; font-weight:700; font-size:14.5px; color:var(--ink-soft); padding:9px 16px; border-radius:999px; transition:var(--t); }
+        .nav-links a:hover { background:var(--rose-soft); color:var(--ink); }
+        .article { max-width:760px; margin:44px auto 0; }
+        .chip { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:13px; padding:7px 16px; border-radius:999px; background:var(--rose-soft); color:#b04d7c; margin-bottom:18px; }
+        .article h1 { font-size:44px; margin-bottom:24px; }
+        .article p { font-size:17px; color:var(--ink-soft); margin-bottom:20px; }
+        .article h2 { font-size:27px; margin:38px 0 14px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:9px; font-size:16px; }
+        .note { background:var(--lav-soft); border-radius:24px; padding:22px 26px; margin:28px 0; }
+        .note h4 { font-size:16px; margin-bottom:8px; color:#6a4db8; }
+        .note p { margin:0; font-size:15.5px; }
+        table { width:100%; border-collapse:separate; border-spacing:0; margin:26px 0; background:#fff; border-radius:20px; overflow:hidden; box-shadow:var(--shadow); }
+        th,td { padding:13px 16px; text-align:left; font-size:15px; }
+        th { background:var(--lav-soft); font-family:'Fredoka',sans-serif; font-weight:600; color:#5f45a0; }
+        td { border-top:1px solid #F1E9F3; }
+        .verdict { background:linear-gradient(135deg,#FFE3EF,#E9E2FF); border-radius:28px; padding:30px 32px; margin:34px 0; text-align:center; }
+        .verdict h4 { font-family:'Fredoka',sans-serif; font-size:14px; letter-spacing:1px; text-transform:uppercase; color:#7a5cc4; margin-bottom:6px; }
+        .verdict .n { font-family:'Fredoka',sans-serif; font-size:48px; font-weight:700; color:var(--rose); }
+        .verdict p { margin:12px 0 0; font-size:16px; color:var(--ink); }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin:34px 0; }
+        .pros,.cons { border-radius:26px; padding:26px; }
+        .pros { background:var(--mint-soft); }
+        .cons { background:var(--peach-soft); }
+        .pros h3,.cons h3 { font-size:18px; margin-bottom:14px; }
+        .pros h3 { color:#2e7d63; } .cons h3 { color:#c26a3c; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:8px; }
+        .cta { background:#fff; border-radius:30px; padding:40px 32px; margin:44px 0; text-align:center; box-shadow:var(--shadow); }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--ink-soft); font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:16px; text-decoration:none; padding:16px 36px; border-radius:999px; background:var(--rose); color:#fff; box-shadow:0 12px 26px rgba(242,127,176,.4); transition:var(--t); }
+        .btn:hover { transform:translateY(-3px); }
+        .related { margin-top:52px; }
+        .related h2 { font-size:22px; margin-bottom:18px; }
+        .related a { display:block; background:#fff; border-radius:18px; padding:16px 22px; margin-bottom:12px; text-decoration:none; font-family:'Fredoka',sans-serif; font-weight:600; color:var(--ink); box-shadow:var(--shadow); transition:var(--t); }
+        .related a:hover { transform:translateX(5px); color:var(--rose); }
+        footer { padding:52px 0 30px; margin-top:20px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:30px; }
+        .foot-col h4 { font-size:16px; margin-bottom:14px; }
+        .foot-col p,.foot-col a { color:var(--ink-soft); font-size:14.5px; }
+        .foot-col a { display:block; text-decoration:none; margin-bottom:9px; transition:var(--t); }
+        .foot-col a:hover { color:var(--rose); }
+        .copyright { text-align:center; color:var(--ink-soft); font-size:13px; padding-top:20px; border-top:1px solid rgba(180,155,230,.25); }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Petal<span>&picks</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="chip">Beauty</span>
+    <h1>SHEGLAM: Choose the Finish First, Then the Shade</h1>
+        <p>The SHEGLAM shelf is organised by product type, which is the wrong order for anyone buying it. The whole list runs from $4.49 to $12.39, so almost nothing here is an expensive mistake — which is exactly why people make several. The question that decides whether a product gets used is not which category it sits in. It is what you want the face to look like at the end of the day.</p>
+        <h2>Finish Is the Decision; Shade Is the Setting</h2>
+        <p>Matte, blur, glow. Pick one and the list collapses. A matte finish hides texture but photographs flat under flash. A blur finish softens without deadening the skin. A glow finish moves light and shows every bit of texture underneath it. Most disappointing beauty buys are a finish mismatch rather than a shade mismatch: the buyer wanted blur and bought glow, or wanted glow and bought a mattifying powder because the powder was cheaper.</p>
+        <p>Once the finish is settled, the shade is a smaller decision than it looks. SHEGLAM puts the shade in the product title — Powdered Sugar, Pinky Promise, Lilac Luster, Guava Glow, Taro, Eros — so you are reading it on the label instead of hunting a separate chart. Read the name, look at the swatch, then decide. What the name cannot tell you is how the shade reads on your skin, and no page can.</p>
+        <h2>Two Primers, Two Different Faces</h2>
+        <p><strong>Camera On Smooth & Blur Primer</strong> is $8.09. <strong>Good Grip Ultra-Blur Primer</strong> is $12.39. The names describe the job: one is a smoothing blur, the other is a grip-and-blur that is meant to keep makeup in place longer. If your base slides by mid-afternoon, the $12.39 primer is doing the work you are currently missing. If the problem is texture and visible pores rather than wear time, the cheaper one covers it and the difference stays in your pocket.</p>
+        <p>Do not buy both on a first order. They solve overlapping problems, and layering two blur primers is a reliable way to make base makeup pill. Choose the problem you actually have, not the list of benefits.</p>
+        <h2>The Base Rests on Powder, and There Are Two Formats</h2>
+        <p>Powder is where a finish is either protected or ruined. <strong>Camera On Blurring Setting Powder Balm</strong> at $12.39 is the pressed, balm-textured option, and <strong>Insta-Ready Face & Under Eye Setting Powder Duo</strong> in Taro at $7.99 splits the job in two, with a smaller side for under the eye. If you set the whole face, the balm is the simpler buy. If the only place you powder is under the eye and down the t-zone, the duo is the one that matches how you actually work.</p>
+        <table>
+            <thead><tr><th>What you want</th><th>Which product</th><th>Price on the page</th><th>When it is the wrong buy</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Texture softened and makeup held in place</td><td>Good Grip Ultra-Blur Primer</td><td>$12.39</td><td>If your base already lasts a full day</td></tr>
+            <tr>
+            <td>Pores blurred at the lowest price</td><td>Camera On Smooth & Blur Primer</td><td>$8.09</td><td>If makeup slides by mid-afternoon</td></tr>
+            <tr>
+            <td>A base that stops shining</td><td>Matte Fresh Setting Spray</td><td>$5.69</td><td>If the finish you want is glow</td></tr>
+            <tr>
+            <td>Powder without a cakey edge</td><td>Camera On Blurring Setting Powder Balm</td><td>$12.39</td><td>If you already own a loose powder you like</td></tr>
+            <tr>
+            <td>Under-eye set and t-zone set</td><td>Insta-Ready Face & Under Eye Setting Powder Duo, Taro</td><td>$7.99</td><td>If you powder the whole face evenly</td></tr>
+            <tr>
+            <td>Highlight that reads as skin</td><td>Glowchi Bouncy Highlighter, Powdered Sugar</td><td>$6.99</td><td>If you want a wet-look shine</td></tr>
+            <tr>
+            <td>Glow on shoulders and collarbone</td><td>Sunlit Silk Highlighting Body Oil, Eros</td><td>$6.99</td><td>On the face</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/2209KpPefrK3KsbnWTF_atY_bhTbNi5chh3L3_aSDCDV3RKuYbXjtHGCBU1ZLsXtJvUS2Y8rmJm98YjEIugaEFjPHTlgICElWClQlnWBSiDKQ_c_c?url=https%3A%2F%2Fwww.sheglam.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop SHEGLAM</a>.</p>
+        <p>The right-hand column is where most of the money is lost. Every product in the table is under $13, so the cost of a wrong finish is not the price — it is the six months it sits in a drawer while you buy the right thing anyway.</p>
+        <h2>Lips: Three Textures, Three Jobs</h2>
+        <p>The lip side is organised by texture, and texture decides wear. <strong>Hydra Jelly Pocket Lip Jam</strong> in Guava Glow is $4.49 — a sheer jelly, comfortable, and gone after a coffee. <strong>Crystal Jelly Glaze Stick</strong> in Lilac Luster is $7.99 — a glaze stick with more colour and more shine, still not a long-wear formula. <strong>Fall In Line Peel Off Lip Liner Stain</strong> in Pinky Promise is $4.69 — a stain, which is the one that survives a meal and also the one that is hardest to correct if the shade is wrong.</p>
+        <p>So the order is simple. If you want colour that stays, buy the stain and accept that it sets. If you want comfort and shine, buy the jelly and accept that it moves. Buying both in order to layer them is a two-step routine most people perform once, on a Saturday, and then abandon.</p>
+        <h2>Eyes: One Black Liner Is Enough</h2>
+        <p><strong>Glide Control Liquid Eyeliner</strong> in Matte Black is $6.99 and <strong>Pro Precision Waterproof Liquid Eyeliner</strong> in Black is $5.69. The waterproof one is both cheaper and more forgiving on a hot day; the matte one is the better pick if you draw a soft line and want it to read like shadow rather than ink. <strong>Lashlighter Up & Out Mascara</strong> at $10.69 is the most expensive single item in this guide, and the one where the brush shape, not the shade, is the decision.</p>
+        <h2>The Cheap Items That Earn Their Place</h2>
+        <p>Under $8 is where the range is strongest, because a mistake costs less than lunch. The setting spray at $5.69, the jelly lip jam at $4.49 and the highlighter at $6.99 are all things you will finish rather than abandon. The body oil at $6.99 is a genuinely different product from a face highlighter — it belongs on shoulders and collarbone, not on the face — so it earns a place if you wear straps or open necks, and does not replace the highlighter.</p>
+        <h2>What to Skip, and Why</h2>
+        <ul>
+            <li>Two blur primers in one order. They overlap, and layering them pills.</li>
+            <li>A peel-off lip stain as your first lip product. It sets, and correction is not easy.</li>
+            <li>A powder balm bought before you know whether you prefer pressed or loose. The format is the decision.</li>
+            <li>A face highlighter and a body oil in the same haul. One is for the face, the other for the shoulders.</li>
+            <li>A shade chosen from a name alone. Pinky Promise and Guava Glow are not the same pink.</li>
+            <li>A full routine at once. Buy the base, use it for a week, then fill the gap you actually found.</li>
+        </ul>
+        <blockquote><p>A $4.49 lip jam tells you more about what you like than a full set does — as long as you buy it to test a texture rather than to fill a shelf.</p></blockquote>
+        <h2>The Order That Works</h2>
+        <p>Primer, then one powder in the format you will really use, then one lip in the texture you will really wear. Eyes and extras come after, once you know what the base does on your face at four in the afternoon. Prices, shipping and availability are tailored to your location, as the site itself says, and sale prices move, so the figure that counts is the one on the product page the day you order.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/2209KpPefrK3KsbnWTF_atY_bhTbNi5chh3L3_aSDCDV3RKuYbXjtHGCBU1ZLsXtJvUS2Y8rmJm98YjEIugaEFjPHTlgICElWClQlnWBSiDKQ_c_c?url=https%3A%2F%2Fwww.sheglam.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop SHEGLAM</a></p>
+        </div>
+        <p>Finish first, shade second, price last. Those three decisions carry the whole SHEGLAM range, and none of them requires a full cart to get right.</p>
+        <p style="font-size:13px;color:#888;">SHEGLAM 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/2209KpPefrK3KsbnWTF_atY_bhTbNi5chh3L3_aSDCDV3RKuYbXjtHGCBU1ZLsXtJvUS2Y8rmJm98YjEIugaEFjPHTlgICElWClQlnWBSiDKQ_c_c?url=https%3A%2F%2Fwww.sheglam.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Petal Picks</h4>
+                <p>Gentle, independent reviews for beauty, style, home and wellness. Made for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Beauty &amp; Skin</a>
+                <a href="../index.html#cats-sec">Style &amp; Wardrobe</a>
+                <a href="../index.html#cats-sec">Home &amp; Comfort</a>
+                <a href="../index.html#cats-sec">Wellness &amp; Move</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Petal Picks. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

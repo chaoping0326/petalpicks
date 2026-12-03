@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XSuit: How a Stretch Suit Should Fit, and Where to Wear It | Petal Picks</title>
+    <meta name="description" content="A stretch suit fits differently: check shoulders, sleeve and trouser break, test movement, and match one suit to office, wedding and travel.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --bg:#FFF6F9; --card:#fff; --ink:#3D2E44; --ink-soft:#6E5C72; --rose:#F27FB0; --rose-soft:#FFDCEA; --lav:#B49BE6; --lav-soft:#ECE6FF; --mint-soft:#DFF6EE; --peach-soft:#FFE9DC; --shadow:0 18px 40px rgba(186,140,180,.18); --t:all .3s cubic-bezier(.2,.8,.2,1); }
+        body { font-family:'Nunito',sans-serif; background:var(--bg); color:var(--ink); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Fredoka',sans-serif; font-weight:600; line-height:1.15; }
+        .container { max-width:1060px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:99; padding:14px 0; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; background:rgba(255,255,255,.78); backdrop-filter:blur(14px); border-radius:999px; padding:10px 12px 10px 24px; box-shadow:var(--shadow); }
+        .logo { font-family:'Fredoka',sans-serif; font-size:22px; font-weight:700; text-decoration:none; color:var(--ink); }
+        .logo span { color:var(--rose); }
+        .nav-links a { text-decoration:none; font-weight:700; font-size:14.5px; color:var(--ink-soft); padding:9px 16px; border-radius:999px; transition:var(--t); }
+        .nav-links a:hover { background:var(--rose-soft); color:var(--ink); }
+        .article { max-width:760px; margin:44px auto 0; }
+        .chip { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:13px; padding:7px 16px; border-radius:999px; background:var(--rose-soft); color:#b04d7c; margin-bottom:18px; }
+        .article h1 { font-size:44px; margin-bottom:24px; }
+        .article p { font-size:17px; color:var(--ink-soft); margin-bottom:20px; }
+        .article h2 { font-size:27px; margin:38px 0 14px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:9px; font-size:16px; }
+        .note { background:var(--lav-soft); border-radius:24px; padding:22px 26px; margin:28px 0; }
+        .note h4 { font-size:16px; margin-bottom:8px; color:#6a4db8; }
+        .note p { margin:0; font-size:15.5px; }
+        table { width:100%; border-collapse:separate; border-spacing:0; margin:26px 0; background:#fff; border-radius:20px; overflow:hidden; box-shadow:var(--shadow); }
+        th,td { padding:13px 16px; text-align:left; font-size:15px; }
+        th { background:var(--lav-soft); font-family:'Fredoka',sans-serif; font-weight:600; color:#5f45a0; }
+        td { border-top:1px solid #F1E9F3; }
+        .verdict { background:linear-gradient(135deg,#FFE3EF,#E9E2FF); border-radius:28px; padding:30px 32px; margin:34px 0; text-align:center; }
+        .verdict h4 { font-family:'Fredoka',sans-serif; font-size:14px; letter-spacing:1px; text-transform:uppercase; color:#7a5cc4; margin-bottom:6px; }
+        .verdict .n { font-family:'Fredoka',sans-serif; font-size:48px; font-weight:700; color:var(--rose); }
+        .verdict p { margin:12px 0 0; font-size:16px; color:var(--ink); }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin:34px 0; }
+        .pros,.cons { border-radius:26px; padding:26px; }
+        .pros { background:var(--mint-soft); }
+        .cons { background:var(--peach-soft); }
+        .pros h3,.cons h3 { font-size:18px; margin-bottom:14px; }
+        .pros h3 { color:#2e7d63; } .cons h3 { color:#c26a3c; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:8px; }
+        .cta { background:#fff; border-radius:30px; padding:40px 32px; margin:44px 0; text-align:center; box-shadow:var(--shadow); }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--ink-soft); font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:16px; text-decoration:none; padding:16px 36px; border-radius:999px; background:var(--rose); color:#fff; box-shadow:0 12px 26px rgba(242,127,176,.4); transition:var(--t); }
+        .btn:hover { transform:translateY(-3px); }
+        .related { margin-top:52px; }
+        .related h2 { font-size:22px; margin-bottom:18px; }
+        .related a { display:block; background:#fff; border-radius:18px; padding:16px 22px; margin-bottom:12px; text-decoration:none; font-family:'Fredoka',sans-serif; font-weight:600; color:var(--ink); box-shadow:var(--shadow); transition:var(--t); }
+        .related a:hover { transform:translateX(5px); color:var(--rose); }
+        footer { padding:52px 0 30px; margin-top:20px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:30px; }
+        .foot-col h4 { font-size:16px; margin-bottom:14px; }
+        .foot-col p,.foot-col a { color:var(--ink-soft); font-size:14.5px; }
+        .foot-col a { display:block; text-decoration:none; margin-bottom:9px; transition:var(--t); }
+        .foot-col a:hover { color:var(--rose); }
+        .copyright { text-align:center; color:var(--ink-soft); font-size:13px; padding-top:20px; border-top:1px solid rgba(180,155,230,.25); }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Petal<span>&picks</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="chip">Tailoring</span>
+    <h1>XSuit: How a Stretch Suit Should Fit, and Where to Wear It</h1>
+        <p>Most suit advice is written for cloth that does not move. Stretch changes the arithmetic: the jacket can sit closer to the body, the trousers can be cut leaner, and the fabric gives where a worsted wool would pull. What stretch does not change is the <strong>shoulder</strong>. If the seam sits past the bone or the collar lifts off the neck, no amount of give will fix it — the suit will look tight rather than fitted, and you will feel it every time you raise an arm.</p>
+        <h2>Stretch Changes the Fit Conversation</h2>
+        <p>The xSuit Difference, as the store frames it, is a suit that behaves like clothing rather than like armour. That promise is worth testing at three points before you look at anything else, because a stretch suit that fits badly is worse than a stiff one that fits: it clings in the wrong places and reads as undersized. The cut is usually closer through the chest and the thigh, so your normal size may feel tighter than expected in the mirror while being correct in the shoulders. Judge the suit standing still first, then in motion; if the two verdicts disagree, believe the moving one.</p>
+        <h2>The Three Points That Decide the Fit</h2>
+        <p>Everything else can be altered. These three decide whether the suit is worth altering at all.</p>
+        <table>
+            <thead><tr><th>Point</th><th>What good looks like</th><th>What to fix</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Shoulder seam</td><td>Sits at the edge of the bone, no divot under the pad</td><td>Size up — shoulders cannot be let out</td></tr>
+            <tr>
+            <td>Chest and button</td><td>Jacket closes with no pull at the button, lapels flat</td><td>Take in the waist, not the chest</td></tr>
+            <tr>
+            <td>Sleeve</td><td>Half an inch of shirt cuff shows when the arm hangs</td><td>Shorten from the cuff, keep the buttons</td></tr>
+            <tr>
+            <td>Trouser break</td><td>One soft break, no pooling on the shoe</td><td>Hem to the shoes you will actually wear</td></tr>
+            <tr>
+            <td>Seat and thigh</td><td>Fabric clears the thigh when you sit</td><td>Check the rise before you hem anything</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/a7241ZCbVbScu_buzQs_aiHMygDOtE_aSVGS95rPNO_a_aCFn1JfXAmhXH60ZgLDg7YIQkffKLdLMRA_a7ssj_a7LZBFm2uW3PE2CSQYKoJ_bCIfAw_c_c?url=https%3A%2F%2Fxsuit.com" target="_blank" rel="sponsored nofollow noopener">Shop XSuit</a>.</p>
+        <p>Take your measurements twice, once in the morning and once at the end of the day, and write them down; the number you remember is usually the flattering one. If you fall between sizes, choose by the shoulder and let a tailor take the waist, because a jacket that is tight in the shoulder cannot be saved by any alteration, while a waist that is an inch too wide is a twenty-minute job. Ask what the shop charges for alterations before you order, and whether the hem can be done after the return window closes — it usually can, and that is the right order of operations.</p>
+        <h2>The Movement Test</h2>
+        <p>Wear the suit with the shirt and shoes you plan to use, then do the four things you will actually do: sit down, cross a leg, reach forward for a glass, and lift both arms as if you were dancing. A stretch suit should pass all four without the jacket riding up at the back or the trousers tugging at the knee. Check the lining too — a jacket that moves well but has a tight armhole will still pull across the shoulder blades. If it fails the seated test, it will fail at dinner, and dinner lasts longer than the fitting.</p>
+        <h2>One Suit, Four Occasions</h2>
+        <p>The store presents the range under Wear It For Any Occasion, and the claim is only true if you buy the plain version. Office: a suit that has to survive a full day at a desk needs a cloth that resists creasing and a jacket you can take off without the shirt looking slept in. Wedding: the same suit works if the shoes and shirt are upgraded, because guests read the accessories before the cloth. Travel: stretch earns its keep on a plane, but only if the trousers recover after hours of sitting — test that before you pack. Dinner: a darker suit does the evening work, and the jacket worn over a plain shirt is the whole outfit. Four occasions, one suit, provided the colour is quiet and the fit is right.</p>
+        <h2>What to Buy First</h2>
+        <p>If you are building around one suit, the order matters more than the discount:</p>
+        <ul>
+            <li>The jacket that fits your shoulders, even if the waist needs work.</li>
+            <li>Trousers hemmed for the shoes you own, not the ones in the photograph.</li>
+            <li>One plain cloth before any pattern, because plain survives every occasion.</li>
+            <li>Shoes before a second suit: the Shoes category exists for a reason.</li>
+            <li>A second shirt before a second jacket.</li>
+        </ul>
+        <h2>Shipping, Warranty and the Sale</h2>
+        <p>The practical case for ordering online here is the return terms: free US shipping and returns, with the asterisk the site attaches, plus a one-year warranty. That combination turns the fit question into something you can answer at home, with your own shoes and in your own light, rather than in a fitting room. Use it: order the size you measured, try it for an hour indoors, and send back what fails without wearing it outside. The Black Friday window advertises up to 60% off, which is the moment to buy the second suit rather than the first — sale stock moves fast and sizes go first. The 70,000+ men the site cites is a marketing number, not a fit guarantee; your own shoulder measurement is the only data that transfers.</p>
+        <p>The sale is where most people buy their second suit and their first mistake. Up to 60% off is real money, but the sizes that remain are the ones nobody wanted, and a bargain in the wrong shoulder is still the wrong shoulder. Buy the plain suit at full price if you must, then use the sale for the second suit or for the shoes, where fit is more forgiving and the discount is worth more than the size risk.</p>
+        <blockquote><p>A suit fits when you forget you are wearing it. Stretch helps you forget — but only if the shoulders were right to begin with.</p></blockquote>
+        <h2>The Short Version</h2>
+        <p>Fit the shoulders, then the chest, then the sleeve; hem the trousers to your shoes; test sitting down before you decide. Buy the <strong>plain suit</strong> first, add the second one in the sale, and let the one-year warranty and the return window carry the risk. Stretch is a comfort feature, not a substitute for tailoring.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/a7241ZCbVbScu_buzQs_aiHMygDOtE_aSVGS95rPNO_a_aCFn1JfXAmhXH60ZgLDg7YIQkffKLdLMRA_a7ssj_a7LZBFm2uW3PE2CSQYKoJ_bCIfAw_c_c?url=https%3A%2F%2Fxsuit.com" target="_blank" rel="sponsored nofollow noopener">Shop XSuit</a></p>
+        </div>
+        <p>Prices and stock change through the season; confirm the current listing before you order.</p>
+        <p style="font-size:13px;color:#888;">XSuit 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/a7241ZCbVbScu_buzQs_aiHMygDOtE_aSVGS95rPNO_a_aCFn1JfXAmhXH60ZgLDg7YIQkffKLdLMRA_a7ssj_a7LZBFm2uW3PE2CSQYKoJ_bCIfAw_c_c?url=https%3A%2F%2Fxsuit.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Petal Picks</h4>
+                <p>Gentle, independent reviews for beauty, style, home and wellness. Made for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Beauty &amp; Skin</a>
+                <a href="../index.html#cats-sec">Style &amp; Wardrobe</a>
+                <a href="../index.html#cats-sec">Home &amp; Comfort</a>
+                <a href="../index.html#cats-sec">Wellness &amp; Move</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Petal Picks. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

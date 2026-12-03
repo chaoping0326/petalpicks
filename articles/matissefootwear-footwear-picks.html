@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matisse Footwear: four labels, four price levels, one shop | Petal Picks</title>
+    <meta name="description" content="Boots from $215 to $300, daily shoes under $100, accessories at $85: how the Matisse, Beach, Coconuts and Lenore labels divide the shop, and what to buy first.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --bg:#FFF6F9; --card:#fff; --ink:#3D2E44; --ink-soft:#6E5C72; --rose:#F27FB0; --rose-soft:#FFDCEA; --lav:#B49BE6; --lav-soft:#ECE6FF; --mint-soft:#DFF6EE; --peach-soft:#FFE9DC; --shadow:0 18px 40px rgba(186,140,180,.18); --t:all .3s cubic-bezier(.2,.8,.2,1); }
+        body { font-family:'Nunito',sans-serif; background:var(--bg); color:var(--ink); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Fredoka',sans-serif; font-weight:600; line-height:1.15; }
+        .container { max-width:1060px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:99; padding:14px 0; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; background:rgba(255,255,255,.78); backdrop-filter:blur(14px); border-radius:999px; padding:10px 12px 10px 24px; box-shadow:var(--shadow); }
+        .logo { font-family:'Fredoka',sans-serif; font-size:22px; font-weight:700; text-decoration:none; color:var(--ink); }
+        .logo span { color:var(--rose); }
+        .nav-links a { text-decoration:none; font-weight:700; font-size:14.5px; color:var(--ink-soft); padding:9px 16px; border-radius:999px; transition:var(--t); }
+        .nav-links a:hover { background:var(--rose-soft); color:var(--ink); }
+        .article { max-width:760px; margin:44px auto 0; }
+        .chip { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:13px; padding:7px 16px; border-radius:999px; background:var(--rose-soft); color:#b04d7c; margin-bottom:18px; }
+        .article h1 { font-size:44px; margin-bottom:24px; }
+        .article p { font-size:17px; color:var(--ink-soft); margin-bottom:20px; }
+        .article h2 { font-size:27px; margin:38px 0 14px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:9px; font-size:16px; }
+        .note { background:var(--lav-soft); border-radius:24px; padding:22px 26px; margin:28px 0; }
+        .note h4 { font-size:16px; margin-bottom:8px; color:#6a4db8; }
+        .note p { margin:0; font-size:15.5px; }
+        table { width:100%; border-collapse:separate; border-spacing:0; margin:26px 0; background:#fff; border-radius:20px; overflow:hidden; box-shadow:var(--shadow); }
+        th,td { padding:13px 16px; text-align:left; font-size:15px; }
+        th { background:var(--lav-soft); font-family:'Fredoka',sans-serif; font-weight:600; color:#5f45a0; }
+        td { border-top:1px solid #F1E9F3; }
+        .verdict { background:linear-gradient(135deg,#FFE3EF,#E9E2FF); border-radius:28px; padding:30px 32px; margin:34px 0; text-align:center; }
+        .verdict h4 { font-family:'Fredoka',sans-serif; font-size:14px; letter-spacing:1px; text-transform:uppercase; color:#7a5cc4; margin-bottom:6px; }
+        .verdict .n { font-family:'Fredoka',sans-serif; font-size:48px; font-weight:700; color:var(--rose); }
+        .verdict p { margin:12px 0 0; font-size:16px; color:var(--ink); }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin:34px 0; }
+        .pros,.cons { border-radius:26px; padding:26px; }
+        .pros { background:var(--mint-soft); }
+        .cons { background:var(--peach-soft); }
+        .pros h3,.cons h3 { font-size:18px; margin-bottom:14px; }
+        .pros h3 { color:#2e7d63; } .cons h3 { color:#c26a3c; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:8px; }
+        .cta { background:#fff; border-radius:30px; padding:40px 32px; margin:44px 0; text-align:center; box-shadow:var(--shadow); }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--ink-soft); font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:16px; text-decoration:none; padding:16px 36px; border-radius:999px; background:var(--rose); color:#fff; box-shadow:0 12px 26px rgba(242,127,176,.4); transition:var(--t); }
+        .btn:hover { transform:translateY(-3px); }
+        .related { margin-top:52px; }
+        .related h2 { font-size:22px; margin-bottom:18px; }
+        .related a { display:block; background:#fff; border-radius:18px; padding:16px 22px; margin-bottom:12px; text-decoration:none; font-family:'Fredoka',sans-serif; font-weight:600; color:var(--ink); box-shadow:var(--shadow); transition:var(--t); }
+        .related a:hover { transform:translateX(5px); color:var(--rose); }
+        footer { padding:52px 0 30px; margin-top:20px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:30px; }
+        .foot-col h4 { font-size:16px; margin-bottom:14px; }
+        .foot-col p,.foot-col a { color:var(--ink-soft); font-size:14.5px; }
+        .foot-col a { display:block; text-decoration:none; margin-bottom:9px; transition:var(--t); }
+        .foot-col a:hover { color:var(--rose); }
+        .copyright { text-align:center; color:var(--ink-soft); font-size:13px; padding-top:20px; border-top:1px solid rgba(180,155,230,.25); }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Petal<span>&picks</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="chip">Footwear</span>
+    <h1>Matisse Footwear: four labels, four price levels, one shop</h1>
+        <p>A footwear site that sells $300 knee-high boots and $65 mules has a sorting problem, and the shopper inherits it. Matisse Footwear, at matissefootwear.com, solves the problem with labels rather than with filters: the same shop carries <strong>Matisse</strong>, <strong>Beach</strong>, <strong>Coconuts</strong> and <strong>Lenore</strong>, and the label tells you the price level before you look at the price. Once you notice that, the catalogue stops looking like a random spread from $65 to $300 and starts looking like four shoe shops stacked in one place.</p>
+        <h2>Read the label, then the price</h2>
+        <p>The pattern is consistent enough to shop by. Matisse is the top line: boots at $215, $240 and $300. Beach is the entry line: loafer at $70, lounge mule at $65, mid-calf boot at $80. Coconuts sits between them: sneaker at $90, ballet pump at $95. Lenore appears once on the page with a ballet flat at $190, at the top of the flat range rather than the bottom.</p>
+        <p>That structure tells you where to start depending on why you are shopping. If you need one pair that will last three winters, start at Matisse. If you need shoes for a season and a specific outfit, start at Beach and work upward. If you want a flat that reads more considered than cheap, Coconuts and Lenore are the aisle.</p>
+        <table>
+            <thead><tr><th>Label</th><th>Prices on the page</th><th>Pieces shown</th><th>Shop it when</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Matisse</td><td>$215 to $300</td><td>Caty and Mickey ankle boots, Downey heeled boot, Priscilla knee-high</td><td>You want the boot to be the purchase of the season</td></tr>
+            <tr>
+            <td>Beach</td><td>$65 to $80</td><td>Carlton penny loafer, Davos lounge mule, Jensen mid-calf boot</td><td>You need an everyday pair at a low commitment</td></tr>
+            <tr>
+            <td>Coconuts</td><td>$90 to $95</td><td>Sloane sneaker, Murray ballet pump</td><td>You want a comfort shoe that still looks deliberate</td></tr>
+            <tr>
+            <td>Lenore</td><td>$190</td><td>Marie ballet flat</td><td>The flat is the outfit, not the filler</td></tr>
+            <tr>
+            <td>Matisse accessories</td><td>$85 to $125</td><td>Vancouver bucket bag, Sylvie satin tote, Porta penny loafer mule</td><td>You are rounding out a pair you already own</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/bade8IXu4asMvlruAFfyrDONmCVax1DqFfOOY3BolBvuxQy_awNdL3X08GNr1QfHOrVJV8hANppD1L_aqnCFP5K163CMi9euiDollgiNIHVw_c_c?url=https%3A%2F%2Fmatissefootwear.com" target="_blank" rel="sponsored nofollow noopener">Shop Matissefootwear</a>.</p>
+        <h2>The boot ladder: $215, $240, $300</h2>
+        <p>The three Matisse boots are the clearest price ladder on the site, and the increments buy shaft height and construction rather than decoration. <strong>Caty Ankle Boot</strong> and <strong>Mickey Ankle Boot</strong> both sit at $215 — the entry point into the brand's own line. <strong>Downey Heeled Boot</strong> at $240 adds a heel and the change of posture that comes with it. <strong>Priscilla Knee-High Boot</strong> at $300 is the top of the range and the piece the others are measured against.</p>
+        <p>The useful question is not which is best but which you will wear most. A knee-high boot earns its price in a cold city and sits in the closet in a warm one. An ankle boot at $215 is the safer purchase in a climate with two real seasons, and it pairs with more of what you already own. The $85 difference between the ankle and the knee-high is not the issue; the number of wearings is.</p>
+        <h2>Under $100 is where the daily rotation lives</h2>
+        <p>The cheap end of this shop is not clearance — it is a separate line with its own logic. <strong>Carlton Penny Loafer</strong> at $70, <strong>Davos Lounge Mule</strong> at $65 and <strong>Jensen Mid-Calf Boot</strong> at $80 sit under the $100 shipping threshold and under most people's definition of a considered purchase. These are the shoes you buy when you want the look without committing the budget.</p>
+        <p>At that price the honest expectation is a seasonal shoe rather than an heirloom. That is not a criticism: a $65 mule that gets worn twice a week from spring to autumn is a better buy than a $240 boot that stays in the box. The mistake is expecting the Beach line to perform like the Matisse line, then being disappointed when it does not.</p>
+        <h2>Accessories sit in their own price band</h2>
+        <p>Two bags appear at $85 — the <strong>Vancouver Bucket Bag</strong> and the <strong>Sylvie Satin Tote</strong>, the latter flagged as a new introduction on the page. There is also a <strong>Porta Penny Loafer Mule</strong> at $125, which sits between the Beach shoes and the Matisse boots. Accessories at $85 are the natural add-on when a basket is short of the shipping threshold, and they are also the pieces that date fastest, so buy them for a purpose rather than to fill a cart.</p>
+        <h2>Free shipping at $100 changes which pair you buy</h2>
+        <p>Shipping is free on orders of <strong>$100 or more</strong>. Every Matisse boot clears that alone; every Beach shoe does not. That single rule shapes the whole basket: if you want a $70 loafer, you are either paying delivery or pairing it with something — and pairing a $70 loafer with an $85 tote takes you to $155 for two items you may only half want.</p>
+        <p>The clean move is to decide the pair first and treat the threshold as a tiebreaker only when the second item was already on your list. A $65 mule plus delivery is often cheaper than a $65 mule plus a $85 bag bought to avoid a shipping fee.</p>
+        <h2>Crafted since 2001, and the partnerships behind it</h2>
+        <p>The page carries <strong>Crafted Since 2001</strong> and <strong>Family-Owned Partnerships</strong> as brand statements, alongside a <em>From Beach To Street</em> line that explains the label naming better than any description. Read them as positioning: a family-run business that has been making shoes for a couple of decades, with partner factories rather than a single house style.</p>
+        <p>That positioning is why the range can hold a $65 mule and a $300 boot without contradiction — different lines, different partners, one shop. It is useful context, but it does not tell you whether a specific last will fit your foot. For that, the product page and the size chart still decide.</p>
+        <h2>An order of operations that works</h2>
+        <ul>
+            <li>Name the job first: winter boot, everyday flat, or one occasion.</li>
+            <li>Choose the label that matches the job, not the label you like most.</li>
+            <li>For boots, compare $215 ankle against $300 knee-high by wearings, not by price.</li>
+            <li>For anything under $100, accept that you are buying a seasonal shoe.</li>
+            <li>Check the basket against $100 before adding an $85 accessory.</li>
+            <li>Look at the lounge and mule pieces when the outfit needs comfort, not height.</li>
+        </ul>
+        <blockquote><p>The label on this site is the price band: Matisse for the boot you keep, Beach for the pair you wear out.</p></blockquote>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/bade8IXu4asMvlruAFfyrDONmCVax1DqFfOOY3BolBvuxQy_awNdL3X08GNr1QfHOrVJV8hANppD1L_aqnCFP5K163CMi9euiDollgiNIHVw_c_c?url=https%3A%2F%2Fmatissefootwear.com" target="_blank" rel="sponsored nofollow noopener">Shop Matisse Footwear</a></p>
+        </div>
+        <p>Prices and stock change by season and the free-shipping threshold applies from $100, so confirm the price on the product page and the shipping line at checkout before ordering.</p>
+        <p style="font-size:13px;color:#888;">Matissefootwear 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/bade8IXu4asMvlruAFfyrDONmCVax1DqFfOOY3BolBvuxQy_awNdL3X08GNr1QfHOrVJV8hANppD1L_aqnCFP5K163CMi9euiDollgiNIHVw_c_c?url=https%3A%2F%2Fmatissefootwear.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Petal Picks</h4>
+                <p>Gentle, independent reviews for beauty, style, home and wellness. Made for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Beauty &amp; Skin</a>
+                <a href="../index.html#cats-sec">Style &amp; Wardrobe</a>
+                <a href="../index.html#cats-sec">Home &amp; Comfort</a>
+                <a href="../index.html#cats-sec">Wellness &amp; Move</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Petal Picks. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

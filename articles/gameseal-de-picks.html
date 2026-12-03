@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game-Keys bei GameSeal: Plattform, Region und Lieferart prüfen | Petal Picks</title>
+    <meta name="description" content="Plattform, Regionssperre und Lieferart entscheiden, ob ein Aktivierungscode passt. Wie du die drei Angaben bei GameSeal liest und wo der SealPass spart.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --bg:#FFF6F9; --card:#fff; --ink:#3D2E44; --ink-soft:#6E5C72; --rose:#F27FB0; --rose-soft:#FFDCEA; --lav:#B49BE6; --lav-soft:#ECE6FF; --mint-soft:#DFF6EE; --peach-soft:#FFE9DC; --shadow:0 18px 40px rgba(186,140,180,.18); --t:all .3s cubic-bezier(.2,.8,.2,1); }
+        body { font-family:'Nunito',sans-serif; background:var(--bg); color:var(--ink); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Fredoka',sans-serif; font-weight:600; line-height:1.15; }
+        .container { max-width:1060px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:99; padding:14px 0; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; background:rgba(255,255,255,.78); backdrop-filter:blur(14px); border-radius:999px; padding:10px 12px 10px 24px; box-shadow:var(--shadow); }
+        .logo { font-family:'Fredoka',sans-serif; font-size:22px; font-weight:700; text-decoration:none; color:var(--ink); }
+        .logo span { color:var(--rose); }
+        .nav-links a { text-decoration:none; font-weight:700; font-size:14.5px; color:var(--ink-soft); padding:9px 16px; border-radius:999px; transition:var(--t); }
+        .nav-links a:hover { background:var(--rose-soft); color:var(--ink); }
+        .article { max-width:760px; margin:44px auto 0; }
+        .chip { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:13px; padding:7px 16px; border-radius:999px; background:var(--rose-soft); color:#b04d7c; margin-bottom:18px; }
+        .article h1 { font-size:44px; margin-bottom:24px; }
+        .article p { font-size:17px; color:var(--ink-soft); margin-bottom:20px; }
+        .article h2 { font-size:27px; margin:38px 0 14px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:9px; font-size:16px; }
+        .note { background:var(--lav-soft); border-radius:24px; padding:22px 26px; margin:28px 0; }
+        .note h4 { font-size:16px; margin-bottom:8px; color:#6a4db8; }
+        .note p { margin:0; font-size:15.5px; }
+        table { width:100%; border-collapse:separate; border-spacing:0; margin:26px 0; background:#fff; border-radius:20px; overflow:hidden; box-shadow:var(--shadow); }
+        th,td { padding:13px 16px; text-align:left; font-size:15px; }
+        th { background:var(--lav-soft); font-family:'Fredoka',sans-serif; font-weight:600; color:#5f45a0; }
+        td { border-top:1px solid #F1E9F3; }
+        .verdict { background:linear-gradient(135deg,#FFE3EF,#E9E2FF); border-radius:28px; padding:30px 32px; margin:34px 0; text-align:center; }
+        .verdict h4 { font-family:'Fredoka',sans-serif; font-size:14px; letter-spacing:1px; text-transform:uppercase; color:#7a5cc4; margin-bottom:6px; }
+        .verdict .n { font-family:'Fredoka',sans-serif; font-size:48px; font-weight:700; color:var(--rose); }
+        .verdict p { margin:12px 0 0; font-size:16px; color:var(--ink); }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin:34px 0; }
+        .pros,.cons { border-radius:26px; padding:26px; }
+        .pros { background:var(--mint-soft); }
+        .cons { background:var(--peach-soft); }
+        .pros h3,.cons h3 { font-size:18px; margin-bottom:14px; }
+        .pros h3 { color:#2e7d63; } .cons h3 { color:#c26a3c; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:8px; }
+        .cta { background:#fff; border-radius:30px; padding:40px 32px; margin:44px 0; text-align:center; box-shadow:var(--shadow); }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--ink-soft); font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:16px; text-decoration:none; padding:16px 36px; border-radius:999px; background:var(--rose); color:#fff; box-shadow:0 12px 26px rgba(242,127,176,.4); transition:var(--t); }
+        .btn:hover { transform:translateY(-3px); }
+        .related { margin-top:52px; }
+        .related h2 { font-size:22px; margin-bottom:18px; }
+        .related a { display:block; background:#fff; border-radius:18px; padding:16px 22px; margin-bottom:12px; text-decoration:none; font-family:'Fredoka',sans-serif; font-weight:600; color:var(--ink); box-shadow:var(--shadow); transition:var(--t); }
+        .related a:hover { transform:translateX(5px); color:var(--rose); }
+        footer { padding:52px 0 30px; margin-top:20px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:30px; }
+        .foot-col h4 { font-size:16px; margin-bottom:14px; }
+        .foot-col p,.foot-col a { color:var(--ink-soft); font-size:14.5px; }
+        .foot-col a { display:block; text-decoration:none; margin-bottom:9px; transition:var(--t); }
+        .foot-col a:hover { color:var(--rose); }
+        .copyright { text-align:center; color:var(--ink-soft); font-size:13px; padding-top:20px; border-top:1px solid rgba(180,155,230,.25); }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Petal<span>&picks</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="chip">Gaming</span>
+    <h1>Game-Keys bei GameSeal: Plattform, Region und Lieferart prüfen</h1>
+        <p>Ein Aktivierungscode ist kein Produkt, das man anfassen kann, und genau daraus entstehen die meisten Fehlkäufe. Wer bei GameSeal durch die Kategorien klickt, sieht zuerst Preise, Rabattetiketten und Countdowns; entschieden wird der Kauf aber an drei anderen Stellen: für welche Plattform der Code gilt, in welcher Region er eingelöst werden darf und in welcher Form er ankommt. Wer diese drei Angaben vor dem Preis liest, kauft deutlich seltener zweimal.</p>
+        <h2>Die drei Angaben stehen im Titel</h2>
+        <p>GameSeal schreibt die entscheidenden Informationen in den Produktnamen und nicht in eine Fußnote. Ein Titel wie <strong>Minecraft: Java & Bedrock Edition (PC) – Microsoft Store Key – Global</strong> enthält alles auf einmal: die Plattform (Microsoft Store, nicht Steam), die Region (Global) und die Lieferart (Key, also ein Code und kein Account). Wer nur das „PC“ im Namen sieht, überliest zwei Drittel der Angabe. Die Plattformauswahl im Shop – Steam, PlayStation, Xbox, Nintendo, Microsoft Store, Battle.net – ist deshalb der erste Filter und nicht der letzte.</p>
+        <h2>Plattform: Steam ist nicht Steam</h2>
+        <p>Hinter dem Wort Steam stehen im Shop drei verschiedene Dinge. Ein <strong>Steam Key</strong> ist ein Code, den du in deiner eigenen Steam-Bibliothek einlöst. Ein <strong>Steam Gift</strong> wird als Geschenk in einen Account gelegt, entweder in den eigenen oder in einen fremden. Ein <strong>Steam Account</strong> ist ein fertig eingerichtetes Konto mit dem Spiel darauf – die riskanteste Form, weil du Zugangsdaten übernimmst, die nicht dir gehören und deren Rückholung du nicht kontrollierst. Bei Konsolen ist die Bindung ähnlich streng: Ein Key für das PlayStation Network gilt für ein PSN-Konto, ein Xbox-Key für ein Microsoft-Konto, ein Nintendo-Key für den eShop. Eine <strong>Microsoft-Store-Version</strong> für den PC ist kein Steam-Key; sie wird über das Microsoft-Konto aktiviert und bleibt daran gebunden.</p>
+        <h2>Region: Global ist nicht Europa</h2>
+        <p>Die Regionsangabe steht meist direkt hinter dem Plattform-Kürzel, und sie ist der häufigste Grund, warum ein Code am Ende nicht funktioniert. Im Shop tauchen unter anderem <strong>Global</strong>, <strong>Europe</strong>, <strong>Germany</strong>, <strong>United States</strong>, <strong>EU/NA</strong>, <strong>EMEA</strong>, <strong>ROW</strong> und <strong>Ukraine</strong> auf. Global heißt in der Regel: überall einlösbar. Europe deckt den europäischen Markt ab, EU/NA zusätzlich Nordamerika, Germany nur ein deutsches Konto des jeweiligen Dienstes. ROW steht für den Rest der Welt außerhalb der gesperrten Gebiete, und genau dort liegt die Falle: Ein ROW-Key kann in Deutschland funktionieren, muss aber nicht. Die belastbare Länderliste steht auf der Produktseite; fehlt sie, ist der Kauf ein Experiment.</p>
+        <h2>Die Prüfreihenfolge vor dem Kauf</h2>
+        <table>
+            <thead><tr><th>Angabe</th><th>Was sie entscheidet</th><th>Werte im Shop</th><th>Prüfpunkt vor dem Kauf</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Plattform</td><td>Wo der Code eingelöst wird</td><td>Steam, PlayStation, Xbox, Nintendo, Microsoft Store, Battle.net</td><td>Passt sie zur Hardware und zum Launcher?</td></tr>
+            <tr>
+            <td>Region</td><td>Mit welchem Konto der Code funktioniert</td><td>Global, Europe, Germany, EU/NA, EMEA, ROW, Ukraine</td><td>Steht die Länderliste auf der Produktseite?</td></tr>
+            <tr>
+            <td>Lieferart</td><td>Was du nach dem Kauf bekommst</td><td>Key, Gift, Account, Top-Up</td><td>Key oder Geschenk – und Account nur bewusst</td></tr>
+            <tr>
+            <td>Bindung</td><td>Ob der Code übertragbar bleibt</td><td>an Konto oder Launcher gebunden</td><td>Kontogebunden heißt: nicht weiterverkäuflich</td></tr>
+            <tr>
+            <td>Preisstufe</td><td>Ob du Listen- oder SealPass-Preis zahlst</td><td>zwei Preise pro Artikel</td><td>Rechnet sich das Abo für diesen einen Kauf?</td></tr>
+            </tbody>
+        </table>
+        <p>Alle Angebote und aktuellen Preise: <a href="https://app.partnermatic.com/track/fb4774U_a2XUT0FmGwF0yRvSeUyzgSV7LX_aeXfT6ECO4ROOPq2yNTFWIfqkT6CSA_aJqo_b7uFhYQTjntDCTnLxaMD1VcqYSJermm_bk36_ajuw_c_c?url=https%3A%2F%2Fgameseal.com%2Fde%2F" target="_blank" rel="sponsored nofollow noopener">GameSeal ansehen</a>.</p>
+        <h2>Lieferart: Key, Gift, Account, Guthaben</h2>
+        <p>Der Shop liefert digital und nennt für die Aktivierung rund 15 Sekunden; die Bestellung liegt danach im Kundenkonto, der Code wird angezeigt oder per E-Mail verschickt. Was genau ankommt, entscheidet die Lieferart. <strong>Key</strong> ist der Code allein – die einfachste und am besten prüfbare Form. <strong>Gift</strong> setzt voraus, dass du den richtigen Account und die passende Freundesliste hast, denn ein Geschenk muss angenommen werden. <strong>Account</strong> bedeutet, dass du ein Konto übernimmst, also Zugangsdaten, Sicherheitsfragen und die Gefahr, dass der ursprüngliche Inhaber es zurückholt. <strong>Top-Up</strong> schließlich ist keine Lizenz, sondern Guthaben, das direkt auf eine Spieler-ID gebucht wird – dort ist die ID die kritische Angabe, nicht die Region.</p>
+        <h2>Was der SealPass am Preis ändert</h2>
+        <p>Bei fast jedem Artikel stehen zwei Preise: der Listenpreis und ein zweiter, niedrigerer, der an ein Abo gebunden ist. Der SealPass kostet 0,99 € und wird mit bis zu 25 Prozent Rabatt beworben, monatlich kündbar. Der Effekt lässt sich an den Zahlen ablesen: Ein Titel mit 69,99 € als Ausgangspreis steht bei 41,31 € und bei 38,83 € mit Abo; ein anderer mit derselben Ausgangslage bei 37,83 € und 32,16 €. Bei einem Artikel von 29,99 € auf 16,51 € und 14,03 € beträgt der Abo-Vorteil rund 2,50 € – mehr als zwei Monatsbeiträge. Sinnvoll ist das Abo also, wenn du in einem Monat mehrere Titel kaufst; für einen einzelnen Code ist es ein zusätzlicher Posten.</p>
+        <h2>Der Preisvergleich, der wirklich hilft</h2>
+        <p>Vergleiche nie den Preis eines Keys mit dem Preis eines anderen Keys, ohne Plattform, Region und Lieferart mitzuvergleichen. Zwei Titel mit derselben Ausgangslage von 69,99 € stehen im Shop bei 41,31 € und bei 37,83 € – der Unterschied liegt nicht im Rabatt, sondern in Plattform und Region. Und ein Guthaben für 14,03 € ist kein Spiel für 14,03 €. Wenn du drei Angebote nebeneinanderlegst, sortiere sie zuerst nach der Angabe, die du nicht ändern kannst: die Plattform deiner Hardware. Danach nach der Region deines Kontos. Erst dann nach dem Preis.</p>
+        <h2>Checkliste vor dem Bezahlen</h2>
+        <ul>
+            <li>Plattform im Titel gegen die eigene Hardware prüfen: PC, PlayStation, Xbox oder Nintendo.</li>
+            <li>Region gegen das Konto prüfen, mit dem du dich anmeldest – nicht gegen deinen Wohnort.</li>
+            <li>Lieferart lesen: Key, Gift, Account oder Guthaben.</li>
+            <li>Bei Account-Angeboten den Preisvorteil gegen das Risiko rechnen, nicht nur gegen den Key-Preis.</li>
+            <li>SealPass nur einrechnen, wenn im selben Monat mehr als ein Kauf ansteht.</li>
+            <li>Vorbestellungen und Mystery Keys bewusst wählen: Der eine liefert erst zum Release, der andere ein unbekanntes Spiel.</li>
+        </ul>
+        <blockquote><p>Der Preis ist die letzte Angabe, die du prüfst, nicht die erste. Plattform, Region und Lieferart entscheiden, ob der Code überhaupt ankommt.</p></blockquote>
+        <h2>Wo die Fehlkäufe entstehen</h2>
+        <p>Drei Muster wiederholen sich. Erstens: ein Europe-Key für ein deutsches PSN-Konto, weil Europe auf der Seite steht und plausibel klingt. Zweitens: ein Steam Key, obwohl das Spiel über den Microsoft Store läuft – der Preisunterschied ist verlockend, die Plattform ist es nicht. Drittens: ein Account-Angebot, das billiger ist als jeder Key und nach zwei Wochen nicht mehr zugänglich. Alle drei sind vermeidbar, wenn die drei Angaben vor dem Kauf gelesen werden, und keine davon ist eine Frage von Glück.</p>
+        <h2>Bei Software gilt dieselbe Logik</h2>
+        <p>Der Software-Bereich funktioniert nach demselben Muster, nur mit anderen Fragen. <strong>Microsoft Office 2024 LTSC Professional Plus</strong> und <strong>Standard</strong> stehen dort als Global-Keys für den Microsoft Store, <strong>Windows 11 Professional</strong> und <strong>Home</strong> ebenfalls. Bei einer Dauerlizenz kaufst du einmal und bleibst auf dem Versionsstand; ein Abo liefert laufend Updates und kostet monatlich. Frag also zuerst, ob du eine eingefrorene Version für einen festen Arbeitsplatz brauchst oder die laufende. Danach: Ist der Key an ein Microsoft-Konto gebunden, und ist die Lizenz an ein Gerät gekoppelt? Erst dann ist der Preis eine sinnvolle Größe.</p>
+        <h2>Die kurze Fassung</h2>
+        <p>Lies den Titel wie eine Spezifikation: Plattform, Region, Lieferart, Bindung. Vergleiche nur Angebote mit identischen ersten drei Angaben. Rechne den SealPass nur ein, wenn du mehr als einen Titel kaufst. Und wenn die Länderliste der Region auf der Produktseite fehlt, kaufe nicht auf Vermutung.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/fb4774U_a2XUT0FmGwF0yRvSeUyzgSV7LX_aeXfT6ECO4ROOPq2yNTFWIfqkT6CSA_aJqo_b7uFhYQTjntDCTnLxaMD1VcqYSJermm_bk36_ajuw_c_c?url=https%3A%2F%2Fgameseal.com%2Fde%2F" target="_blank" rel="sponsored nofollow noopener">Zu GameSeal</a></p>
+        </div>
+        <p>Die genannten Preise sind Momentaufnahmen der Produktseiten und ändern sich mit Aktionen und Abo-Stufen. Prüfe vor dem Bezahlen Plattform, Region und Lieferart in der Artikelbeschreibung.</p>
+        <p style="font-size:13px;color:#888;">GameSeal 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/fb4774U_a2XUT0FmGwF0yRvSeUyzgSV7LX_aeXfT6ECO4ROOPq2yNTFWIfqkT6CSA_aJqo_b7uFhYQTjntDCTnLxaMD1VcqYSJermm_bk36_ajuw_c_c?url=https%3A%2F%2Fgameseal.com%2Fde%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Petal Picks</h4>
+                <p>Gentle, independent reviews for beauty, style, home and wellness. Made for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Beauty &amp; Skin</a>
+                <a href="../index.html#cats-sec">Style &amp; Wardrobe</a>
+                <a href="../index.html#cats-sec">Home &amp; Comfort</a>
+                <a href="../index.html#cats-sec">Wellness &amp; Move</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Petal Picks. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TheDoubleF: the settings to change before you browse | Petal Picks</title>
+    <meta name="description" content="Country, language, Italian sizing and the 80% sale: what to fix before buying from this Italian multi-brand store, and what to check at checkout.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --bg:#FFF6F9; --card:#fff; --ink:#3D2E44; --ink-soft:#6E5C72; --rose:#F27FB0; --rose-soft:#FFDCEA; --lav:#B49BE6; --lav-soft:#ECE6FF; --mint-soft:#DFF6EE; --peach-soft:#FFE9DC; --shadow:0 18px 40px rgba(186,140,180,.18); --t:all .3s cubic-bezier(.2,.8,.2,1); }
+        body { font-family:'Nunito',sans-serif; background:var(--bg); color:var(--ink); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Fredoka',sans-serif; font-weight:600; line-height:1.15; }
+        .container { max-width:1060px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:99; padding:14px 0; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; background:rgba(255,255,255,.78); backdrop-filter:blur(14px); border-radius:999px; padding:10px 12px 10px 24px; box-shadow:var(--shadow); }
+        .logo { font-family:'Fredoka',sans-serif; font-size:22px; font-weight:700; text-decoration:none; color:var(--ink); }
+        .logo span { color:var(--rose); }
+        .nav-links a { text-decoration:none; font-weight:700; font-size:14.5px; color:var(--ink-soft); padding:9px 16px; border-radius:999px; transition:var(--t); }
+        .nav-links a:hover { background:var(--rose-soft); color:var(--ink); }
+        .article { max-width:760px; margin:44px auto 0; }
+        .chip { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:13px; padding:7px 16px; border-radius:999px; background:var(--rose-soft); color:#b04d7c; margin-bottom:18px; }
+        .article h1 { font-size:44px; margin-bottom:24px; }
+        .article p { font-size:17px; color:var(--ink-soft); margin-bottom:20px; }
+        .article h2 { font-size:27px; margin:38px 0 14px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:9px; font-size:16px; }
+        .note { background:var(--lav-soft); border-radius:24px; padding:22px 26px; margin:28px 0; }
+        .note h4 { font-size:16px; margin-bottom:8px; color:#6a4db8; }
+        .note p { margin:0; font-size:15.5px; }
+        table { width:100%; border-collapse:separate; border-spacing:0; margin:26px 0; background:#fff; border-radius:20px; overflow:hidden; box-shadow:var(--shadow); }
+        th,td { padding:13px 16px; text-align:left; font-size:15px; }
+        th { background:var(--lav-soft); font-family:'Fredoka',sans-serif; font-weight:600; color:#5f45a0; }
+        td { border-top:1px solid #F1E9F3; }
+        .verdict { background:linear-gradient(135deg,#FFE3EF,#E9E2FF); border-radius:28px; padding:30px 32px; margin:34px 0; text-align:center; }
+        .verdict h4 { font-family:'Fredoka',sans-serif; font-size:14px; letter-spacing:1px; text-transform:uppercase; color:#7a5cc4; margin-bottom:6px; }
+        .verdict .n { font-family:'Fredoka',sans-serif; font-size:48px; font-weight:700; color:var(--rose); }
+        .verdict p { margin:12px 0 0; font-size:16px; color:var(--ink); }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin:34px 0; }
+        .pros,.cons { border-radius:26px; padding:26px; }
+        .pros { background:var(--mint-soft); }
+        .cons { background:var(--peach-soft); }
+        .pros h3,.cons h3 { font-size:18px; margin-bottom:14px; }
+        .pros h3 { color:#2e7d63; } .cons h3 { color:#c26a3c; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:8px; }
+        .cta { background:#fff; border-radius:30px; padding:40px 32px; margin:44px 0; text-align:center; box-shadow:var(--shadow); }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--ink-soft); font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:16px; text-decoration:none; padding:16px 36px; border-radius:999px; background:var(--rose); color:#fff; box-shadow:0 12px 26px rgba(242,127,176,.4); transition:var(--t); }
+        .btn:hover { transform:translateY(-3px); }
+        .related { margin-top:52px; }
+        .related h2 { font-size:22px; margin-bottom:18px; }
+        .related a { display:block; background:#fff; border-radius:18px; padding:16px 22px; margin-bottom:12px; text-decoration:none; font-family:'Fredoka',sans-serif; font-weight:600; color:var(--ink); box-shadow:var(--shadow); transition:var(--t); }
+        .related a:hover { transform:translateX(5px); color:var(--rose); }
+        footer { padding:52px 0 30px; margin-top:20px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:30px; }
+        .foot-col h4 { font-size:16px; margin-bottom:14px; }
+        .foot-col p,.foot-col a { color:var(--ink-soft); font-size:14.5px; }
+        .foot-col a { display:block; text-decoration:none; margin-bottom:9px; transition:var(--t); }
+        .foot-col a:hover { color:var(--rose); }
+        .copyright { text-align:center; color:var(--ink-soft); font-size:13px; padding-top:20px; border-top:1px solid rgba(180,155,230,.25); }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Petal<span>&picks</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="chip">Lifestyle</span>
+    <h1>TheDoubleF: the settings to change before you browse</h1>
+        <p>The first screen on TheDoubleF is not a product, it is a question: which country are you shipping to, and in which language do you want to read? That is not a formality. Country decides currency, the delivery options you will be offered and whether the price you see includes tax. Language decides whether you are reading the Italian or the translated product description. Answer both before you fall in love with a jacket, because a price seen in the wrong country setting is not the price you will pay.</p>
+        <h2>The site is three shops in one</h2>
+        <p>Navigation splits into <strong>Donna</strong>, <strong>Uomo</strong> and <strong>Bambino</strong>, with a separate <strong>The Rooster</strong> area and a <strong>Bambino</strong> assortment that is usually the hardest to buy blind. Treat these as three different shops with three different return rates. Women's and men's departments share brands and sizing logic; the children's department does not, because children's sizes move by age and height and a size bought for next winter may be wrong by the time the child wears it. If you are buying across departments in one order, expect one parcel and one set of customs paperwork, not three.</p>
+        <table>
+            <thead><tr><th>Setting</th><th>Where it is</th><th>Why it changes the price</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Shipping country</td><td>Prompt on first visit, then the footer</td><td>Currency, tax treatment and delivery options</td></tr>
+            <tr>
+            <td>Language</td><td>Country prompt and site switcher</td><td>Product description and size notes</td></tr>
+            <tr>
+            <td>Department</td><td>Donna, Uomo, Bambino</td><td>Different sizing logic and fit notes</td></tr>
+            <tr>
+            <td>Sale price</td><td>Saldi section</td><td>Reduction applies to the marked line only</td></tr>
+            <tr>
+            <td>Newsletter discount</td><td>Sign-up form</td><td>Usually one code, usually not stackable</td></tr>
+            <tr>
+            <td>Checkout</td><td>Cart, then Check-out rapido</td><td>Final total including shipping and duties</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/ca59EzRqmRMkYZJ6cxNtM6kk6qKmBVVKinTc8YrYnwvrlx_b4it0OSiQBZRrjzWqORC664Fm5xf2bRnnGWlt36idj_b3n_aPa63_bOGilEkYLw_c_c?url=https%3A%2F%2Fwww.thedoublef.com" target="_blank" rel="sponsored nofollow noopener">Shop Thedoublef</a>.</p>
+        <h2>Italian sizing is not vanity sizing</h2>
+        <p>On Italian multi-brand sites the number on the label is the Italian size, and an IT 40 is not a UK 10 or a US 6 in every brand on the shelf. Two labels can both say IT 40 and differ by a whole size in the shoulder. The only reliable method is the measurement table on the individual product page, compared with a garment you own and like. If the product page shows only a size drop-down with no measurements, that is your signal to look at a different product or to email the store before ordering.</p>
+        <h2>What the 80% sale actually means</h2>
+        <p>The sale banner advertises reductions of <strong>up to 80%</strong> across women's, men's and kids. Read the phrase literally: up to. The 80% lines are the end of the size run, usually in the colours nobody wanted, and the sizes available are part of the offer rather than an accident. A 30% reduction on a full size run is often the better buy. Before checkout, check whether the item is returnable: sale goods on many multi-brand sites are final sale, and the price you save can disappear if the fit is wrong and you cannot send it back.</p>
+        <h2>The newsletter code and the sale are usually alternatives</h2>
+        <p>The site offers a <strong>10%</strong> discount for subscribing to the newsletter, and it runs seasonal sales. In most stores of this kind the two do not stack: the welcome code applies to full-price lines, or stops working once a line is already reduced. Test it on your actual basket rather than assuming. And if you subscribe only for the code, use it on the first order: welcome codes usually expire, and a code you never used is worth nothing.</p>
+        <h2>Worldwide delivery comes with a tax question</h2>
+        <p>The site states worldwide delivery, which is good news and also the source of the most common surprise: whether the price shown includes your country's import tax and duty, or whether they are collected on delivery. Check this at checkout, before you confirm, and factor it into the comparison. A price that looks 15% cheaper than a domestic retailer can become 20% more expensive once duty and a handling fee are added. If the checkout quotes a landed total, that is the number to compare; if it does not, assume the worst and check the delivery terms.</p>
+        <h2>Returns across a border are a project</h2>
+        <p>Returning a garment from another country involves a courier, a customs declaration and, on some routes, a fee that the store does not refund. Before ordering, find the returns page and answer three questions: how many days you have, who pays the return shipping, and whether the refund includes the original shipping cost. Then decide your tolerance for risk. For a first order from a store you have not used, buying one item rather than four is not timidity, it is a cheap way to find out how the return process actually behaves.</p>
+        <h2>A buying order for a first order</h2>
+        <ul>
+            <li>Set country and language first, and confirm the currency in the cart.</li>
+            <li>Pick one department, then filter by size rather than by brand.</li>
+            <li>Compare the product measurements with a garment you already own.</li>
+            <li>Check whether sale items are returnable before you add them.</li>
+            <li>Test the welcome code on the real basket instead of assuming it stacks.</li>
+            <li>Confirm whether duty and tax are included in the landed total.</li>
+        </ul>
+        <blockquote><p>On a multi-brand site the country setting is part of the price: change it and the same jacket becomes a different purchase.</p></blockquote>
+        <h2>What not to do on the first visit</h2>
+        <p>Do not order three sizes of the same item to try at home unless the returns terms make that genuinely free: on cross-border orders it rarely is. Do not buy a final-sale piece in a size you have not worn in that brand. Do not treat the largest advertised discount as the best value, because the deepest reductions sit on the thinnest size runs. And do not skip the cookie and country prompts to save a click — they are the mechanism that decides the price you will be charged.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/ca59EzRqmRMkYZJ6cxNtM6kk6qKmBVVKinTc8YrYnwvrlx_b4it0OSiQBZRrjzWqORC664Fm5xf2bRnnGWlt36idj_b3n_aPa63_bOGilEkYLw_c_c?url=https%3A%2F%2Fwww.thedoublef.com" target="_blank" rel="sponsored nofollow noopener">Shop TheDoubleF</a></p>
+        </div>
+        <p>In short: set the country and language, buy by measurement rather than by label, treat the up-to-80% banner as a size-run clearance, check whether sale goods are returnable, and confirm the landed total before you pay. Prices, sale depth and delivery terms change with the season, so the checkout total is the only figure that binds.</p>
+        <p style="font-size:13px;color:#888;">Thedoublef 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/ca59EzRqmRMkYZJ6cxNtM6kk6qKmBVVKinTc8YrYnwvrlx_b4it0OSiQBZRrjzWqORC664Fm5xf2bRnnGWlt36idj_b3n_aPa63_bOGilEkYLw_c_c?url=https%3A%2F%2Fwww.thedoublef.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Petal Picks</h4>
+                <p>Gentle, independent reviews for beauty, style, home and wellness. Made for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Beauty &amp; Skin</a>
+                <a href="../index.html#cats-sec">Style &amp; Wardrobe</a>
+                <a href="../index.html#cats-sec">Home &amp; Comfort</a>
+                <a href="../index.html#cats-sec">Wellness &amp; Move</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Petal Picks. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

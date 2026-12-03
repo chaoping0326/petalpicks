@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lavonio.fr : remplir le panier pièce par pièce | Petal Picks</title>
+    <meta name="description" content="Salle de bain, cuisine, buanderie, placard : quatre listes pour un seul panier. Comment choisir les lots économiques et quand la livraison rapide est inutile.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --bg:#FFF6F9; --card:#fff; --ink:#3D2E44; --ink-soft:#6E5C72; --rose:#F27FB0; --rose-soft:#FFDCEA; --lav:#B49BE6; --lav-soft:#ECE6FF; --mint-soft:#DFF6EE; --peach-soft:#FFE9DC; --shadow:0 18px 40px rgba(186,140,180,.18); --t:all .3s cubic-bezier(.2,.8,.2,1); }
+        body { font-family:'Nunito',sans-serif; background:var(--bg); color:var(--ink); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Fredoka',sans-serif; font-weight:600; line-height:1.15; }
+        .container { max-width:1060px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:99; padding:14px 0; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; background:rgba(255,255,255,.78); backdrop-filter:blur(14px); border-radius:999px; padding:10px 12px 10px 24px; box-shadow:var(--shadow); }
+        .logo { font-family:'Fredoka',sans-serif; font-size:22px; font-weight:700; text-decoration:none; color:var(--ink); }
+        .logo span { color:var(--rose); }
+        .nav-links a { text-decoration:none; font-weight:700; font-size:14.5px; color:var(--ink-soft); padding:9px 16px; border-radius:999px; transition:var(--t); }
+        .nav-links a:hover { background:var(--rose-soft); color:var(--ink); }
+        .article { max-width:760px; margin:44px auto 0; }
+        .chip { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:13px; padding:7px 16px; border-radius:999px; background:var(--rose-soft); color:#b04d7c; margin-bottom:18px; }
+        .article h1 { font-size:44px; margin-bottom:24px; }
+        .article p { font-size:17px; color:var(--ink-soft); margin-bottom:20px; }
+        .article h2 { font-size:27px; margin:38px 0 14px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:9px; font-size:16px; }
+        .note { background:var(--lav-soft); border-radius:24px; padding:22px 26px; margin:28px 0; }
+        .note h4 { font-size:16px; margin-bottom:8px; color:#6a4db8; }
+        .note p { margin:0; font-size:15.5px; }
+        table { width:100%; border-collapse:separate; border-spacing:0; margin:26px 0; background:#fff; border-radius:20px; overflow:hidden; box-shadow:var(--shadow); }
+        th,td { padding:13px 16px; text-align:left; font-size:15px; }
+        th { background:var(--lav-soft); font-family:'Fredoka',sans-serif; font-weight:600; color:#5f45a0; }
+        td { border-top:1px solid #F1E9F3; }
+        .verdict { background:linear-gradient(135deg,#FFE3EF,#E9E2FF); border-radius:28px; padding:30px 32px; margin:34px 0; text-align:center; }
+        .verdict h4 { font-family:'Fredoka',sans-serif; font-size:14px; letter-spacing:1px; text-transform:uppercase; color:#7a5cc4; margin-bottom:6px; }
+        .verdict .n { font-family:'Fredoka',sans-serif; font-size:48px; font-weight:700; color:var(--rose); }
+        .verdict p { margin:12px 0 0; font-size:16px; color:var(--ink); }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin:34px 0; }
+        .pros,.cons { border-radius:26px; padding:26px; }
+        .pros { background:var(--mint-soft); }
+        .cons { background:var(--peach-soft); }
+        .pros h3,.cons h3 { font-size:18px; margin-bottom:14px; }
+        .pros h3 { color:#2e7d63; } .cons h3 { color:#c26a3c; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:8px; }
+        .cta { background:#fff; border-radius:30px; padding:40px 32px; margin:44px 0; text-align:center; box-shadow:var(--shadow); }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--ink-soft); font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:16px; text-decoration:none; padding:16px 36px; border-radius:999px; background:var(--rose); color:#fff; box-shadow:0 12px 26px rgba(242,127,176,.4); transition:var(--t); }
+        .btn:hover { transform:translateY(-3px); }
+        .related { margin-top:52px; }
+        .related h2 { font-size:22px; margin-bottom:18px; }
+        .related a { display:block; background:#fff; border-radius:18px; padding:16px 22px; margin-bottom:12px; text-decoration:none; font-family:'Fredoka',sans-serif; font-weight:600; color:var(--ink); box-shadow:var(--shadow); transition:var(--t); }
+        .related a:hover { transform:translateX(5px); color:var(--rose); }
+        footer { padding:52px 0 30px; margin-top:20px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:30px; }
+        .foot-col h4 { font-size:16px; margin-bottom:14px; }
+        .foot-col p,.foot-col a { color:var(--ink-soft); font-size:14.5px; }
+        .foot-col a { display:block; text-decoration:none; margin-bottom:9px; transition:var(--t); }
+        .foot-col a:hover { color:var(--rose); }
+        .copyright { text-align:center; color:var(--ink-soft); font-size:13px; padding-top:20px; border-top:1px solid rgba(180,155,230,.25); }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Petal<span>&picks</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="chip">Lifestyle</span>
+    <h1>Lavonio.fr : remplir le panier pièce par pièce</h1>
+        <p>Remplir un panier en ligne ressemble à une promenade dans un magasin : on part pour du savon et on rentre avec trois paquets de quelque chose. Lavonio.fr propose pourtant une entrée plus calme, avec des titres comme <em>Toute la maison dans un seul panier</em> et <em>Remplissez votre panier</em>. La bonne méthode consiste à faire sa liste pièce par pièce, puis à chercher chaque ligne, plutôt que de parcourir les <em>Catégories les plus recherchées</em> en espérant tomber sur une idée.</p>
+        <h2>Le bon ordre : par pièce, pas par rayon</h2>
+        <p>Un rayon en ligne regroupe des produits qui se ressemblent ; une pièce regroupe des produits qui servent ensemble. C'est la seconde logique qui évite les doublons, parce qu'on ne voit pas qu'on a déjà trois nettoyants pour la même surface. Commencez par la salle de bain, passez à la cuisine, puis à la buanderie, et terminez par le placard à provisions. Chaque zone produit une liste courte, et les quatre listes réunies donnent un panier qui correspond réellement à la maison.</p>
+        <h2>Quatre zones, quatre listes</h2>
+        <p>Chaque zone a son propre rythme d'achat, et c'est ce rythme qui détermine le format à choisir. La salle de bain se rachète lentement et par petites quantités. La cuisine se rachète souvent, en petite quantité mais régulièrement. La buanderie se rachète rarement et en gros, parce que le produit ne s'abîme pas. Le placard, enfin, se remplit par envies et c'est là que les <em>Alimentation et en-cas</em> deviennent dangereux : on achète pour une occasion, pas pour la semaine.</p>
+        <table>
+            <thead><tr><th>Zone</th><th>Ce qu'on y met</th><th>Rythme d'achat</th><th>Erreur fréquente</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Salle de bain</td><td>Savons, soins, bain</td><td>Lent, à l'unité</td><td>Deuxième flacon entamé avant la fin du premier</td></tr>
+            <tr>
+            <td>Cuisine</td><td>Entretien, consommables</td><td>Régulier, petite contenance</td><td>Acheter en grand un produit qu'on n'utilise pas</td></tr>
+            <tr>
+            <td>Buanderie</td><td>Lessive et soins du linge</td><td>Rare, gros format</td><td>Panacher deux parfums et n'en finir aucun</td></tr>
+            <tr>
+            <td>Placard</td><td>Épicerie, en-cas</td><td>Par envie</td><td>Remplir pour une occasion et laisser périmer</td></tr>
+            <tr>
+            <td>Beauté</td><td>Sélection visage et corps</td><td>Au coup par coup</td><td>Prendre un lot avant d'avoir testé le produit</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/d26cKbFTt_bcifQh31ilEraegwCCCCdJTyXCmLNzk3kLMYHTMwAptRfB72z5jDJ7AuOjEdRinwcJ0Rdqd0AM0xUVfPdfJZaN77XVMkt7_amw_c_c?url=https%3A%2F%2Fwww.lavonio.fr%2F" target="_blank" rel="sponsored nofollow noopener">Shop Lavonio</a>.</p>
+        <p>La dernière colonne vaut plus que les trois autres. Un panier bien construit n'est pas un panier plein : c'est un panier dont chaque ligne a une raison et une date de consommation.</p>
+        <h2>Lots économiques : la vraie question est le rangement</h2>
+        <p>La page sépare <em>Vos favoris en lots économiques</em> du reste du catalogue, et le mot important est « économiques ». Un lot ne fait gagner de l'argent que si les unités sont consommées. Pour la lessive ou les recharges d'entretien, le raisonnement est simple : le produit ne s'abîme pas, il sera utilisé, l'économie est réelle. Pour les soins et les produits de saison, la même remise devient une perte, parce que la deuxième unité reste au fond du placard jusqu'à la date limite.</p>
+        <h2>Beauté : un lot ne se teste pas</h2>
+        <p><em>Notre sélection beauté</em> obéit à une autre règle : c'est la peau qui décide, pas la remise. Un lot de deux ou trois unités est donc exactement ce qu'il ne faut pas prendre pour découvrir une marque. Achetez une unité, utilisez-la un mois, et revenez seulement si elle convient. Si deux personnes l'utilisent à la maison, le lot redevient logique, parce qu'il a de bonnes chances d'être terminé.</p>
+        <ul>
+            <li>Faites la liste par pièce, puis cherchez chaque ligne une par une.</li>
+            <li>Pour un lot, calculez le prix à l'unité et comparez-le à ce que vous payez déjà, pas au prix barré.</li>
+            <li>Ne prenez jamais un lot pour tester une marque ou un parfum inconnu.</li>
+            <li>Vérifiez la contenance réelle : deux formats proches ne rendent pas le même service.</li>
+            <li>Gardez un œil sur les conditions de retour avant de valider, la page <em>Livraison et paiement</em> les détaille.</li>
+        </ul>
+        <h2>Livraison : avantageuse ou rapide</h2>
+        <p>Le site distingue une <em>livraison avantageuse</em> et une <em>livraison rapide</em>, avec le choix entre domicile et point relais. Ce n'est pas un détail : le format du panier dépend de la livraison. Un gros bidon se fait livrer à domicile, un petit réassort se retire en relais. La livraison rapide ne sert qu'à réparer un oubli, pas à faire des courses en avance. Choisir la lente quand on a une semaine devant soi, c'est déjà une remise.</p>
+        <h2>Promotions : lire le prix à l'unité</h2>
+        <p>Le bloc <em>Promotions</em> met en avant des réductions et des formats, mais deux produits en promotion ne se comparent que sur le prix à l'unité. Regardez aussi si la remise porte sur la première unité ou sur la deuxième : dans le second cas, il faut acheter deux fois pour en profiter, et le calcul change. Enfin, une promotion sur un produit que vous n'utilisez pas n'est pas une économie, c'est une dépense. Une bonne habitude consiste à noter le prix habituel de cinq produits de la maison : c'est suffisant pour repérer une vraie remise sans passer la soirée à comparer.</p>
+        <blockquote><p>Un panier réussi n'est pas un panier plein, c'est un panier qui se vide.</p></blockquote>
+        <h2>Un foyer d'une personne ne remplit pas le même panier</h2>
+        <p>La taille du foyer change tout, et c'est la variable que les pages de promotions ne connaissent pas. Seul, un lot de six est presque toujours une erreur : il occupe la moitié d'un placard et se termine après la date limite. À deux, le même lot devient raisonnable sur les produits d'usage quotidien. À quatre, le format économique n'est plus un calcul mais une évidence pour la lessive et l'entretien. Avant de valider une remise sur la quantité, divisez par le nombre de personnes qui consomment réellement le produit — pas par le nombre de personnes qui vivent sous le toit.</p>
+        <h2>Ce qu'on laisse en rayon</h2>
+        <p>Laissez le second flacon si le premier n'est pas fini. Laissez le lot de soins d'une marque inconnue. Laissez l'article de saison que vous n'avez pas utilisé l'an dernier. Et laissez l'habitude de commencer par la page des promotions : commencez par le placard, terminez par la promotion, jamais l'inverse.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/d26cKbFTt_bcifQh31ilEraegwCCCCdJTyXCmLNzk3kLMYHTMwAptRfB72z5jDJ7AuOjEdRinwcJ0Rdqd0AM0xUVfPdfJZaN77XVMkt7_amw_c_c?url=https%3A%2F%2Fwww.lavonio.fr%2F" target="_blank" rel="sponsored nofollow noopener">Découvrir la boutique Lavonio</a></p>
+        </div>
+        <p>Les prix, les promotions et les conditions de livraison changent régulièrement : vérifiez la fiche produit avant de payer. L'ordre des décisions, lui, ne change pas — la pièce, le format, puis la remise.</p>
+        <p style="font-size:13px;color:#888;">Lavonio 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/d26cKbFTt_bcifQh31ilEraegwCCCCdJTyXCmLNzk3kLMYHTMwAptRfB72z5jDJ7AuOjEdRinwcJ0Rdqd0AM0xUVfPdfJZaN77XVMkt7_amw_c_c?url=https%3A%2F%2Fwww.lavonio.fr%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Petal Picks</h4>
+                <p>Gentle, independent reviews for beauty, style, home and wellness. Made for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Beauty &amp; Skin</a>
+                <a href="../index.html#cats-sec">Style &amp; Wardrobe</a>
+                <a href="../index.html#cats-sec">Home &amp; Comfort</a>
+                <a href="../index.html#cats-sec">Wellness &amp; Move</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Petal Picks. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

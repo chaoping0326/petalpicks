@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sports Research: Read the Dose Before You Stack | Petal Picks</title>
+    <meta name="description" content="How to choose Sports Research supplements by ingredient and dose, avoid stacking the same nutrient twice, and use the label instead of the front of the bottle.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --bg:#FFF6F9; --card:#fff; --ink:#3D2E44; --ink-soft:#6E5C72; --rose:#F27FB0; --rose-soft:#FFDCEA; --lav:#B49BE6; --lav-soft:#ECE6FF; --mint-soft:#DFF6EE; --peach-soft:#FFE9DC; --shadow:0 18px 40px rgba(186,140,180,.18); --t:all .3s cubic-bezier(.2,.8,.2,1); }
+        body { font-family:'Nunito',sans-serif; background:var(--bg); color:var(--ink); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Fredoka',sans-serif; font-weight:600; line-height:1.15; }
+        .container { max-width:1060px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:99; padding:14px 0; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; background:rgba(255,255,255,.78); backdrop-filter:blur(14px); border-radius:999px; padding:10px 12px 10px 24px; box-shadow:var(--shadow); }
+        .logo { font-family:'Fredoka',sans-serif; font-size:22px; font-weight:700; text-decoration:none; color:var(--ink); }
+        .logo span { color:var(--rose); }
+        .nav-links a { text-decoration:none; font-weight:700; font-size:14.5px; color:var(--ink-soft); padding:9px 16px; border-radius:999px; transition:var(--t); }
+        .nav-links a:hover { background:var(--rose-soft); color:var(--ink); }
+        .article { max-width:760px; margin:44px auto 0; }
+        .chip { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:13px; padding:7px 16px; border-radius:999px; background:var(--rose-soft); color:#b04d7c; margin-bottom:18px; }
+        .article h1 { font-size:44px; margin-bottom:24px; }
+        .article p { font-size:17px; color:var(--ink-soft); margin-bottom:20px; }
+        .article h2 { font-size:27px; margin:38px 0 14px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:9px; font-size:16px; }
+        .note { background:var(--lav-soft); border-radius:24px; padding:22px 26px; margin:28px 0; }
+        .note h4 { font-size:16px; margin-bottom:8px; color:#6a4db8; }
+        .note p { margin:0; font-size:15.5px; }
+        table { width:100%; border-collapse:separate; border-spacing:0; margin:26px 0; background:#fff; border-radius:20px; overflow:hidden; box-shadow:var(--shadow); }
+        th,td { padding:13px 16px; text-align:left; font-size:15px; }
+        th { background:var(--lav-soft); font-family:'Fredoka',sans-serif; font-weight:600; color:#5f45a0; }
+        td { border-top:1px solid #F1E9F3; }
+        .verdict { background:linear-gradient(135deg,#FFE3EF,#E9E2FF); border-radius:28px; padding:30px 32px; margin:34px 0; text-align:center; }
+        .verdict h4 { font-family:'Fredoka',sans-serif; font-size:14px; letter-spacing:1px; text-transform:uppercase; color:#7a5cc4; margin-bottom:6px; }
+        .verdict .n { font-family:'Fredoka',sans-serif; font-size:48px; font-weight:700; color:var(--rose); }
+        .verdict p { margin:12px 0 0; font-size:16px; color:var(--ink); }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin:34px 0; }
+        .pros,.cons { border-radius:26px; padding:26px; }
+        .pros { background:var(--mint-soft); }
+        .cons { background:var(--peach-soft); }
+        .pros h3,.cons h3 { font-size:18px; margin-bottom:14px; }
+        .pros h3 { color:#2e7d63; } .cons h3 { color:#c26a3c; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:8px; }
+        .cta { background:#fff; border-radius:30px; padding:40px 32px; margin:44px 0; text-align:center; box-shadow:var(--shadow); }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--ink-soft); font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:16px; text-decoration:none; padding:16px 36px; border-radius:999px; background:var(--rose); color:#fff; box-shadow:0 12px 26px rgba(242,127,176,.4); transition:var(--t); }
+        .btn:hover { transform:translateY(-3px); }
+        .related { margin-top:52px; }
+        .related h2 { font-size:22px; margin-bottom:18px; }
+        .related a { display:block; background:#fff; border-radius:18px; padding:16px 22px; margin-bottom:12px; text-decoration:none; font-family:'Fredoka',sans-serif; font-weight:600; color:var(--ink); box-shadow:var(--shadow); transition:var(--t); }
+        .related a:hover { transform:translateX(5px); color:var(--rose); }
+        footer { padding:52px 0 30px; margin-top:20px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:30px; }
+        .foot-col h4 { font-size:16px; margin-bottom:14px; }
+        .foot-col p,.foot-col a { color:var(--ink-soft); font-size:14.5px; }
+        .foot-col a { display:block; text-decoration:none; margin-bottom:9px; transition:var(--t); }
+        .foot-col a:hover { color:var(--rose); }
+        .copyright { text-align:center; color:var(--ink-soft); font-size:13px; padding-top:20px; border-top:1px solid rgba(180,155,230,.25); }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Petal<span>&picks</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="chip">Supplements</span>
+    <h1>Sports Research: Read the Dose Before You Stack</h1>
+        <p>A supplement shelf is not a menu, and the most expensive mistake on it is not buying too little — it is buying the same ingredient three times. Magnesium in a sleep formula, magnesium in a multivitamin and magnesium in a stand-alone capsule is one nutrient taken at triple the intended dose, and nothing on the front of any of those bottles warns you. The ingredient list and the supplement facts panel are where the decision is actually made, and a bottle with six ingredients can be harder to place correctly than one with a single ingredient.</p>
+        <h2>Three Numbers, and Only One of Them Is Big</h2>
+        <p>Read every label for three things before anything else: the weight of the compound, the serving size, and the number of servings in the bottle. The large number in the middle of the panel is usually the compound weight, not the amount of the active nutrient you get, and those two can differ by a wide margin. The serving size tells you whether one capsule or three is the dose, which changes the cost per day far more than the shelf price does. And the serving count tells you how long the bottle lasts, which is the only honest way to compare two products at two prices. A cheap bottle that is a thirty-day supply at three capsules a day is not cheap.</p>
+        <h2>Compound Weight vs What You Actually Get</h2>
+        <p>Minerals travel attached to something, and the something has weight. The site's own description of its <strong>Magnesium Glycinate</strong> makes the point precisely: <strong>one 160 mg serving</strong> of a <strong>highly bioavailable chelated material</strong>, offered as daily support towards your wellness goals. That is a chelated mineral, meaning the magnesium is bound to an amino acid — glycine here — rather than sitting as an oxide or a citrate. When you compare it with another magnesium product, compare the elemental amount on the panel and the form it is in, not the number printed in the product name. Two bottles labelled magnesium can be delivering quite different amounts of magnesium.</p>
+        <h2>Chelated, and Why the Word Costs More</h2>
+        <p>Chelated forms cost more to make, which is why they cost more to buy, and the reason to pay is tolerability rather than potency. Oxide forms are cheap and carry a lot of elemental mineral per gram but are the ones most often associated with digestive complaint; glycinate is chosen by people who want a daily mineral they can take without that trade. The practical test is not which form is strongest on paper, it is which one you will keep taking in week three. A form you abandon is worth nothing, whatever the panel says about bioavailability.</p>
+        <h2>The Duplicate Problem, Which Is the Real Risk</h2>
+        <p>Stacking is where careful shoppers go wrong, because each bottle is reasonable on its own. Add up every ingredient across everything you take in a day before you add a fourth product: magnesium from a stand-alone, from a sleep blend and from a general wellness powder is one total, and it can quietly pass what you intended. The same applies to zinc, to vitamin B6, to caffeine, and to anything sold as a blend with a proprietary panel that lists ingredients without amounts. If a label will not tell you how much of an ingredient is in it, you cannot know whether you are doubling it, and that is a reason to leave it on the shelf rather than a reason to trust it.</p>
+        <h2>What to Check, by Job</h2>
+        <table>
+            <thead><tr><th>What you are shopping for</th><th>Read on the label</th><th>Good sign</th><th>Duplicate risk</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>A daily mineral</td><td>Elemental amount and the form (oxide, citrate, glycinate)</td><td>A named chelated form and a stated elemental dose</td><td>Also present in a multivitamin or sleep blend</td></tr>
+            <tr>
+            <td>Sleep support</td><td>Every ingredient, with amounts, not a proprietary blend</td><td>One or two named ingredients at stated doses</td><td>Magnesium or glycine already taken elsewhere</td></tr>
+            <tr>
+            <td>Recovery and training</td><td>Serving size and servings per bottle</td><td>Cost per day, not cost per bottle</td><td>Caffeine already taken on the same day</td></tr>
+            <tr>
+            <td>General wellness</td><td>The full panel, including "other ingredients"</td><td>A short list you can pronounce</td><td>Overlap with two other bottles</td></tr>
+            <tr>
+            <td>Anything new</td><td>Directions and warnings on the back panel</td><td>A stated upper limit and a clear serving</td><td>Starting three new products in one week</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/9022c4oCg52N4ZUjhgOZ4W12WzsDZZUKmv_aP7o7kKOXDwfQ9_bRjenxU64bDmRCIKYNtyn13_bsEwLNjWgIvEMLy9VBhzO3Z7hOxUA1NA2Yw_c_c?url=https%3A%2F%2Fwww.sportsresearch.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Sports Research</a>.</p>
+        <h2>How the Range Is Organised</h2>
+        <p>The site frames the catalogue two ways, and both are useful for narrowing it. "Find what fits your routine. Every product held to the same standard" says the range is arranged by routine slot rather than by marketing claim — a morning item, a training item, a night item — so start from the slot you are actually missing rather than from the ingredient you read about. "Wellness Essentials for the Sport of Life" and the line "Everything. On purpose." say the opposite of a mega-dose philosophy: single, purposeful products, which is exactly what makes the duplicate check possible. A range of single-ingredient products is easy to audit. A range of blends is not.</p>
+        <h2>Build the Routine in This Order</h2>
+        <ul>
+            <li>Write down everything you already take, with the amount of each active ingredient per day.</li>
+            <li>Fill the one slot that is genuinely empty — usually sleep or recovery — before adding anything else.</li>
+            <li>Choose the form you will tolerate daily, not the one with the largest number on the front.</li>
+            <li>Count servings per bottle to get cost per day, and compare products on that figure only.</li>
+            <li>Add one product at a time, and give it several weeks before judging it.</li>
+            <li>Ask a clinician or pharmacist about totals if you take medication or are already at an upper limit.</li>
+        </ul>
+        <blockquote><p>The question is never how many bottles you own. It is how much of each ingredient you take in a day, and whether two of those bottles are answering the same question.</p></blockquote>
+        <h2>Free Shipping at $50, and Where Not to Spend It</h2>
+        <p>Shipping is free on orders over <strong>$50</strong>, and shipping and promotions are calculated at checkout. A two-bottle order usually clears that line, which is convenient — and also the mechanism by which people end up with a third product they did not plan. If you are close to the threshold, the right filler is a second bottle of something you already take and have nearly finished, not a new ingredient. Buying a duplicate to save postage is the only version of the duplicate problem that costs money twice.</p>
+        <h2>What Not to Stack</h2>
+        <p>Do not run two products with the same mineral in them at the same time, however different the labels look. Do not buy a blend you cannot audit for amounts, and do not buy a second sleep product while the first is still being tested. Do not start three new items in one week, because if something disagrees with you, you will not know which one it was. And do not treat a bigger dose as a faster result — with minerals, the daily amount you can tolerate over months beats the amount you can tolerate once.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/9022c4oCg52N4ZUjhgOZ4W12WzsDZZUKmv_aP7o7kKOXDwfQ9_bRjenxU64bDmRCIKYNtyn13_bsEwLNjWgIvEMLy9VBhzO3Z7hOxUA1NA2Yw_c_c?url=https%3A%2F%2Fwww.sportsresearch.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Sports Research</a></p>
+        </div>
+        <p>Amounts, forms and per-serving figures above follow the labels shown on the site at the time of writing; check the current panel and directions on the bottle you receive, confirm the shipping threshold at checkout, and take advice from a clinician before combining supplements.</p>
+        <p style="font-size:13px;color:#888;">Sports Research 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/9022c4oCg52N4ZUjhgOZ4W12WzsDZZUKmv_aP7o7kKOXDwfQ9_bRjenxU64bDmRCIKYNtyn13_bsEwLNjWgIvEMLy9VBhzO3Z7hOxUA1NA2Yw_c_c?url=https%3A%2F%2Fwww.sportsresearch.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Petal Picks</h4>
+                <p>Gentle, independent reviews for beauty, style, home and wellness. Made for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Beauty &amp; Skin</a>
+                <a href="../index.html#cats-sec">Style &amp; Wardrobe</a>
+                <a href="../index.html#cats-sec">Home &amp; Comfort</a>
+                <a href="../index.html#cats-sec">Wellness &amp; Move</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Petal Picks. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

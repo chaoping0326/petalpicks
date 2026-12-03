@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Générateur d'eau : choisir selon votre problème d'eau | Petal Picks</title>
+    <meta name="description" content="Calcaire, fer, goût, autonomie : Generateur Eau classe ses solutions en neuf familles. Comment faire le diagnostic avant de choisir un appareil.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --bg:#FFF6F9; --card:#fff; --ink:#3D2E44; --ink-soft:#6E5C72; --rose:#F27FB0; --rose-soft:#FFDCEA; --lav:#B49BE6; --lav-soft:#ECE6FF; --mint-soft:#DFF6EE; --peach-soft:#FFE9DC; --shadow:0 18px 40px rgba(186,140,180,.18); --t:all .3s cubic-bezier(.2,.8,.2,1); }
+        body { font-family:'Nunito',sans-serif; background:var(--bg); color:var(--ink); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Fredoka',sans-serif; font-weight:600; line-height:1.15; }
+        .container { max-width:1060px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:99; padding:14px 0; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; background:rgba(255,255,255,.78); backdrop-filter:blur(14px); border-radius:999px; padding:10px 12px 10px 24px; box-shadow:var(--shadow); }
+        .logo { font-family:'Fredoka',sans-serif; font-size:22px; font-weight:700; text-decoration:none; color:var(--ink); }
+        .logo span { color:var(--rose); }
+        .nav-links a { text-decoration:none; font-weight:700; font-size:14.5px; color:var(--ink-soft); padding:9px 16px; border-radius:999px; transition:var(--t); }
+        .nav-links a:hover { background:var(--rose-soft); color:var(--ink); }
+        .article { max-width:760px; margin:44px auto 0; }
+        .chip { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:13px; padding:7px 16px; border-radius:999px; background:var(--rose-soft); color:#b04d7c; margin-bottom:18px; }
+        .article h1 { font-size:44px; margin-bottom:24px; }
+        .article p { font-size:17px; color:var(--ink-soft); margin-bottom:20px; }
+        .article h2 { font-size:27px; margin:38px 0 14px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:9px; font-size:16px; }
+        .note { background:var(--lav-soft); border-radius:24px; padding:22px 26px; margin:28px 0; }
+        .note h4 { font-size:16px; margin-bottom:8px; color:#6a4db8; }
+        .note p { margin:0; font-size:15.5px; }
+        table { width:100%; border-collapse:separate; border-spacing:0; margin:26px 0; background:#fff; border-radius:20px; overflow:hidden; box-shadow:var(--shadow); }
+        th,td { padding:13px 16px; text-align:left; font-size:15px; }
+        th { background:var(--lav-soft); font-family:'Fredoka',sans-serif; font-weight:600; color:#5f45a0; }
+        td { border-top:1px solid #F1E9F3; }
+        .verdict { background:linear-gradient(135deg,#FFE3EF,#E9E2FF); border-radius:28px; padding:30px 32px; margin:34px 0; text-align:center; }
+        .verdict h4 { font-family:'Fredoka',sans-serif; font-size:14px; letter-spacing:1px; text-transform:uppercase; color:#7a5cc4; margin-bottom:6px; }
+        .verdict .n { font-family:'Fredoka',sans-serif; font-size:48px; font-weight:700; color:var(--rose); }
+        .verdict p { margin:12px 0 0; font-size:16px; color:var(--ink); }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin:34px 0; }
+        .pros,.cons { border-radius:26px; padding:26px; }
+        .pros { background:var(--mint-soft); }
+        .cons { background:var(--peach-soft); }
+        .pros h3,.cons h3 { font-size:18px; margin-bottom:14px; }
+        .pros h3 { color:#2e7d63; } .cons h3 { color:#c26a3c; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:8px; }
+        .cta { background:#fff; border-radius:30px; padding:40px 32px; margin:44px 0; text-align:center; box-shadow:var(--shadow); }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--ink-soft); font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:16px; text-decoration:none; padding:16px 36px; border-radius:999px; background:var(--rose); color:#fff; box-shadow:0 12px 26px rgba(242,127,176,.4); transition:var(--t); }
+        .btn:hover { transform:translateY(-3px); }
+        .related { margin-top:52px; }
+        .related h2 { font-size:22px; margin-bottom:18px; }
+        .related a { display:block; background:#fff; border-radius:18px; padding:16px 22px; margin-bottom:12px; text-decoration:none; font-family:'Fredoka',sans-serif; font-weight:600; color:var(--ink); box-shadow:var(--shadow); transition:var(--t); }
+        .related a:hover { transform:translateX(5px); color:var(--rose); }
+        footer { padding:52px 0 30px; margin-top:20px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:30px; }
+        .foot-col h4 { font-size:16px; margin-bottom:14px; }
+        .foot-col p,.foot-col a { color:var(--ink-soft); font-size:14.5px; }
+        .foot-col a { display:block; text-decoration:none; margin-bottom:9px; transition:var(--t); }
+        .foot-col a:hover { color:var(--rose); }
+        .copyright { text-align:center; color:var(--ink-soft); font-size:13px; padding-top:20px; border-top:1px solid rgba(180,155,230,.25); }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Petal<span>&picks</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="chip">Software</span>
+    <h1>Générateur d'eau : choisir selon votre problème d'eau</h1>
+        <p>Avant de regarder le moindre appareil sur Generateur Eau, il faut répondre à une question qui ne figure sur aucune fiche produit : quel est le problème de votre eau ? Le site aligne neuf familles — adoucisseurs, osmoseurs domestiques, osmoseurs à flux direct, générateurs d'eau atmosphérique, stérilisateurs et lampes UV, systèmes de déferrisation, osmoseurs professionnels, purificateurs pour robinet et filtres autonettoyants — et chacune répond à une cause différente. Acheter un adoucisseur quand l'eau est ferrugineuse, ou un osmoseur quand le problème est le calcaire dans la douche, revient à payer deux fois : une fois pour l'appareil inutile, une fois pour celui qu'il fallait vraiment.</p>
+        <h2>Neuf familles, un seul diagnostic à poser</h2>
+        <p>Le diagnostic tient en quatre observations, toutes faisables sans matériel. Une trace blanche qui revient sur les robinets et le pommeau : c'est du calcaire, donc du tartre. Une eau qui tache le linge en jaune ou en brun, ou un goût métallique : c'est du fer, et cela ne se traite pas comme du calcaire. Un goût de chlore ou de plastique au robinet, alors que l'eau en bouteille ne vous dérange pas : c'est un problème de goût et de filtration fine, pas de dureté. Et une eau trouble ou une odeur après une longue absence : c'est un sujet de bactériologie, où les lampes UV entrent en jeu. Chaque observation renvoie à une famille différente de la page, et c'est cette correspondance qu'il faut établir avant de comparer les modèles.</p>
+        <table>
+            <thead><tr><th>Ce que vous observez</th><th>Famille concernée</th><th>À vérifier avant d'acheter</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Traces blanches, tartre sur les résistances</td><td>Adoucisseur d'eau</td><td>Autonomie en sel et débit annoncé pour la taille du foyer</td></tr>
+            <tr>
+            <td>Goût de chlore, eau du robinet désagréable</td><td>Osmoseur domestique ou purificateur pour robinet</td><td>Ce que l'appareil retire réellement et ce qu'il laisse passer</td></tr>
+            <tr>
+            <td>Taches jaunes, goût métallique</td><td>Système de déferrisation</td><td>Traitement du fer avant tout autre appareil</td></tr>
+            <tr>
+            <td>Eau trouble, doute bactériologique</td><td>Stérilisateur et lampe UV</td><td>Position dans le circuit et remplacement de la lampe</td></tr>
+            <tr>
+            <td>Besoin d'eau sans réseau, autonomie totale</td><td>Générateur d'eau atmosphérique et fontaine</td><td>Débit réellement annoncé selon l'hygrométrie</td></tr>
+            <tr>
+            <td>Usage professionnel, volumes élevés</td><td>Osmoseur professionnel</td><td>Débit continu et maintenance préventive</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/77b6_bWGpu_aV24wyThT1_a_bSGTDBPzCNRWWCW0U2JPa8vK78RDzruT102nTi7xd0HrGjf_bEY_ahNMpIM7anCaUjDRoDR41e3ivSt_azeJKcn0A_c_c?url=https%3A%2F%2Fgenerateur-eau.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Generateur Eau</a>.</p>
+        <h2>Adoucisseur et osmoseur ne font pas le même travail</h2>
+        <p>C'est la confusion la plus coûteuse du catalogue, et elle est entretenue par le fait que les deux appareils se ressemblent dans un placard. L'adoucisseur traite l'eau de toute la maison : il remplace le calcium et le magnésium responsables du tartre, ce qui protège les résistances, le lave-linge et la robinetterie. Il ne rend pas l'eau potable pour autant et il ne se boit pas, puisqu'il ajoute du sodium. L'osmoseur, lui, travaille sur un seul point de puisage, généralement l'évier de la cuisine, et produit une eau très filtrée pour la boisson et la cuisson. Une maison peut avoir besoin des deux, mais dans un ordre précis : d'abord la protection du circuit, ensuite l'eau de boisson. L'inverse — un osmoseur seul dans une maison très calcaire — protège votre verre et laisse le tartre attaquer le chauffe-eau.</p>
+        <h2>Le fer n'est pas du calcaire</h2>
+        <p>La page distingue explicitement les systèmes de déferrisation des adoucisseurs, et cette distinction est loin d'être un détail de catalogue. Un adoucisseur ne retire pas le fer : il peut même colmater sa résine si l'eau en contient beaucoup. Une eau ferrugineuse se reconnaît à ses taches brunes sur le linge et les sanitaires, à un goût métallique, parfois à une couleur rouille après une coupure d'eau. Si c'est votre cas, l'ordre correct est de traiter le fer en amont, puis d'envisager un adoucissement si le calcaire reste un problème, puis la filtration de boisson. Empiler les appareils dans le mauvais ordre revient à acheter un filtre qui s'encrasse en quelques semaines.</p>
+        <h2>L'autonomie : la promesse de la fontaine atmosphérique</h2>
+        <p>La page de garde annonce « Générateur d'eau et fontaine atmosphérique pour devenir 100% autonome », et la section correspondante promet « une eau pure chez vous à vie ». C'est la proposition la plus ambitieuse du site, et c'est aussi celle qui demande le plus de vérifications, parce que la production d'eau à partir de l'air dépend de deux paramètres que vous ne choisissez pas : l'humidité de l'air et sa température. Trois questions à poser avant d'acheter : quel débit est annoncé dans quelles conditions d'hygrométrie, quelle consommation électrique accompagne ce débit, et quel entretien de filtration l'appareil demande pour rester dans les clous sanitaires. Si ces trois réponses tiennent, l'autonomie est réelle ; si l'une manque, c'est un appareil d'appoint.</p>
+        <h2>L'ordre d'achat qui évite de payer deux fois</h2>
+        <p>Un ordre de priorité fonctionne dans la plupart des logements : d'abord ce qui protège le bâti et l'électroménager, ensuite ce qui améliore le goût, puis ce qui sécurise, et enfin ce qui rend autonome. Concrètement : un adoucisseur si le calcaire attaque les résistances, un système de déferrisation si le fer est présent, un osmoseur ou un purificateur pour l'eau que vous buvez, une lampe UV si le doute bactériologique existe, et un générateur atmosphérique seulement si l'autonomie totale est l'objectif et non un bonus. Cette séquence a un avantage économique : chaque étape se justifie par une observation, et aucune ne se justifie par un argument de vente.</p>
+        <ul>
+            <li>Commencez par observer votre eau pendant une semaine : traces, taches, goût, odeur.</li>
+            <li>Traitez le fer avant le calcaire ; un adoucisseur ne remplace pas un déferriseur.</li>
+            <li>Distinguez l'eau de la maison (adoucisseur) de l'eau de boisson (osmoseur ou purificateur).</li>
+            <li>Pour une lampe UV, vérifiez la place dans le circuit et la fréquence de remplacement de la lampe.</li>
+            <li>Pour un générateur atmosphérique, demandez le débit annoncé selon l'hygrométrie, pas seulement le chiffre le plus flatteur.</li>
+            <li>Comptez l'entretien dès le départ : sel, cartouches, membranes et lampes sont des coûts récurrents.</li>
+        </ul>
+        <blockquote><p>Un appareil de traitement de l'eau ne se choisit pas par taille mais par cause : d'abord nommer ce qui est dans l'eau.</p></blockquote>
+        <h2>Ce qu'il faut demander avant de payer</h2>
+        <p>Les montants affichés sur la page vont de 159 € à 810 €, ce qui couvre aussi bien un purificateur de robinet qu'une fontaine ou un adoucisseur : l'écart de prix recouvre donc des appareils qui ne rendent pas le même service, et il ne sert à rien de comparer deux montants sans comparer deux fonctions. Quatre informations sont à demander pour chaque modèle : ce que l'appareil retire précisément, le débit ou le volume qu'il traite par jour, la périodicité et le prix des consommables, et ce qui se passe en cas d'absence prolongée — un adoucisseur à l'arrêt, une membrane qui sèche ou une lampe UV qui tourne pour rien. Ces quatre réponses pèsent plus lourd que la fiche technique.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/77b6_bWGpu_aV24wyThT1_a_bSGTDBPzCNRWWCW0U2JPa8vK78RDzruT102nTi7xd0HrGjf_bEY_ahNMpIM7anCaUjDRoDR41e3ivSt_azeJKcn0A_c_c?url=https%3A%2F%2Fgenerateur-eau.com%2F" target="_blank" rel="sponsored nofollow noopener">Voir les solutions de traitement de l'eau</a></p>
+        </div>
+        <p>La méthode tient en une phrase : nommer le problème, choisir la famille, puis seulement comparer les modèles. Adoucisseur pour le tartre, déferriseur pour le fer, osmoseur ou purificateur pour le goût, UV pour le doute bactériologique, fontaine atmosphérique pour l'autonomie — et l'entretien budgété dès le premier jour, parce que c'est lui qui décide si l'appareil tient dix ans ou deux.</p>
+        <p style="font-size:13px;color:#888;">Generateur Eau 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/77b6_bWGpu_aV24wyThT1_a_bSGTDBPzCNRWWCW0U2JPa8vK78RDzruT102nTi7xd0HrGjf_bEY_ahNMpIM7anCaUjDRoDR41e3ivSt_azeJKcn0A_c_c?url=https%3A%2F%2Fgenerateur-eau.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Petal Picks</h4>
+                <p>Gentle, independent reviews for beauty, style, home and wellness. Made for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Beauty &amp; Skin</a>
+                <a href="../index.html#cats-sec">Style &amp; Wardrobe</a>
+                <a href="../index.html#cats-sec">Home &amp; Comfort</a>
+                <a href="../index.html#cats-sec">Wellness &amp; Move</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Petal Picks. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adorama Rentals: Spec the Order Before You Reserve the Kit | Petal Picks</title>
+    <meta name="description" content="How to rent camera gear from Adorama Rentals: matching body, lens and support to the shoot, using the Brooklyn prep facility, and planning pickup or shipping.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --bg:#FFF6F9; --card:#fff; --ink:#3D2E44; --ink-soft:#6E5C72; --rose:#F27FB0; --rose-soft:#FFDCEA; --lav:#B49BE6; --lav-soft:#ECE6FF; --mint-soft:#DFF6EE; --peach-soft:#FFE9DC; --shadow:0 18px 40px rgba(186,140,180,.18); --t:all .3s cubic-bezier(.2,.8,.2,1); }
+        body { font-family:'Nunito',sans-serif; background:var(--bg); color:var(--ink); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Fredoka',sans-serif; font-weight:600; line-height:1.15; }
+        .container { max-width:1060px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:99; padding:14px 0; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; background:rgba(255,255,255,.78); backdrop-filter:blur(14px); border-radius:999px; padding:10px 12px 10px 24px; box-shadow:var(--shadow); }
+        .logo { font-family:'Fredoka',sans-serif; font-size:22px; font-weight:700; text-decoration:none; color:var(--ink); }
+        .logo span { color:var(--rose); }
+        .nav-links a { text-decoration:none; font-weight:700; font-size:14.5px; color:var(--ink-soft); padding:9px 16px; border-radius:999px; transition:var(--t); }
+        .nav-links a:hover { background:var(--rose-soft); color:var(--ink); }
+        .article { max-width:760px; margin:44px auto 0; }
+        .chip { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:13px; padding:7px 16px; border-radius:999px; background:var(--rose-soft); color:#b04d7c; margin-bottom:18px; }
+        .article h1 { font-size:44px; margin-bottom:24px; }
+        .article p { font-size:17px; color:var(--ink-soft); margin-bottom:20px; }
+        .article h2 { font-size:27px; margin:38px 0 14px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:9px; font-size:16px; }
+        .note { background:var(--lav-soft); border-radius:24px; padding:22px 26px; margin:28px 0; }
+        .note h4 { font-size:16px; margin-bottom:8px; color:#6a4db8; }
+        .note p { margin:0; font-size:15.5px; }
+        table { width:100%; border-collapse:separate; border-spacing:0; margin:26px 0; background:#fff; border-radius:20px; overflow:hidden; box-shadow:var(--shadow); }
+        th,td { padding:13px 16px; text-align:left; font-size:15px; }
+        th { background:var(--lav-soft); font-family:'Fredoka',sans-serif; font-weight:600; color:#5f45a0; }
+        td { border-top:1px solid #F1E9F3; }
+        .verdict { background:linear-gradient(135deg,#FFE3EF,#E9E2FF); border-radius:28px; padding:30px 32px; margin:34px 0; text-align:center; }
+        .verdict h4 { font-family:'Fredoka',sans-serif; font-size:14px; letter-spacing:1px; text-transform:uppercase; color:#7a5cc4; margin-bottom:6px; }
+        .verdict .n { font-family:'Fredoka',sans-serif; font-size:48px; font-weight:700; color:var(--rose); }
+        .verdict p { margin:12px 0 0; font-size:16px; color:var(--ink); }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin:34px 0; }
+        .pros,.cons { border-radius:26px; padding:26px; }
+        .pros { background:var(--mint-soft); }
+        .cons { background:var(--peach-soft); }
+        .pros h3,.cons h3 { font-size:18px; margin-bottom:14px; }
+        .pros h3 { color:#2e7d63; } .cons h3 { color:#c26a3c; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:8px; }
+        .cta { background:#fff; border-radius:30px; padding:40px 32px; margin:44px 0; text-align:center; box-shadow:var(--shadow); }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--ink-soft); font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:16px; text-decoration:none; padding:16px 36px; border-radius:999px; background:var(--rose); color:#fff; box-shadow:0 12px 26px rgba(242,127,176,.4); transition:var(--t); }
+        .btn:hover { transform:translateY(-3px); }
+        .related { margin-top:52px; }
+        .related h2 { font-size:22px; margin-bottom:18px; }
+        .related a { display:block; background:#fff; border-radius:18px; padding:16px 22px; margin-bottom:12px; text-decoration:none; font-family:'Fredoka',sans-serif; font-weight:600; color:var(--ink); box-shadow:var(--shadow); transition:var(--t); }
+        .related a:hover { transform:translateX(5px); color:var(--rose); }
+        footer { padding:52px 0 30px; margin-top:20px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:30px; }
+        .foot-col h4 { font-size:16px; margin-bottom:14px; }
+        .foot-col p,.foot-col a { color:var(--ink-soft); font-size:14.5px; }
+        .foot-col a { display:block; text-decoration:none; margin-bottom:9px; transition:var(--t); }
+        .foot-col a:hover { color:var(--rose); }
+        .copyright { text-align:center; color:var(--ink-soft); font-size:13px; padding-top:20px; border-top:1px solid rgba(180,155,230,.25); }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Petal<span>&picks</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="chip">Lifestyle</span>
+    <h1>Adorama Rentals: Spec the Order Before You Reserve the Kit</h1>
+        <p>Renting gear badly looks like a long list of equipment and one missing cable. The rental process at Adorama Rentals is organised as five steps — find your gear, reserve, pickup and prep, pickup or ship, return — and the value of that structure is that it forces the second question early: not what do I want, but what does this specific shoot require on set. Answer that in writing before you touch the inventory, and the reservation takes ten minutes instead of an afternoon of adding and removing items from a cart.</p>
+        <h2>Start from the deliverable, not the camera body</h2>
+        <p>The inventory is split into cameras, lenses, camera accessories, lighting and drones, and within cameras into DSLR, medium format, HD video, digital cinema and mirrorless. Those five headings are a better starting point than a brand list, because they encode the decision. A two-person interview for social needs a mirrorless body, one zoom and a light; a commercial spot needs a digital cinema body, a matched lens set, support and a monitor. If you begin with the body, you will rent a camera that is right for the wrong job — which is why the rental houses ask what the shoot is before they ask what you want.</p>
+        <table>
+            <thead><tr><th>Shoot</th><th>Body from the inventory</th><th>Lens and support</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Interview or documentary, small crew</td><td>Sony FX30 Super 35 Cinema Line kit</td><td>Zoom plus a light stand and a bounce</td></tr>
+            <tr>
+            <td>Mirrorless stills and hybrid</td><td>Canon EOS R5 Mark II kit</td><td>24-105mm f/4 for coverage, plus a fast prime</td></tr>
+            <tr>
+            <td>High-resolution product and print</td><td>Fujifilm GFX 100 II medium format kit</td><td>Medium format glass; tripod with a solid head</td></tr>
+            <tr>
+            <td>Long-lens or live event</td><td>Sony FR7 PTZ full-frame kit</td><td>70-200mm f/2.8 on a fluid head</td></tr>
+            <tr>
+            <td>Aerial and moving shots</td><td>DJI Inspire 3 drone kit</td><td>Spare batteries and a case that fits the car</td></tr>
+            <tr>
+            <td>Two-camera interview, matched look</td><td>Two identical bodies</td><td>Angenieux EZ-3 45-165mm T2.3 on PL mount</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/9c36cveIAQ2Ic6KrLzonsc_a7qFHuXN_bn_b5xMW3g_bBitcuMkr_barvPcPbLQ5IM_bjw0H4sp_b6o9zqEXIzwPxqr4_a1OW6bdQ8mJkU6IRBp8IA_c_c?url=https%3A%2F%2Fwww.adoramarentals.com" target="_blank" rel="sponsored nofollow noopener">Shop Adoramarentals</a>.</p>
+        <h2>The lens decision is the expensive one</h2>
+        <p>Bodies rent predictably; lenses are where a project runs over budget. The catalogue carries DSLR, medium format, digital cinema, mirrorless and lens accessories as separate groups, and the cinema side includes matched kits — the Angenieux EZ-3 Super35 and full-frame kit, for example, pairs a 45-165mm T2.3 with a 68-250mm T3.5 for PL mount, which is a two-lens set that covers a wide range without changing mounts mid-shoot. If your project needs consistency between setups, a matched pair rents better than three unmatched primes: fewer changes, fewer adapters, fewer surprises in the grade. If it needs light and speed, one fast prime you know beats a zoom you do not.</p>
+        <h2>Support, power and the items that sink a shoot day</h2>
+        <ul>
+            <li>Tripods and heads: a head rated below the payload of your rig is the most common cause of a ruined day.</li>
+            <li>Monitors and video recorders: rent the monitor before the second camera, because a focus puller without one is guessing.</li>
+            <li>Matteboxes, follow focus and lens accessories: cheap to add, expensive to improvise on set.</li>
+            <li>Power: for a drone or a remote setup, extra batteries matter more than a second lens.</li>
+            <li>Lighting: continuous for video, strobes for stills, and reflectors as the cheapest way to fix contrast.</li>
+            <li>Drones and accessories: confirm you can legally fly where you plan to shoot before the reservation, not after.</li>
+        </ul>
+        <p>The accessories category is where experience shows. Tripods and heads, follow focus, matteboxes, monitors and video recorders are all listed separately because they are the parts that get forgotten. A useful habit is to write the shot list first and then walk it item by item: every moving shot needs support, every exterior needs a flag, every long day needs power. Anything you cannot map to a shot is probably a want rather than a need, and rental budgets reward that distinction.</p>
+        <h2>The prep facility is the reason to collect in person</h2>
+        <p>Adorama Rentals runs a Brooklyn camera prep facility where you work side by side with in-house technicians to test, build and fine-tune gear before the shoot, including a lens room with a full-frame lens projector and collimator. That is not a showroom detail; it is the step where you find out that a lens has a soft corner or a mount does not quite sit. If your shoot is close enough for a prep day in Brooklyn, take it. Pickup is also available at the Manhattan location, and gear can be delivered nationwide, so the choice is between time in the prep room and time in transit — and only one of those catches problems.</p>
+        <h2>Pickup, return and the 24/7 detail</h2>
+        <p>The process is built around flexible handover: you can choose the date, time and pickup or drop-off location and reserve online, or call the team. Returns can go back to either the Brooklyn or the Manhattan location, whichever is more convenient, and shipped items come with a free return label. There are 24/7 after-hours pickups and returns, which is the detail that saves a production with a dawn call: you can collect the night before without paying for an extra rental day by guessing at opening hours. Confirm the after-hours arrangement for your specific order when you reserve, since it depends on the location.</p>
+        <blockquote><p>The cheapest rental is the one that arrives tested, complete, and on the day you said you would collect it.</p></blockquote>
+        <h2>What not to rent</h2>
+        <p>Do not rent a second body as insurance unless you have a second operator or a second angle planned; it is the most common line item that never leaves the case. Do not rent a lens you have never used on a shoot that cannot be reshot. Do not rent a drone for a location where you have not checked permission. And do not book a prep session for a package you could test in ten minutes at home, because the prep room earns its keep on multi-camera builds and unusual mounts, not on a body and a kit lens.</p>
+        <h2>A reservation sequence that holds</h2>
+        <p>Write the shot list, then the gear list from it, then the support and power list from that. Reserve the body and the lens first, since they are the constrained items, and add accessories afterwards while they are still in stock. Choose collection over shipping if the shoot is within driving distance of Brooklyn or Manhattan. Book the prep day, then the return day, and put the after-hours option in the calendar rather than in your head. Rates and availability are per item and change with the calendar, so confirm the total for your exact dates on the product page at the moment you reserve.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/9c36cveIAQ2Ic6KrLzonsc_a7qFHuXN_bn_b5xMW3g_bBitcuMkr_barvPcPbLQ5IM_bjw0H4sp_b6o9zqEXIzwPxqr4_a1OW6bdQ8mJkU6IRBp8IA_c_c?url=https%3A%2F%2Fwww.adoramarentals.com" target="_blank" rel="sponsored nofollow noopener">Browse Adorama Rentals</a></p>
+        </div>
+        <p>Open the category for your camera type first, build the package around the lens you actually need, and confirm pickup, prep and return timing before the reservation closes.</p>
+        <p style="font-size:13px;color:#888;">Adoramarentals 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/9c36cveIAQ2Ic6KrLzonsc_a7qFHuXN_bn_b5xMW3g_bBitcuMkr_barvPcPbLQ5IM_bjw0H4sp_b6o9zqEXIzwPxqr4_a1OW6bdQ8mJkU6IRBp8IA_c_c?url=https%3A%2F%2Fwww.adoramarentals.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Petal Picks</h4>
+                <p>Gentle, independent reviews for beauty, style, home and wellness. Made for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Beauty &amp; Skin</a>
+                <a href="../index.html#cats-sec">Style &amp; Wardrobe</a>
+                <a href="../index.html#cats-sec">Home &amp; Comfort</a>
+                <a href="../index.html#cats-sec">Wellness &amp; Move</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Petal Picks. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

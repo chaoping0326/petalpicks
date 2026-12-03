@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solarspeicher24: welche Kategorie zuerst, welche später | Petal Picks</title>
+    <meta name="description" content="Stromspeicher, Wechselrichter, Balkonkraftwerk oder Wallbox: in welcher Reihenfolge die Kategorien bei Solarspeicher24 sinnvoll sind und was die Preise zeigen.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --bg:#FFF6F9; --card:#fff; --ink:#3D2E44; --ink-soft:#6E5C72; --rose:#F27FB0; --rose-soft:#FFDCEA; --lav:#B49BE6; --lav-soft:#ECE6FF; --mint-soft:#DFF6EE; --peach-soft:#FFE9DC; --shadow:0 18px 40px rgba(186,140,180,.18); --t:all .3s cubic-bezier(.2,.8,.2,1); }
+        body { font-family:'Nunito',sans-serif; background:var(--bg); color:var(--ink); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Fredoka',sans-serif; font-weight:600; line-height:1.15; }
+        .container { max-width:1060px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:99; padding:14px 0; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; background:rgba(255,255,255,.78); backdrop-filter:blur(14px); border-radius:999px; padding:10px 12px 10px 24px; box-shadow:var(--shadow); }
+        .logo { font-family:'Fredoka',sans-serif; font-size:22px; font-weight:700; text-decoration:none; color:var(--ink); }
+        .logo span { color:var(--rose); }
+        .nav-links a { text-decoration:none; font-weight:700; font-size:14.5px; color:var(--ink-soft); padding:9px 16px; border-radius:999px; transition:var(--t); }
+        .nav-links a:hover { background:var(--rose-soft); color:var(--ink); }
+        .article { max-width:760px; margin:44px auto 0; }
+        .chip { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:13px; padding:7px 16px; border-radius:999px; background:var(--rose-soft); color:#b04d7c; margin-bottom:18px; }
+        .article h1 { font-size:44px; margin-bottom:24px; }
+        .article p { font-size:17px; color:var(--ink-soft); margin-bottom:20px; }
+        .article h2 { font-size:27px; margin:38px 0 14px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:9px; font-size:16px; }
+        .note { background:var(--lav-soft); border-radius:24px; padding:22px 26px; margin:28px 0; }
+        .note h4 { font-size:16px; margin-bottom:8px; color:#6a4db8; }
+        .note p { margin:0; font-size:15.5px; }
+        table { width:100%; border-collapse:separate; border-spacing:0; margin:26px 0; background:#fff; border-radius:20px; overflow:hidden; box-shadow:var(--shadow); }
+        th,td { padding:13px 16px; text-align:left; font-size:15px; }
+        th { background:var(--lav-soft); font-family:'Fredoka',sans-serif; font-weight:600; color:#5f45a0; }
+        td { border-top:1px solid #F1E9F3; }
+        .verdict { background:linear-gradient(135deg,#FFE3EF,#E9E2FF); border-radius:28px; padding:30px 32px; margin:34px 0; text-align:center; }
+        .verdict h4 { font-family:'Fredoka',sans-serif; font-size:14px; letter-spacing:1px; text-transform:uppercase; color:#7a5cc4; margin-bottom:6px; }
+        .verdict .n { font-family:'Fredoka',sans-serif; font-size:48px; font-weight:700; color:var(--rose); }
+        .verdict p { margin:12px 0 0; font-size:16px; color:var(--ink); }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin:34px 0; }
+        .pros,.cons { border-radius:26px; padding:26px; }
+        .pros { background:var(--mint-soft); }
+        .cons { background:var(--peach-soft); }
+        .pros h3,.cons h3 { font-size:18px; margin-bottom:14px; }
+        .pros h3 { color:#2e7d63; } .cons h3 { color:#c26a3c; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:8px; }
+        .cta { background:#fff; border-radius:30px; padding:40px 32px; margin:44px 0; text-align:center; box-shadow:var(--shadow); }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--ink-soft); font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:16px; text-decoration:none; padding:16px 36px; border-radius:999px; background:var(--rose); color:#fff; box-shadow:0 12px 26px rgba(242,127,176,.4); transition:var(--t); }
+        .btn:hover { transform:translateY(-3px); }
+        .related { margin-top:52px; }
+        .related h2 { font-size:22px; margin-bottom:18px; }
+        .related a { display:block; background:#fff; border-radius:18px; padding:16px 22px; margin-bottom:12px; text-decoration:none; font-family:'Fredoka',sans-serif; font-weight:600; color:var(--ink); box-shadow:var(--shadow); transition:var(--t); }
+        .related a:hover { transform:translateX(5px); color:var(--rose); }
+        footer { padding:52px 0 30px; margin-top:20px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:30px; }
+        .foot-col h4 { font-size:16px; margin-bottom:14px; }
+        .foot-col p,.foot-col a { color:var(--ink-soft); font-size:14.5px; }
+        .foot-col a { display:block; text-decoration:none; margin-bottom:9px; transition:var(--t); }
+        .foot-col a:hover { color:var(--rose); }
+        .copyright { text-align:center; color:var(--ink-soft); font-size:13px; padding-top:20px; border-top:1px solid rgba(180,155,230,.25); }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Petal<span>&picks</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="chip">Home Tech</span>
+    <h1>Solarspeicher24: welche Kategorie zuerst, welche später</h1>
+        <p>Sechs Kacheln, ein Ratgeber und Preise von 47,11 € bis 2.610,00 €: Die Startseite von Solarspeicher24 stellt Kategorien nebeneinander, die man nicht in derselben Woche kauft. Ein Balkonkraftwerk, ein Stromspeicher und eine Wallbox lösen drei verschiedene Probleme, und wer sie in der falschen Reihenfolge bestellt, zahlt für Technik, die nicht zueinander passt. Die Reihenfolge ist deshalb die eigentliche Kaufentscheidung – nicht die Frage, welche Kachel oben steht.</p>
+        <h2>Erst der Verbrauch, dann die Kategorie</h2>
+        <p>Der Ausgangspunkt ist nicht das Produkt, sondern der eigene Stromverbrauch. Wer eine einzelne Steckdose entlasten und den Einstieg ohne Dachmontage schaffen will, landet beim Balkonkraftwerk. Wer den Tagesertrag einer bestehenden Anlage in den Abend und in die Nacht retten will, braucht einen Stromspeicher. Wer ein Auto mit eigenem Strom laden will, kommt an der Wallbox nicht vorbei. Die Startseite zeigt diese drei Wege als gleichrangige Kacheln – ein Hinweis darauf, dass sie sich an verschiedene Haushalte richten und nicht an verschiedene Budgets.</p>
+        <h2>Die sechs Kategorien und was sie lösen</h2>
+        <table>
+            <thead><tr><th>Kategorie</th><th>Was sie löst</th><th>Worauf vor dem Kauf zu achten ist</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Stromspeicher</td><td>Tagesertrag in den Abend und in die Nacht verschieben</td><td>Kapazität, Kompatibilität zum Wechselrichter, Aufstellort</td></tr>
+            <tr>
+            <td>Wechselrichter</td><td>Gleichstrom der Module in Hausstrom wandeln</td><td>Anschlussart, Leistung, ob ein Speicher nachrüstbar ist</td></tr>
+            <tr>
+            <td>Balkonkraftwerke</td><td>Ertrag ohne Dachanlage, auch zur Miete</td><td>Leistungsklasse, Anschluss, Montageort</td></tr>
+            <tr>
+            <td>Mobile Solarpanele</td><td>Ertrag für Garten, Camping und Notstrom</td><td>Gewicht, Faltmaß, Anschluss</td></tr>
+            <tr>
+            <td>Solaranlagen</td><td>Vollbelegung mit oder ohne Speicher</td><td>Dachfläche, Statik, Anmeldung</td></tr>
+            <tr>
+            <td>Wallboxen</td><td>Laden mit eigenem Solarstrom</td><td>Anschlussleistung, Einbindung ins Energiemanagement</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/06e8Hq8CMnjiimlxzwHJnhzFIjGWFcZ27j0n4t_bKlfs6jFYq0iWleXtqnEIs_aGmzQAQ5NHlQFCC37N_bB5U225BA7K88w02d_bNw5dGUSuWQ_c_c?url=https%3A%2F%2Fsolarspeicher24.de%2F" target="_blank" rel="sponsored nofollow noopener">Shop Solarspeicher24</a>.</p>
+        <h2>Was die Startseite an Preisen zeigt</h2>
+        <p>Die Preise sind klein und zahlreich, und fast jeder trägt ein Sternchen. Zu sehen sind unter anderem 47,11 €, 85,74 €, 62,49 €, 84,89 €, 699,40 € sowie 966,85 € nach 13,92 Prozent Rabatt, dazu 389,62 € und 749,00 € nach 38,1 Prozent, 84,98 € und 141,61 € nach 28,59 Prozent, 284,19 € und 507,70 € nach 33,39 Prozent. Weiter unten stehen 249,00 € und 474,81 € nach 37,59 Prozent, 379,00 € und 653,31 € nach 30,97 Prozent, 229,00 € und 437,97 € nach 37,78 Prozent sowie größere Sets von 1.050,19 € bis 2.610,00 €. Auffällig ist, wie unterschiedlich die Rabatte ausfallen: zwischen gut zwei und knapp 38 Prozent. Wer nach dem höchsten Rabatt sortiert, kauft deshalb nicht das günstigste Produkt, sondern das am stärksten reduzierte. Und wer zwei Kacheln vergleicht, sollte nicht den Streichpreis der einen mit dem Endpreis der anderen vergleichen – genau dieser Vergleich lässt Produkte günstiger aussehen, als sie sind.</p>
+        <h2>Balkonkraftwerk: die Unterkategorien sind der Filter</h2>
+        <p>Wer ein Balkonkraftwerk sucht, findet allein dort sieben Unterkategorien: 800 Watt, bis 1600 Watt, 2000 Watt, für Fassaden, für den Garten, mit Speicher – dazu die Komplettsets. Die Einteilung trennt nach Leistung, nach Montageort und nach der Frage, ob ein Speicher schon dabei ist. Das ist nützlicher als eine lange Produktliste, weil es die Entscheidung in der richtigen Reihenfolge stellt: erst die Leistungsklasse, dann der Ort, dann die Frage nach dem Speicher. Wer mit dem Speicher anfängt, kauft am Ende ein Set, das für die Wand gedacht war.</p>
+        <h2>Marken-Sets statt Einzelteile</h2>
+        <p>Die Startseite bündelt außerdem fertige Kombinationen: Speicher-Wechselrichter-Sets von BYD, Growatt und Huawei, Hoymiles-Balkonkraftwerke, Speicher für Balkonkraftwerke sowie HEMS-PV-Wallbox-Sets und HEMS-PV-Wallbox-Wärmepumpen-Sets. Der Sinn dieser Bündel liegt nicht im Rabatt, sondern in der Kompatibilität: Speicher und Wechselrichter müssen miteinander kommunizieren, und ein Set nimmt diese Prüfung ab. Wer Einzelteile kauft, muss die Kompatibilität selbst belegen – und trägt das Risiko, wenn die Kommunikation zwischen den Geräten nicht zustande kommt.</p>
+        <h2>Versand, Lieferung und der Ratgeber</h2>
+        <p>Die Seite wirbt mit Versandkostenfreiheit, kostenlosem Versand und schneller Lieferung. Bei Speichern und Wechselrichtern entscheidet allerdings weniger der Versandpreis als die Frage, wer die Ware bis zur Wohnung bringt – solche Pakete sind schwer, und ein Liefertermin am Straßenrand ist kein Liefertermin. Wer eine Wallbox oder ein Speicher-Set bestellt, sollte die Lieferbedingungen deshalb vor der Bestellung lesen und nicht danach. Für die inhaltliche Vorbereitung gibt es einen eigenen Ratgeber mit Beiträgen zu Balkonkraftwerk-Anschluss, Förderungen, Einspeisevergütung, Stromcloud, Photovoltaik mit Wärmepumpe und der Frage, wer eine PV-Anlage installieren darf.</p>
+        <h2>Die Speichergröße lässt sich nicht nach Gefühl wählen</h2>
+        <p>Der teuerste Fehler in dieser Kategorie ist ein Speicher, der zu klein ist, und der zweitteuerste einer, der zu groß ist. Die Startseite hilft bei der Größe nicht, weil sie Produkte zeigt und keine Verbrauchsprofile. Sie hilft aber indirekt: Sets aus Speicher und Wechselrichter werden in mehreren Größen angeboten, und die Preissprünge zwischen ihnen sind auf der Seite sichtbar. Wer den eigenen Verbrauch kennt, kann daraus ablesen, ob die nächstgrößere Stufe überhaupt in Frage kommt. Wer ihn nicht kennt, sollte zuerst den Ratgeber lesen und erst danach ein Set auswählen – sonst entscheidet der Rabatt über die Kapazität.</p>
+        <h2>Sechs Punkte vor dem Klick</h2>
+        <ul>
+            <li>Zuerst den Verbrauch schätzen, dann die Kategorie wählen – nicht umgekehrt.</li>
+            <li>Beim Balkonkraftwerk mit der Leistungsklasse anfangen, dann den Montageort, dann die Speicherfrage klären.</li>
+            <li>Bei Sets prüfen, ob Speicher und Wechselrichter wirklich als Paar verkauft werden.</li>
+            <li>Rabatt und Endpreis getrennt lesen: der Streichpreis ist nicht der Preis, der zählt.</li>
+            <li>Lieferung und Transportweg für schwere Geräte vor der Bestellung abfragen.</li>
+            <li>Die Ratgeberbeiträge zu Förderung und Anschluss vor dem Kauf lesen, nicht danach.</li>
+        </ul>
+        <blockquote><p>Nicht die Kachel entscheidet, sondern die Reihenfolge: erst der Verbrauch, dann der Speicher, dann der Rest.</p></blockquote>
+        <h2>Die Reihenfolge in einem Satz</h2>
+        <p>Wer wenig Platz und keine Dachfläche hat, beginnt beim Balkonkraftwerk und ergänzt später einen passenden Speicher. Wer bereits Module auf dem Dach hat, beginnt beim Speicher und prüft vorher, was der vorhandene Wechselrichter zulässt. Wer ein Auto zu Hause laden will, beginnt bei der Wallbox und plant das Energiemanagement gleich mit. Und wer das ganze Dach belegen will, beginnt bei der Solaranlage mit oder ohne Speicher und liest vorher die Beiträge zu Anmeldung und Förderung. Praktisch heißt das: eine Kategorie pro Bestellung, nicht vier auf einmal. Wer alles gleichzeitig kauft, verliert den Überblick über Rabatte, Liefertermine und die Frage, welches Gerät mit welchem kommuniziert. Jede dieser Reihenfolgen führt zu einer anderen Bestellung – und nur eine davon passt zum eigenen Haushalt.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/06e8Hq8CMnjiimlxzwHJnhzFIjGWFcZ27j0n4t_bKlfs6jFYq0iWleXtqnEIs_aGmzQAQ5NHlQFCC37N_bB5U225BA7K88w02d_bNw5dGUSuWQ_c_c?url=https%3A%2F%2Fsolarspeicher24.de%2F" target="_blank" rel="sponsored nofollow noopener">Zum Shop von Solarspeicher24</a></p>
+        </div>
+        <p>Alle genannten Preise sind Aktionspreise mit Sternchen, wie sie auf der Startseite stehen; Rabatte, Sets und Verfügbarkeit ändern sich, deshalb gilt der zum Bestellzeitpunkt angezeigte Preis.</p>
+        <p style="font-size:13px;color:#888;">Solarspeicher24 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/06e8Hq8CMnjiimlxzwHJnhzFIjGWFcZ27j0n4t_bKlfs6jFYq0iWleXtqnEIs_aGmzQAQ5NHlQFCC37N_bB5U225BA7K88w02d_bNw5dGUSuWQ_c_c?url=https%3A%2F%2Fsolarspeicher24.de%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Petal Picks</h4>
+                <p>Gentle, independent reviews for beauty, style, home and wellness. Made for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Beauty &amp; Skin</a>
+                <a href="../index.html#cats-sec">Style &amp; Wardrobe</a>
+                <a href="../index.html#cats-sec">Home &amp; Comfort</a>
+                <a href="../index.html#cats-sec">Wellness &amp; Move</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Petal Picks. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

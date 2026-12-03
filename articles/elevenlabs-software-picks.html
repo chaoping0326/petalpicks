@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ElevenLabs: pick the tool before the plan | Petal Picks</title>
+    <meta name="description" content="ElevenLabs sells speech, music, sound effects, agents and video from one platform, with up to 55% off annual Creator and Pro. What to decide first.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --bg:#FFF6F9; --card:#fff; --ink:#3D2E44; --ink-soft:#6E5C72; --rose:#F27FB0; --rose-soft:#FFDCEA; --lav:#B49BE6; --lav-soft:#ECE6FF; --mint-soft:#DFF6EE; --peach-soft:#FFE9DC; --shadow:0 18px 40px rgba(186,140,180,.18); --t:all .3s cubic-bezier(.2,.8,.2,1); }
+        body { font-family:'Nunito',sans-serif; background:var(--bg); color:var(--ink); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Fredoka',sans-serif; font-weight:600; line-height:1.15; }
+        .container { max-width:1060px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:99; padding:14px 0; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; background:rgba(255,255,255,.78); backdrop-filter:blur(14px); border-radius:999px; padding:10px 12px 10px 24px; box-shadow:var(--shadow); }
+        .logo { font-family:'Fredoka',sans-serif; font-size:22px; font-weight:700; text-decoration:none; color:var(--ink); }
+        .logo span { color:var(--rose); }
+        .nav-links a { text-decoration:none; font-weight:700; font-size:14.5px; color:var(--ink-soft); padding:9px 16px; border-radius:999px; transition:var(--t); }
+        .nav-links a:hover { background:var(--rose-soft); color:var(--ink); }
+        .article { max-width:760px; margin:44px auto 0; }
+        .chip { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:13px; padding:7px 16px; border-radius:999px; background:var(--rose-soft); color:#b04d7c; margin-bottom:18px; }
+        .article h1 { font-size:44px; margin-bottom:24px; }
+        .article p { font-size:17px; color:var(--ink-soft); margin-bottom:20px; }
+        .article h2 { font-size:27px; margin:38px 0 14px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:9px; font-size:16px; }
+        .note { background:var(--lav-soft); border-radius:24px; padding:22px 26px; margin:28px 0; }
+        .note h4 { font-size:16px; margin-bottom:8px; color:#6a4db8; }
+        .note p { margin:0; font-size:15.5px; }
+        table { width:100%; border-collapse:separate; border-spacing:0; margin:26px 0; background:#fff; border-radius:20px; overflow:hidden; box-shadow:var(--shadow); }
+        th,td { padding:13px 16px; text-align:left; font-size:15px; }
+        th { background:var(--lav-soft); font-family:'Fredoka',sans-serif; font-weight:600; color:#5f45a0; }
+        td { border-top:1px solid #F1E9F3; }
+        .verdict { background:linear-gradient(135deg,#FFE3EF,#E9E2FF); border-radius:28px; padding:30px 32px; margin:34px 0; text-align:center; }
+        .verdict h4 { font-family:'Fredoka',sans-serif; font-size:14px; letter-spacing:1px; text-transform:uppercase; color:#7a5cc4; margin-bottom:6px; }
+        .verdict .n { font-family:'Fredoka',sans-serif; font-size:48px; font-weight:700; color:var(--rose); }
+        .verdict p { margin:12px 0 0; font-size:16px; color:var(--ink); }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin:34px 0; }
+        .pros,.cons { border-radius:26px; padding:26px; }
+        .pros { background:var(--mint-soft); }
+        .cons { background:var(--peach-soft); }
+        .pros h3,.cons h3 { font-size:18px; margin-bottom:14px; }
+        .pros h3 { color:#2e7d63; } .cons h3 { color:#c26a3c; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:8px; }
+        .cta { background:#fff; border-radius:30px; padding:40px 32px; margin:44px 0; text-align:center; box-shadow:var(--shadow); }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--ink-soft); font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:16px; text-decoration:none; padding:16px 36px; border-radius:999px; background:var(--rose); color:#fff; box-shadow:0 12px 26px rgba(242,127,176,.4); transition:var(--t); }
+        .btn:hover { transform:translateY(-3px); }
+        .related { margin-top:52px; }
+        .related h2 { font-size:22px; margin-bottom:18px; }
+        .related a { display:block; background:#fff; border-radius:18px; padding:16px 22px; margin-bottom:12px; text-decoration:none; font-family:'Fredoka',sans-serif; font-weight:600; color:var(--ink); box-shadow:var(--shadow); transition:var(--t); }
+        .related a:hover { transform:translateX(5px); color:var(--rose); }
+        footer { padding:52px 0 30px; margin-top:20px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:30px; }
+        .foot-col h4 { font-size:16px; margin-bottom:14px; }
+        .foot-col p,.foot-col a { color:var(--ink-soft); font-size:14.5px; }
+        .foot-col a { display:block; text-decoration:none; margin-bottom:9px; transition:var(--t); }
+        .foot-col a:hover { color:var(--rose); }
+        .copyright { text-align:center; color:var(--ink-soft); font-size:13px; padding-top:20px; border-top:1px solid rgba(180,155,230,.25); }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Petal<span>&picks</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="chip">Software</span>
+    <h1>ElevenLabs: pick the tool before the plan</h1>
+        <p>“Up to 55% off Creator and Pro annual plans” is the offer at the top of ElevenLabs, and it is worth noticing what kind of decision that is. A 55% discount on an annual plan is not a reason to choose a tool; it is a reason to commit to one you have already chosen, for twelve months. The platform underneath the banner spans six or seven distinct products — speech, music, sound effects, voice cloning, image and video, an agent product, and an editor that ties them together — and most people only need one of them at the start. The order that works is: decide the deliverable, then the tool, then the plan, then the term.</p>
+        <h2>Start from the output you have to hand in</h2>
+        <p>The page is organised by capability rather than by job, which is convenient for the brand and confusing for a buyer. Read it as outputs instead. If the thing you owe someone is a <strong>voiceover</strong>, the relevant product is ultra-realistic speech. If it is a <strong>soundtrack</strong>, it is Music; if it is the crack of a door or a whoosh, it is SFX. If the deliverable is a <strong>conversation</strong> — something a customer talks to — that is ElevenAgents, not text-to-speech. If it is <strong>video or stills</strong>, it is the image and video tool. Naming the artefact first collapses the menu to one or two entries and makes the rest of the page skippable.</p>
+        <table>
+            <thead><tr><th>Product</th><th>What comes out of it</th><th>The question to answer first</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Ultra-realistic speech</td><td>Narration and voiceover</td><td>How long is the script, and will it be re-recorded often?</td></tr>
+            <tr>
+            <td>Music</td><td>Score and background tracks</td><td>Do you need a full track or a bed under dialogue?</td></tr>
+            <tr>
+            <td>SFX</td><td>Short sound effects</td><td>Are these one-offs or a library you will keep adding to?</td></tr>
+            <tr>
+            <td>Voices (voice cloning)</td><td>A synthetic version of a voice</td><td>Whose voice is it, and who has agreed to it?</td></tr>
+            <tr>
+            <td>ElevenAgents</td><td>A voice agent that responds</td><td>What does it need to answer, and what happens when it cannot?</td></tr>
+            <tr>
+            <td>Image & Video</td><td>Visuals</td><td>Is this the deliverable or the packaging around it?</td></tr>
+            <tr>
+            <td>All-in-one editor</td><td>An assembled piece, localised</td><td>How many languages, and how often does the source change?</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/e36dD5RJQAV_aKVH7jmiHFgy_bGXRYM58Xhl9PezZhiCmat_bai6mlVk364tH4c55ewmIrwBgqkXfklRcknh1lBiSMckc9_bFhWTW9Y4k9DNng_c_c?url=https%3A%2F%2Felevenlabs.io" target="_blank" rel="sponsored nofollow noopener">Shop Elevenlabs</a>.</p>
+        <h2>Creator or Pro is a volume question, not a taste question</h2>
+        <p>The homepage names two plans — Creator and Pro — and discounts both on annual billing. It does not explain the difference between them, which means the comparison has to happen on the pricing page, and it should be made on three axes rather than on the percentage. The first is volume: how many characters or minutes you expect to generate in a month, against what each plan includes. The second is commercial use: whether the work you are producing is for yourself or for a client who is paying. The third is seats and access — whether one person is generating or several, and whether anyone else needs to log in. A 55% discount on the wrong tier is still the wrong tier for a year.</p>
+        <h2>Voice cloning needs a decision before it needs a subscription</h2>
+        <p>Cloning a voice is the one capability on the page where the hard question is not technical. Before any plan is chosen, the answer to “whose voice is it and who has agreed to it” has to exist in writing, because a synthetic voice is a permission problem wearing a technical costume. For a business, that means a documented agreement with the person being cloned, and a clear position on how long the clone may be used and where. For an individual experimenting, it means not building a demo around someone else’s voice. This is not a reason to avoid the product — it is the reason to settle the rights question while you are still comparing plans, not after.</p>
+        <h2>The quiet argument for the editor: localisation</h2>
+        <p>“Create, edit, and localize in one AI platform” is the least dramatic line on the homepage and the most consequential for anyone producing the same asset in several languages. The alternative — generate audio in one tool, translate in another, re-record in a third — is where small teams lose weeks, because every change to the source script restarts the chain. If the plan is one language only, the editor is a convenience. If the plan is four languages and a script that keeps moving, the editor is the reason to stay inside one platform, and that argument is worth more than 55% of a monthly fee.</p>
+        <h2>If you are buying for a company rather than yourself</h2>
+        <p>Two signals on the page point at a different buying route. “Trusted by leading developers and enterprises” and the Salesforce + ElevenLabs line describe an integration story, and “Contact sales” exists for buyers whose questions are about contracts, data handling and procurement rather than about characters per month. The individual checkout is the wrong instrument for that purchase: a team that needs a security review, invoicing in its own name and a named contact will get further in one conversation with sales than in three months of a self-serve plan. Klarna appears as a payment option, which suits an individual buying a year; it does not replace a purchase order.</p>
+        <ul>
+            <li>Name the deliverable before opening the product menu — voice, music, sound, agent or video.</li>
+            <li>Compare Creator and Pro on volume, commercial use and seats, not on the discount percentage.</li>
+            <li>Settle voice-cloning consent in writing before you upload a reference recording.</li>
+            <li>Check the refund position before paying annually; an annual commitment is where the 55% is earned and where the risk sits.</li>
+            <li>If a company is paying, start with sales rather than a card.</li>
+            <li>Decide how many languages the project needs, because that is what the editor is really selling.</li>
+        </ul>
+        <blockquote><p>The discount is on the plan, not on the decision: a year is a long time to spend with a tool chosen for the wrong job.</p></blockquote>
+        <h2>The refund question, answered before you need it</h2>
+        <p>There is a “Can I get a refund” entry among the questions on the page, and reading it before checkout is the cheapest insurance available on an annual plan. The 55% offer only works if the subscription is used, so the sensible sequence is to know what happens if it is not: whether the term can be cancelled, what a partial refund looks like, and what the position is on unused credits. That is also the argument for buying the smaller tier first and upgrading later if the tool fits — a smaller annual commitment is easier to absorb than a large one you regret, and the upgrade path usually costs less than an unused year.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/e36dD5RJQAV_aKVH7jmiHFgy_bGXRYM58Xhl9PezZhiCmat_bai6mlVk364tH4c55ewmIrwBgqkXfklRcknh1lBiSMckc9_bFhWTW9Y4k9DNng_c_c?url=https%3A%2F%2Felevenlabs.io" target="_blank" rel="sponsored nofollow noopener">Get started with ElevenLabs</a></p>
+        </div>
+        <p>Decide the artefact, then the product, then the tier, then the term — and only then look at the 55%. If the answer is speech for a client, the voice-cloning permission is the first task; if it is a multilingual series, the editor is the reason to consolidate; if it is a company purchase, the sales conversation comes before the discount.</p>
+        <p style="font-size:13px;color:#888;">Elevenlabs 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/e36dD5RJQAV_aKVH7jmiHFgy_bGXRYM58Xhl9PezZhiCmat_bai6mlVk364tH4c55ewmIrwBgqkXfklRcknh1lBiSMckc9_bFhWTW9Y4k9DNng_c_c?url=https%3A%2F%2Felevenlabs.io" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Petal Picks</h4>
+                <p>Gentle, independent reviews for beauty, style, home and wellness. Made for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Beauty &amp; Skin</a>
+                <a href="../index.html#cats-sec">Style &amp; Wardrobe</a>
+                <a href="../index.html#cats-sec">Home &amp; Comfort</a>
+                <a href="../index.html#cats-sec">Wellness &amp; Move</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Petal Picks. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

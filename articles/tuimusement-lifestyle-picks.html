@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TUI Musement: Tickets, Tours and Passes, Compared | Petal Picks</title>
+    <meta name="description" content="Skip-the-line tickets from $25, two-day tours from $97 and city passes at $54 to $245: how to decide which TUI Musement product is worth booking before you fly.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --bg:#FFF6F9; --card:#fff; --ink:#3D2E44; --ink-soft:#6E5C72; --rose:#F27FB0; --rose-soft:#FFDCEA; --lav:#B49BE6; --lav-soft:#ECE6FF; --mint-soft:#DFF6EE; --peach-soft:#FFE9DC; --shadow:0 18px 40px rgba(186,140,180,.18); --t:all .3s cubic-bezier(.2,.8,.2,1); }
+        body { font-family:'Nunito',sans-serif; background:var(--bg); color:var(--ink); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Fredoka',sans-serif; font-weight:600; line-height:1.15; }
+        .container { max-width:1060px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:99; padding:14px 0; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; background:rgba(255,255,255,.78); backdrop-filter:blur(14px); border-radius:999px; padding:10px 12px 10px 24px; box-shadow:var(--shadow); }
+        .logo { font-family:'Fredoka',sans-serif; font-size:22px; font-weight:700; text-decoration:none; color:var(--ink); }
+        .logo span { color:var(--rose); }
+        .nav-links a { text-decoration:none; font-weight:700; font-size:14.5px; color:var(--ink-soft); padding:9px 16px; border-radius:999px; transition:var(--t); }
+        .nav-links a:hover { background:var(--rose-soft); color:var(--ink); }
+        .article { max-width:760px; margin:44px auto 0; }
+        .chip { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:13px; padding:7px 16px; border-radius:999px; background:var(--rose-soft); color:#b04d7c; margin-bottom:18px; }
+        .article h1 { font-size:44px; margin-bottom:24px; }
+        .article p { font-size:17px; color:var(--ink-soft); margin-bottom:20px; }
+        .article h2 { font-size:27px; margin:38px 0 14px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:9px; font-size:16px; }
+        .note { background:var(--lav-soft); border-radius:24px; padding:22px 26px; margin:28px 0; }
+        .note h4 { font-size:16px; margin-bottom:8px; color:#6a4db8; }
+        .note p { margin:0; font-size:15.5px; }
+        table { width:100%; border-collapse:separate; border-spacing:0; margin:26px 0; background:#fff; border-radius:20px; overflow:hidden; box-shadow:var(--shadow); }
+        th,td { padding:13px 16px; text-align:left; font-size:15px; }
+        th { background:var(--lav-soft); font-family:'Fredoka',sans-serif; font-weight:600; color:#5f45a0; }
+        td { border-top:1px solid #F1E9F3; }
+        .verdict { background:linear-gradient(135deg,#FFE3EF,#E9E2FF); border-radius:28px; padding:30px 32px; margin:34px 0; text-align:center; }
+        .verdict h4 { font-family:'Fredoka',sans-serif; font-size:14px; letter-spacing:1px; text-transform:uppercase; color:#7a5cc4; margin-bottom:6px; }
+        .verdict .n { font-family:'Fredoka',sans-serif; font-size:48px; font-weight:700; color:var(--rose); }
+        .verdict p { margin:12px 0 0; font-size:16px; color:var(--ink); }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin:34px 0; }
+        .pros,.cons { border-radius:26px; padding:26px; }
+        .pros { background:var(--mint-soft); }
+        .cons { background:var(--peach-soft); }
+        .pros h3,.cons h3 { font-size:18px; margin-bottom:14px; }
+        .pros h3 { color:#2e7d63; } .cons h3 { color:#c26a3c; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:8px; }
+        .cta { background:#fff; border-radius:30px; padding:40px 32px; margin:44px 0; text-align:center; box-shadow:var(--shadow); }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--ink-soft); font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:16px; text-decoration:none; padding:16px 36px; border-radius:999px; background:var(--rose); color:#fff; box-shadow:0 12px 26px rgba(242,127,176,.4); transition:var(--t); }
+        .btn:hover { transform:translateY(-3px); }
+        .related { margin-top:52px; }
+        .related h2 { font-size:22px; margin-bottom:18px; }
+        .related a { display:block; background:#fff; border-radius:18px; padding:16px 22px; margin-bottom:12px; text-decoration:none; font-family:'Fredoka',sans-serif; font-weight:600; color:var(--ink); box-shadow:var(--shadow); transition:var(--t); }
+        .related a:hover { transform:translateX(5px); color:var(--rose); }
+        footer { padding:52px 0 30px; margin-top:20px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:30px; }
+        .foot-col h4 { font-size:16px; margin-bottom:14px; }
+        .foot-col p,.foot-col a { color:var(--ink-soft); font-size:14.5px; }
+        .foot-col a { display:block; text-decoration:none; margin-bottom:9px; transition:var(--t); }
+        .foot-col a:hover { color:var(--rose); }
+        .copyright { text-align:center; color:var(--ink-soft); font-size:13px; padding-top:20px; border-top:1px solid rgba(180,155,230,.25); }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Petal<span>&picks</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="chip">Travel</span>
+    <h1>TUI Musement: Tickets, Tours and Passes, Compared</h1>
+        <p>A two-day tour at $185 and a two-day tour at $698 sit in the same category on this site and are not the same purchase. One is a tent camp with meals included; the other is a rainforest camp with meals included. That is the trap in a catalogue of this size: the price band tells you what kind of trip you are buying far more reliably than the label does. This is a guide to reading the three formats — timed tickets, guided tours and multi-day experiences — before you put anything in a basket.</p>
+        <h2>Three Formats, Three Different Risks</h2>
+        <p>A ticket's risk is timing. A tour's risk is the guide and the group. A multi-day experience's risk is everything that happens between the first morning and the last. The site is built so that you can see which one you are looking at from the card alone: tickets carry a duration, tours carry a language list, multi-day trips carry a meal count and a number of days.</p>
+        <table>
+            <thead><tr><th>Format</th><th>Example from the page</th><th>From</th><th>Check before booking</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Timed entry ticket</td><td>Sagrada Familia with audioguide, 1h15</td><td>$37</td><td>Whether your slot is fixed or flexible</td></tr>
+            <tr>
+            <td>Museum ticket</td><td>Orsay Museum with dedicated entrance</td><td>$25</td><td>Whether the entrance is timed</td></tr>
+            <tr>
+            <td>Museum ticket</td><td>Van Gogh Museum, Amsterdam</td><td>$30</td><td>Opening hours on your date</td></tr>
+            <tr>
+            <td>City pass</td><td>Go City Boston Explorer Pass</td><td>$54</td><td>How many of the included sights you will really use</td></tr>
+            <tr>
+            <td>City pass</td><td>Go City San Diego Pass, 45+ attractions</td><td>$100</td><td>The same, with a bigger list to fail at</td></tr>
+            <tr>
+            <td>City pass</td><td>Los Angeles All-Inclusive Plus with Universal Studios</td><td>$245</td><td>Whether one expensive park carries the package</td></tr>
+            <tr>
+            <td>Small attraction ticket</td><td>House of the Black Heads, Riga</td><td>$7</td><td>Whether it is cheaper on the door</td></tr>
+            <tr>
+            <td>Multi-day tour</td><td>Janjanbureh 2-day, traditional camp, 3 meals</td><td>$97</td><td>Transfer time and what the camp actually is</td></tr>
+            <tr>
+            <td>Multi-day tour</td><td>Tsavo East safari, 3 days, 6 meals</td><td>$752</td><td>Group size and jeep sharing</td></tr>
+            <tr>
+            <td>Multi-day tour</td><td>Tocu tent camp, 3 days, 6 meals</td><td>$185</td><td>Walking distance, facilities, weather</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/8d07ocQ4i6m1oMNaVg1QP5ZQB6XjtgXs4UNYMTemD7zGs1URoRWe2S233lmny16FZuo2HIA3OZK7x2dOz_a4hnZiJ4dEZdDG9tVlHGrpwXg_c_c?url=https%3A%2F%2Fwww.tuimusement.com%2Fuk%2F" target="_blank" rel="sponsored nofollow noopener">Shop Tuimusement</a>.</p>
+        <p>The pass rows are the ones that deserve a second look. A $245 Los Angeles pass is only good value if you were already going to pay for the expensive item inside it; if you were not, it is a $245 decision dressed up as a discount.</p>
+        <h2>The Multi-Day Maths Nobody Does</h2>
+        <p>Divide the price by the nights, then add the meals back. The $97 two-day tour in Banjul includes three meals and a night in a traditional camp; the $185 three-day Tocu camp includes six meals. Per day, the cheap tour is not much cheaper than the expensive one once you count what is fed to you, and the $698 two-day Khao Sok trip charges for the rainforest camp rather than for time. That is not a reason to avoid it — it is a reason to compare like with like. A tour with meals, transfers and a guide bundled in is a different product from a ticket plus a hotel you booked yourself, and the honest comparison is against your total spend for those two days, not against the ticket price. Run the same sum on the $433 two-day Marrakech tour with three meals and the $452 Pacuare rafting trip with five, and the ranking changes again.</p>
+        <h2>What the Cancellation Promise Is Worth</h2>
+        <p>Most cards on the page carry a free cancellation label, and the site describes a 24-hour cancellation policy plus a value guarantee. That is worth more on a multi-day booking than on a museum ticket, because a two-day tour is the thing most likely to collide with a flight change. Read the label on the product you are buying rather than the banner: flexible cancellation is a property of individual listings here, not a house rule applied to everything. A flexible ticket you will not need is not worth paying extra for; a non-flexible $698 tour booked before your flights are confirmed is worth a second thought. The value guarantee is the other half of that promise, and it is worth reading the wording of both before you assume a cancellation is free.</p>
+        <h2>Six Things to Check on the Card</h2>
+        <ul>
+            <li>The duration line — one hour fifteen and flexible are very different commitments.</li>
+            <li>The language list, because a tour in a language you do not speak is just a walk.</li>
+            <li>The meal count on multi-day trips, since breakfast-only changes the real daily cost.</li>
+            <li>Whether hotel pick-up is included; the site says many experiences offer transfers from your hotel.</li>
+            <li>The review count as well as the score: 4.8 from 99 people is not 4.7 from 4,881.</li>
+            <li>The cancellation flag on that specific listing, not on the category page.</li>
+        </ul>
+        <h2>Where the Catalogue Is Deep Enough to Trust</h2>
+        <p>Depth is a quality signal. London lists 592 experiences, Rome 492, Paris 422 and Barcelona 402, while Amsterdam sits at 371 and New York at 305. A city with hundreds of options is a city where the reviews do their job, because a weak product gets buried. The site covers more than 90 countries, but the sensible first booking is in one of those deep cities: the Sagrada Familia ticket at $37 with a 4.5 from 14,231 reviews, or the Orsay at $25 with a 4.7 from 2,081. High review counts next to a mid-range score are more informative than a perfect score from a handful of bookings.</p>
+        <blockquote><p>Book the format that matches the risk you are taking, not the one with the biggest number crossed out.</p></blockquote>
+        <h2>A Three-Day City, Built Properly</h2>
+        <p>For a city break, buy one anchor ticket per day and leave the rest of the day unscheduled. In Paris that is the Orsay at $25, the Orangerie at $19 and one flexible afternoon; in Barcelona it is the Sagrada Familia at $37 plus a food walk. Do not stack three timed entries into one day, because the queues between them are the part nobody budgets for. Save the multi-day tours for a trip where the tour is the point — a safari from Mombasa at $752, a homestay at Lake Titicaca at $535 — and do not bolt one onto a city break as an afterthought. The deepest catalogues here are the old city-break capitals, and that is not a coincidence: supply follows the number of guides.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/8d07ocQ4i6m1oMNaVg1QP5ZQB6XjtgXs4UNYMTemD7zGs1URoRWe2S233lmny16FZuo2HIA3OZK7x2dOz_a4hnZiJ4dEZdDG9tVlHGrpwXg_c_c?url=https%3A%2F%2Fwww.tuimusement.com%2Fuk%2F" target="_blank" rel="sponsored nofollow noopener">Browse TUI Musement</a></p>
+        </div>
+        <p>Prices, durations and cancellation terms come from the live listings and change with dates and availability, so confirm the details on the product page before booking.</p>
+        <p style="font-size:13px;color:#888;">Tuimusement 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/8d07ocQ4i6m1oMNaVg1QP5ZQB6XjtgXs4UNYMTemD7zGs1URoRWe2S233lmny16FZuo2HIA3OZK7x2dOz_a4hnZiJ4dEZdDG9tVlHGrpwXg_c_c?url=https%3A%2F%2Fwww.tuimusement.com%2Fuk%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Petal Picks</h4>
+                <p>Gentle, independent reviews for beauty, style, home and wellness. Made for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Beauty &amp; Skin</a>
+                <a href="../index.html#cats-sec">Style &amp; Wardrobe</a>
+                <a href="../index.html#cats-sec">Home &amp; Comfort</a>
+                <a href="../index.html#cats-sec">Wellness &amp; Move</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Petal Picks. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

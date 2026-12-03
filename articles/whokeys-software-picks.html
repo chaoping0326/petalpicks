@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WhoKeys: elegir licencia por duración, PC y activación | Petal Picks</title>
+    <meta name="description" content="Perpetua, anual o mensual: cómo leer la duración, el número de PC y la diferencia entre clave CD y cuenta antes de comprar una licencia en WhoKeys.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --bg:#FFF6F9; --card:#fff; --ink:#3D2E44; --ink-soft:#6E5C72; --rose:#F27FB0; --rose-soft:#FFDCEA; --lav:#B49BE6; --lav-soft:#ECE6FF; --mint-soft:#DFF6EE; --peach-soft:#FFE9DC; --shadow:0 18px 40px rgba(186,140,180,.18); --t:all .3s cubic-bezier(.2,.8,.2,1); }
+        body { font-family:'Nunito',sans-serif; background:var(--bg); color:var(--ink); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Fredoka',sans-serif; font-weight:600; line-height:1.15; }
+        .container { max-width:1060px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:99; padding:14px 0; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; background:rgba(255,255,255,.78); backdrop-filter:blur(14px); border-radius:999px; padding:10px 12px 10px 24px; box-shadow:var(--shadow); }
+        .logo { font-family:'Fredoka',sans-serif; font-size:22px; font-weight:700; text-decoration:none; color:var(--ink); }
+        .logo span { color:var(--rose); }
+        .nav-links a { text-decoration:none; font-weight:700; font-size:14.5px; color:var(--ink-soft); padding:9px 16px; border-radius:999px; transition:var(--t); }
+        .nav-links a:hover { background:var(--rose-soft); color:var(--ink); }
+        .article { max-width:760px; margin:44px auto 0; }
+        .chip { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:13px; padding:7px 16px; border-radius:999px; background:var(--rose-soft); color:#b04d7c; margin-bottom:18px; }
+        .article h1 { font-size:44px; margin-bottom:24px; }
+        .article p { font-size:17px; color:var(--ink-soft); margin-bottom:20px; }
+        .article h2 { font-size:27px; margin:38px 0 14px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:9px; font-size:16px; }
+        .note { background:var(--lav-soft); border-radius:24px; padding:22px 26px; margin:28px 0; }
+        .note h4 { font-size:16px; margin-bottom:8px; color:#6a4db8; }
+        .note p { margin:0; font-size:15.5px; }
+        table { width:100%; border-collapse:separate; border-spacing:0; margin:26px 0; background:#fff; border-radius:20px; overflow:hidden; box-shadow:var(--shadow); }
+        th,td { padding:13px 16px; text-align:left; font-size:15px; }
+        th { background:var(--lav-soft); font-family:'Fredoka',sans-serif; font-weight:600; color:#5f45a0; }
+        td { border-top:1px solid #F1E9F3; }
+        .verdict { background:linear-gradient(135deg,#FFE3EF,#E9E2FF); border-radius:28px; padding:30px 32px; margin:34px 0; text-align:center; }
+        .verdict h4 { font-family:'Fredoka',sans-serif; font-size:14px; letter-spacing:1px; text-transform:uppercase; color:#7a5cc4; margin-bottom:6px; }
+        .verdict .n { font-family:'Fredoka',sans-serif; font-size:48px; font-weight:700; color:var(--rose); }
+        .verdict p { margin:12px 0 0; font-size:16px; color:var(--ink); }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin:34px 0; }
+        .pros,.cons { border-radius:26px; padding:26px; }
+        .pros { background:var(--mint-soft); }
+        .cons { background:var(--peach-soft); }
+        .pros h3,.cons h3 { font-size:18px; margin-bottom:14px; }
+        .pros h3 { color:#2e7d63; } .cons h3 { color:#c26a3c; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:8px; }
+        .cta { background:#fff; border-radius:30px; padding:40px 32px; margin:44px 0; text-align:center; box-shadow:var(--shadow); }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--ink-soft); font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:16px; text-decoration:none; padding:16px 36px; border-radius:999px; background:var(--rose); color:#fff; box-shadow:0 12px 26px rgba(242,127,176,.4); transition:var(--t); }
+        .btn:hover { transform:translateY(-3px); }
+        .related { margin-top:52px; }
+        .related h2 { font-size:22px; margin-bottom:18px; }
+        .related a { display:block; background:#fff; border-radius:18px; padding:16px 22px; margin-bottom:12px; text-decoration:none; font-family:'Fredoka',sans-serif; font-weight:600; color:var(--ink); box-shadow:var(--shadow); transition:var(--t); }
+        .related a:hover { transform:translateX(5px); color:var(--rose); }
+        footer { padding:52px 0 30px; margin-top:20px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:30px; }
+        .foot-col h4 { font-size:16px; margin-bottom:14px; }
+        .foot-col p,.foot-col a { color:var(--ink-soft); font-size:14.5px; }
+        .foot-col a { display:block; text-decoration:none; margin-bottom:9px; transition:var(--t); }
+        .foot-col a:hover { color:var(--rose); }
+        .copyright { text-align:center; color:var(--ink-soft); font-size:13px; padding-top:20px; border-top:1px solid rgba(180,155,230,.25); }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Petal<span>&picks</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="chip">Software</span>
+    <h1>WhoKeys: elegir licencia por duración, PC y activación</h1>
+        <p>En WhoKeys no se compra un programa: se compra un permiso para usarlo, y los permisos no valen lo mismo. La misma página reúne licencias perpetuas, suscripciones anuales, planes de un mes, claves CD y cuentas ya creadas. Quien compara solo la cifra más baja suele llevarse la licencia equivocada y lo descubre al activarla, cuando ya no hay margen para cambiarla. La decisión correcta empieza por tres preguntas: cuánto dura, en cuántos equipos y de qué forma llega.</p>
+        <h2>El programa no es la licencia</h2>
+        <p>Un mismo software puede aparecer en tres o cuatro formas distintas, y cada una tiene su propia regla. Una clave perpetua desbloquea la versión comprada y se queda contigo; una suscripción anual o mensual alquila el uso durante un periodo; una cuenta ya activa entrega credenciales en lugar de un código. En el catálogo conviven las tres: Ashampoo PDF Pro 5 llega como licencia lifetime, IObit Driver Booster 14 Pro como un año para un PC, y LightPDF AI, GitMind Pro o PicWish Pro como planes de un mes. Antes de comparar precios, decide cuál de esas formas necesitas.</p>
+        <h2>Perpetua, anual o mensual: la primera decisión</h2>
+        <p>La tabla resume las cuatro familias que aparecen en la tienda. La columna importante no es el precio, sino lo que ocurre cuando pasa el tiempo.</p>
+        <table>
+            <thead><tr><th>Tipo de licencia</th><th>Ejemplos del catálogo</th><th>Qué implica</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Perpetua (lifetime)</td><td>Ashampoo PDF Pro 5 Lifetime license; Ashampoo Photo Commander Pro 27</td><td>Se paga una vez y la versión queda tuya; las actualizaciones de versión futuras no suelen estar incluidas</td></tr>
+            <tr>
+            <td>Anual</td><td>IObit Driver Booster 14 Pro 1 year 1 PC; Filmora Individual Basic Annual Plan; MiniTool Partition Wizard Pro Annual Subscription; MeePDF 1 Year Plan; Reccloud AI Basic Annual Plan</td><td>Vale un año y hay que renovar: si no renuevas, el uso se interrumpe o vuelve a la versión básica</td></tr>
+            <tr>
+            <td>Mensual</td><td>LightPDF AI 1 Month; GitMind Pro 1 Month; PicWish Pro 1 Month</td><td>Sirve para un proyecto o un mes de trabajo: cuesta poco al principio y mucho si olvidas la fecha</td></tr>
+            <tr>
+            <td>Multidispositivo</td><td>Macxvideo AI 1 Year 3 Device; WinX DVD Ripper Platinum 1 Year 3 Device; Aiarty Image Matting 1 Year 3 PCs</td><td>El número de equipos forma parte del precio: léelo antes de pagar</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/e84aAJd5hmEMInzskK6AgYeH6Hv8UQftJULlZk5MKNWujy_aNcazrf9F2jmoLZSYzQENCtJXzQ3Bkufk1pYoqTrH9T4U0geG_bh_b9O5Trg1w_c_c?url=https%3A%2F%2Fes.whokeys.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Whokeys</a>.</p>
+        <h2>Un PC o tres dispositivos: el detalle que más cuesta</h2>
+        <p>El sufijo de la ficha es la parte que menos se lee y la que más se nota después. <strong>1 PC</strong> significa un ordenador: la licencia se ata a esa máquina, y cambiarla o formatearla puede exigir una activación nueva. <strong>3 Device</strong> significa que puedes instalar en tres equipos, sean PC, tablet o móvil según el programa. <strong>Account Global 1 Device</strong>, como en Office 365, indica una cuenta con un solo dispositivo vinculado. Si tienes un portátil, pagar por tres dispositivos es dinero invertido en un permiso que no usarás; si trabajas entre casa y oficina, la cuenta cambia por completo.</p>
+        <h2>Clave CD o cuenta: dos cosas distintas</h2>
+        <p>En el catálogo aparecen MS Office 365 Account Global 1 Device, Office 2024 Professional Plus CD Key Global y Office 2024 Professional Plus LTSC CD Key. Parecen tres nombres del mismo producto y son tres objetos diferentes. La clave CD se introduce en el programa y activa la copia instalada en ese equipo; la cuenta llega con credenciales ya creadas y se usa tal cual, sin convertirla en tu cuenta personal. La sigla LTSC identifica una versión de soporte a largo plazo, pensada para quien no quiere cambios de funciones con el tiempo: es la elección de una oficina con equipos fijos, no la de quien quiere novedades cada año. Elige por lo que vas a hacer con el ordenador, no por el nombre que suene más reciente.</p>
+        <h2>La activación, paso a paso</h2>
+        <p>La activación es el momento en que la licencia se convierte en un programa que funciona, y conviene llegar preparado. Estos son los pasos que evitan la mayoría de los problemas:</p>
+        <ul>
+            <li>Comprueba si la entrega llega por correo o desde el área de cuenta del sitio.</li>
+            <li>Revisa idioma y región: Global no siempre significa interfaz en español.</li>
+            <li>Activa pronto: una clave guardada durante meses es más difícil de reclamar si falla.</li>
+            <li>Guarda la confirmación del pedido y el mensaje con el código, con fecha y hora.</li>
+            <li>Desinstala la versión de prueba antes de activar, para evitar conflictos.</li>
+            <li>Lee si el soporte está incluido y durante cuánto tiempo.</li>
+        </ul>
+        <h2>La ficha del producto, línea por línea</h2>
+        <p>La ficha está escrita de forma compacta y hay que leerla como un contrato, no como una descripción. Busca cuatro datos: la duración (lifetime, 1 year, 1 month), el número de dispositivos o PC, la forma de entrega (clave o cuenta) y la compatibilidad con el sistema operativo. Si falta uno de esos cuatro, el riesgo es tuyo: un plan anual sin fecha de caducidad escrita, o una cuenta sin indicación del número de dispositivos, son detalles que parecen secundarios y se vuelven centrales en la renovación. Ante la duda, mejor una licencia más pequeña pero clara que un paquete grande y ambiguo.</p>
+        <h2>Los errores que cuestan más que la licencia</h2>
+        <p>El primero es comprar la licencia más barata sin leer la duración: un plan mensual para un programa que usas a diario cuesta, en un año, más que una licencia perpetua. El segundo es comprar una perpetua para un software que vas a abandonar en seis meses: ahí el ahorro no existe. El tercero es olvidar la renovación, porque la suscripción caduca en silencio y el programa deja de funcionar en el peor momento. El cuarto es comprar una cuenta para un ordenador compartido en casa o en la oficina: las credenciales son una sola y los dispositivos no. En la página aparecen ofertas por unos 10 dólares: a ese precio suele comprarse un plan breve, no una licencia definitiva, y está bien si es lo que buscabas.</p>
+        <blockquote><p>Una licencia no es el programa: es el permiso para usarlo, y las condiciones importan más que el precio.</p></blockquote>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/e84aAJd5hmEMInzskK6AgYeH6Hv8UQftJULlZk5MKNWujy_aNcazrf9F2jmoLZSYzQENCtJXzQ3Bkufk1pYoqTrH9T4U0geG_bh_b9O5Trg1w_c_c?url=https%3A%2F%2Fes.whokeys.com%2F" target="_blank" rel="sponsored nofollow noopener">Ir a la tienda WhoKeys</a></p>
+        </div>
+        <p>Decide primero la forma —perpetua, anual o mensual—, después el número de dispositivos, luego si va ligada a una cuenta o a una máquina, y solo al final mira el precio. Una licencia de 1 PC instalada en dos ordenadores no es una ganga: es un problema que aparece en la primera actualización. Los precios y las condiciones cambian, así que revisa la ficha del producto antes de completar el pedido.</p>
+        <p style="font-size:13px;color:#888;">Whokeys 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/e84aAJd5hmEMInzskK6AgYeH6Hv8UQftJULlZk5MKNWujy_aNcazrf9F2jmoLZSYzQENCtJXzQ3Bkufk1pYoqTrH9T4U0geG_bh_b9O5Trg1w_c_c?url=https%3A%2F%2Fes.whokeys.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Petal Picks</h4>
+                <p>Gentle, independent reviews for beauty, style, home and wellness. Made for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Beauty &amp; Skin</a>
+                <a href="../index.html#cats-sec">Style &amp; Wardrobe</a>
+                <a href="../index.html#cats-sec">Home &amp; Comfort</a>
+                <a href="../index.html#cats-sec">Wellness &amp; Move</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Petal Picks. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

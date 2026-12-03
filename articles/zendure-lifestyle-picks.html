@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Balkonkraftwerk-Speicher: welche Größe Sie wirklich brauchen | Petal Picks</title>
+    <meta name="description" content="Speicher fürs Balkonkraftwerk richtig dimensionieren: Tagesverbrauch ermitteln, Grundlast prüfen und Wallbox und Speicher sauber auseinanderhalten.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --bg:#FFF6F9; --card:#fff; --ink:#3D2E44; --ink-soft:#6E5C72; --rose:#F27FB0; --rose-soft:#FFDCEA; --lav:#B49BE6; --lav-soft:#ECE6FF; --mint-soft:#DFF6EE; --peach-soft:#FFE9DC; --shadow:0 18px 40px rgba(186,140,180,.18); --t:all .3s cubic-bezier(.2,.8,.2,1); }
+        body { font-family:'Nunito',sans-serif; background:var(--bg); color:var(--ink); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Fredoka',sans-serif; font-weight:600; line-height:1.15; }
+        .container { max-width:1060px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:99; padding:14px 0; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; background:rgba(255,255,255,.78); backdrop-filter:blur(14px); border-radius:999px; padding:10px 12px 10px 24px; box-shadow:var(--shadow); }
+        .logo { font-family:'Fredoka',sans-serif; font-size:22px; font-weight:700; text-decoration:none; color:var(--ink); }
+        .logo span { color:var(--rose); }
+        .nav-links a { text-decoration:none; font-weight:700; font-size:14.5px; color:var(--ink-soft); padding:9px 16px; border-radius:999px; transition:var(--t); }
+        .nav-links a:hover { background:var(--rose-soft); color:var(--ink); }
+        .article { max-width:760px; margin:44px auto 0; }
+        .chip { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:13px; padding:7px 16px; border-radius:999px; background:var(--rose-soft); color:#b04d7c; margin-bottom:18px; }
+        .article h1 { font-size:44px; margin-bottom:24px; }
+        .article p { font-size:17px; color:var(--ink-soft); margin-bottom:20px; }
+        .article h2 { font-size:27px; margin:38px 0 14px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:9px; font-size:16px; }
+        .note { background:var(--lav-soft); border-radius:24px; padding:22px 26px; margin:28px 0; }
+        .note h4 { font-size:16px; margin-bottom:8px; color:#6a4db8; }
+        .note p { margin:0; font-size:15.5px; }
+        table { width:100%; border-collapse:separate; border-spacing:0; margin:26px 0; background:#fff; border-radius:20px; overflow:hidden; box-shadow:var(--shadow); }
+        th,td { padding:13px 16px; text-align:left; font-size:15px; }
+        th { background:var(--lav-soft); font-family:'Fredoka',sans-serif; font-weight:600; color:#5f45a0; }
+        td { border-top:1px solid #F1E9F3; }
+        .verdict { background:linear-gradient(135deg,#FFE3EF,#E9E2FF); border-radius:28px; padding:30px 32px; margin:34px 0; text-align:center; }
+        .verdict h4 { font-family:'Fredoka',sans-serif; font-size:14px; letter-spacing:1px; text-transform:uppercase; color:#7a5cc4; margin-bottom:6px; }
+        .verdict .n { font-family:'Fredoka',sans-serif; font-size:48px; font-weight:700; color:var(--rose); }
+        .verdict p { margin:12px 0 0; font-size:16px; color:var(--ink); }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin:34px 0; }
+        .pros,.cons { border-radius:26px; padding:26px; }
+        .pros { background:var(--mint-soft); }
+        .cons { background:var(--peach-soft); }
+        .pros h3,.cons h3 { font-size:18px; margin-bottom:14px; }
+        .pros h3 { color:#2e7d63; } .cons h3 { color:#c26a3c; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:8px; }
+        .cta { background:#fff; border-radius:30px; padding:40px 32px; margin:44px 0; text-align:center; box-shadow:var(--shadow); }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--ink-soft); font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:16px; text-decoration:none; padding:16px 36px; border-radius:999px; background:var(--rose); color:#fff; box-shadow:0 12px 26px rgba(242,127,176,.4); transition:var(--t); }
+        .btn:hover { transform:translateY(-3px); }
+        .related { margin-top:52px; }
+        .related h2 { font-size:22px; margin-bottom:18px; }
+        .related a { display:block; background:#fff; border-radius:18px; padding:16px 22px; margin-bottom:12px; text-decoration:none; font-family:'Fredoka',sans-serif; font-weight:600; color:var(--ink); box-shadow:var(--shadow); transition:var(--t); }
+        .related a:hover { transform:translateX(5px); color:var(--rose); }
+        footer { padding:52px 0 30px; margin-top:20px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:30px; }
+        .foot-col h4 { font-size:16px; margin-bottom:14px; }
+        .foot-col p,.foot-col a { color:var(--ink-soft); font-size:14.5px; }
+        .foot-col a { display:block; text-decoration:none; margin-bottom:9px; transition:var(--t); }
+        .foot-col a:hover { color:var(--rose); }
+        .copyright { text-align:center; color:var(--ink-soft); font-size:13px; padding-top:20px; border-top:1px solid rgba(180,155,230,.25); }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Petal<span>&picks</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="chip">Home Tech</span>
+    <h1>Balkonkraftwerk-Speicher: welche Größe Sie wirklich brauchen</h1>
+        <p>Die meisten Speicher werden <em>zu groß</em> gekauft, nicht zu klein. Wer im Shop die Kapazitätsskala von klein nach groß durchgeht, landet fast automatisch bei einem Modell, das den eigenen Verbrauch um ein Vielfaches übersteigt. Dabei entscheidet nicht die Zahl auf dem Datenblatt, sondern die Frage, wie viel Strom in Ihrer Wohnung zwischen Sonnenuntergang und Sonnenaufgang tatsächlich verbraucht wird. Genau daran sollte die Auswahl beginnen.</p>
+        <h2>Was im Sortiment eigentlich was ist</h2>
+        <p>Der offizielle Zendure-Store in Deutschland bündelt drei Dinge, die leicht durcheinandergehen: Speicher für das Balkonkraftwerk, ein Energiemanagementsystem fürs Haus und Ladeinfrastruktur fürs Auto. Die SolarFlow-Modelle sind die Speicherseite. Der PowerHub gehört zur Steuerung. Die EVFlow AC Smart Wallbox ist dagegen keine Speicherlösung, sondern eine Wallbox – sie lädt das Fahrzeug, sie speichert nichts für den Abend.</p>
+        <p>Diese Unterscheidung ist der erste Filter. Wer abends den Kühlschrank versorgen will, braucht einen Speicher. Wer nachts ein Auto laden will, braucht eine Wallbox und eine passende Absicherung. Wer beides will, kauft zweimal – und sollte die Reihenfolge bewusst wählen, statt beides in einer Bestellung zu vermischen. Im Zweifel gilt: erst den Speicher, weil er jeden Abend arbeitet, die Wallbox nur an den Tagen mit Fahrzeug.</p>
+        <h2>Kapazität in drei Schritten bestimmen</h2>
+        <p>Erster Schritt: den Tagesverbrauch in Kilowattstunden aus einer echten Abrechnung ablesen, nicht schätzen. Zweiter Schritt: die Grundlast messen, also das, was nachts läuft, wenn niemand zu Hause ist. Dritter Schritt: die Modulleistung dagegenhalten. Erst wenn diese drei Zahlen bekannt sind, sagt eine Kapazitätsangabe etwas aus. Ein Speicher, der größer ist als der Nachtverbrauch, wird nie voll genutzt; einer, der deutlich kleiner ist, deckt nur die ersten Stunden ab.</p>
+        <h2>Die vier Zahlen, die zählen</h2>
+        <table>
+            <thead><tr><th>Kennzahl</th><th>Woher nehmen</th><th>Typische Fehlannahme</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Nachtverbrauch</td><td>Zählerstand am Abend und am Morgen vergleichen</td><td>Der Jahresverbrauch geteilt durch 365 reiche als Schätzung</td></tr>
+            <tr>
+            <td>Grundlast</td><td>Eine Stunde ohne Geräte messen, dann hochrechnen</td><td>Standby-Geräte seien zu vernachlässigen</td></tr>
+            <tr>
+            <td>Modulleistung</td><td>Die tatsächlich installierten Module zählen</td><td>Die Peak-Angabe komme im Winter an</td></tr>
+            <tr>
+            <td>Abregelung</td><td>Die Vorgaben des eigenen Netzbetreibers klären</td><td>Mehr Speicher löse das Problem der Mittagsspitze</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/ecffnkIhZoy1Jr07UOIPrxEaQF2inXql5uQh5jVeP41Gv_aRxZEStTtz1gR2tq4XtXgIgU_bW8pIkzkryKDie_ayDfvWRFZHRB2twCec_a3QYQ_c_c?url=https%3A%2F%2Fzendure.de%2F" target="_blank" rel="sponsored nofollow noopener">Shop Zendure</a>.</p>
+        <h2>Montage, Zählerkasten und die eigene Grenze</h2>
+        <p>Nicht jeder Aufbau ist ein Wochenendprojekt. Ein Speicher, der an eine vorhandene Steckdose geht, ist in einer Stunde angeschlossen. Sobald aber ein eigener Stromkreis, ein zusätzlicher Zähler oder eine feste Leitung nötig wird, brauchen Sie jemanden mit Zulassung. Klären Sie vor der Bestellung, wer welche Arbeit übernimmt: Der Shop liefert das Gerät, nicht die Elektroinstallation. Wer das verwechselt, steht mit einem gelieferten Speicher vor einem Kasten, den er nicht anfassen darf. Fragen Sie außerdem, was die Anlage nach einem Umzug braucht, denn ein Speicher ist kein Möbelstück, das man einfach mitnimmt.</p>
+        <h2>Sommer und Winter: die Auslegung entscheidet sich am Rand</h2>
+        <p>Die meisten Berechnungen gehen vom Sommer aus, weil dort die Ernte kommt. Gekauft wird aber für den Rand der Saison. Im März und im Oktober liefern die Module deutlich weniger, während der Verbrauch durch Heizung, Licht und längere Abende steigt. Ein Speicher, der im Juni drei Tage Autarkie bringt, bringt im Oktober vielleicht einen halben. Wer das vorher durchrechnet, wählt oft eine Nummer kleiner und ist im Winter trotzdem zufrieden, weil die Erwartung gestimmt hat.</p>
+        <p>Zweiter Randfall: der Urlaub. Steht die Wohnung zwei Wochen leer, wird der Speicher voll und bleibt voll. Das ist kein Schaden, aber es zeigt, dass die Anlage ohne Verbrauch nichts leistet. Prüfen Sie deshalb vor dem Kauf, ob der Speicher in dieser Zeit sinnvoll weiterarbeitet, ob er sich bewusst abschalten lässt und was die Steuerung danach wieder tut.</p>
+        <h2>Plug-and-Play heißt nicht ohne Vorbereitung</h2>
+        <p>Der Reiz der Kategorie ist, dass die Anlage ohne Handwerker in Betrieb geht. Trotzdem gibt es drei Dinge, die vor dem Kauf geklärt sein sollten: wo der Speicher steht, wie er angeschlossen wird und was der Netzbetreiber für die Anmeldung verlangt. Ein Speicher im Keller braucht ein Kabel, das dorthin kommt. Ein Gerät am Balkon braucht eine Steckdose, die nicht mit der Waschmaschine geteilt wird.</p>
+        <p>Prüfen Sie außerdem, ob die vorhandene Grundinstallation die geplante Leistung überhaupt aufnimmt. Bei älteren Wohnungen ist der Zählerkasten oft der Engpass, nicht das Gerät. Das ist kein Ausschlusskriterium, aber es entscheidet, ob Sie mit dem günstigsten Modell starten können oder erst die Installation anpassen müssen.</p>
+        <h2>Garantie, Zubehör und die Frage nach dem Zubehörkauf</h2>
+        <p>Bei den Solarmodulen nennt der Shop eine Garantie von zwölf Jahren und eine Schutzart von IP68. Solche Angaben sind nur so viel wert wie die Bedingungen dahinter: Lesen Sie die Garantiebestimmungen und die Rücksendebedingungen, bevor Sie bestellen, nicht danach. Der Store stellt beide Seiten separat bereit, was die Prüfung einfach macht.</p>
+        <p>Zubehör ist der zweite Kostenblock, der gern übersehen wird: Halterungen, Kabel, ein zweiter Zähler oder eine Steuerungseinheit. Rechnen Sie ihn in den Gesamtpreis ein, bevor Sie Modelle vergleichen. Ein günstiger Speicher mit teurem Zubehör ist am Ende nicht günstiger, sondern nur schlechter dokumentiert.</p>
+        <h2>Was nicht in die erste Bestellung gehört</h2>
+        <ul>
+            <li>Kein zweiter Speicher vor der ersten vollen Abrechnungsperiode – erst dann zeigt sich der echte Nachtverbrauch.</li>
+            <li>Keine Wallbox im selben Schritt, solange die Absicherung im Haus nicht geklärt ist.</li>
+            <li>Kein Set mit Zubehör, das Sie nicht einzeln geprüft haben, nur weil es im Bundle günstiger aussieht.</li>
+            <li>Keine Bestellung allein wegen eines Rabatts: der Shop wirbt mit hohen Nachlässen, die Auslegung ändert das nicht.</li>
+            <li>Keine Erweiterung ohne Blick auf die Wechselrichter-Kompatibilität, wenn Sie bereits eine Anlage betreiben.</li>
+        </ul>
+        <blockquote><p>Ein Speicher wird nicht nach der Zahl auf dem Datenblatt gewählt, sondern nach dem Strom, den Sie nach Sonnenuntergang tatsächlich brauchen.</p></blockquote>
+        <h2>Die Reihenfolge, die funktioniert</h2>
+        <p>Messen Sie zuerst den Nachtverbrauch, dann die Grundlast, dann die Modulleistung. Erst danach vergleichen Sie Kapazitäten und Preise. Wer diese Reihenfolge einhält, kauft meist <strong>eine Nummer kleiner</strong> als geplant – und deckt den eigenen Bedarf trotzdem besser ab. Die Wallbox kommt zuletzt, weil sie ein anderes Problem löst, und ein zweiter Speicher frühestens nach der ersten vollen Abrechnungsperiode.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/ecffnkIhZoy1Jr07UOIPrxEaQF2inXql5uQh5jVeP41Gv_aRxZEStTtz1gR2tq4XtXgIgU_bW8pIkzkryKDie_ayDfvWRFZHRB2twCec_a3QYQ_c_c?url=https%3A%2F%2Fzendure.de%2F" target="_blank" rel="sponsored nofollow noopener">Zum Zendure Shop</a></p>
+        </div>
+        <p>Die Angaben zu Sortiment, Garantie und Rückgabe stammen aus den Seiten des offiziellen Shops. Preise und Aktionen ändern sich, deshalb gilt der Preis auf der Produktseite zum Zeitpunkt der Bestellung.</p>
+        <p style="font-size:13px;color:#888;">Zendure 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/ecffnkIhZoy1Jr07UOIPrxEaQF2inXql5uQh5jVeP41Gv_aRxZEStTtz1gR2tq4XtXgIgU_bW8pIkzkryKDie_ayDfvWRFZHRB2twCec_a3QYQ_c_c?url=https%3A%2F%2Fzendure.de%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Petal Picks</h4>
+                <p>Gentle, independent reviews for beauty, style, home and wellness. Made for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Beauty &amp; Skin</a>
+                <a href="../index.html#cats-sec">Style &amp; Wardrobe</a>
+                <a href="../index.html#cats-sec">Home &amp; Comfort</a>
+                <a href="../index.html#cats-sec">Wellness &amp; Move</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Petal Picks. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

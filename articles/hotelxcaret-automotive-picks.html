@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hoteles Xcaret: cuál elegir según tu viaje | Petal Picks</title>
+    <meta name="description" content="Hotel Xcaret México, Arte o La Casa de la Playa: qué cambia en cada uno, qué incluye All-Fun Inclusive y cómo elegir sin pagar por lo que no vas a usar.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --bg:#FFF6F9; --card:#fff; --ink:#3D2E44; --ink-soft:#6E5C72; --rose:#F27FB0; --rose-soft:#FFDCEA; --lav:#B49BE6; --lav-soft:#ECE6FF; --mint-soft:#DFF6EE; --peach-soft:#FFE9DC; --shadow:0 18px 40px rgba(186,140,180,.18); --t:all .3s cubic-bezier(.2,.8,.2,1); }
+        body { font-family:'Nunito',sans-serif; background:var(--bg); color:var(--ink); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Fredoka',sans-serif; font-weight:600; line-height:1.15; }
+        .container { max-width:1060px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:99; padding:14px 0; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; background:rgba(255,255,255,.78); backdrop-filter:blur(14px); border-radius:999px; padding:10px 12px 10px 24px; box-shadow:var(--shadow); }
+        .logo { font-family:'Fredoka',sans-serif; font-size:22px; font-weight:700; text-decoration:none; color:var(--ink); }
+        .logo span { color:var(--rose); }
+        .nav-links a { text-decoration:none; font-weight:700; font-size:14.5px; color:var(--ink-soft); padding:9px 16px; border-radius:999px; transition:var(--t); }
+        .nav-links a:hover { background:var(--rose-soft); color:var(--ink); }
+        .article { max-width:760px; margin:44px auto 0; }
+        .chip { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:13px; padding:7px 16px; border-radius:999px; background:var(--rose-soft); color:#b04d7c; margin-bottom:18px; }
+        .article h1 { font-size:44px; margin-bottom:24px; }
+        .article p { font-size:17px; color:var(--ink-soft); margin-bottom:20px; }
+        .article h2 { font-size:27px; margin:38px 0 14px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:9px; font-size:16px; }
+        .note { background:var(--lav-soft); border-radius:24px; padding:22px 26px; margin:28px 0; }
+        .note h4 { font-size:16px; margin-bottom:8px; color:#6a4db8; }
+        .note p { margin:0; font-size:15.5px; }
+        table { width:100%; border-collapse:separate; border-spacing:0; margin:26px 0; background:#fff; border-radius:20px; overflow:hidden; box-shadow:var(--shadow); }
+        th,td { padding:13px 16px; text-align:left; font-size:15px; }
+        th { background:var(--lav-soft); font-family:'Fredoka',sans-serif; font-weight:600; color:#5f45a0; }
+        td { border-top:1px solid #F1E9F3; }
+        .verdict { background:linear-gradient(135deg,#FFE3EF,#E9E2FF); border-radius:28px; padding:30px 32px; margin:34px 0; text-align:center; }
+        .verdict h4 { font-family:'Fredoka',sans-serif; font-size:14px; letter-spacing:1px; text-transform:uppercase; color:#7a5cc4; margin-bottom:6px; }
+        .verdict .n { font-family:'Fredoka',sans-serif; font-size:48px; font-weight:700; color:var(--rose); }
+        .verdict p { margin:12px 0 0; font-size:16px; color:var(--ink); }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin:34px 0; }
+        .pros,.cons { border-radius:26px; padding:26px; }
+        .pros { background:var(--mint-soft); }
+        .cons { background:var(--peach-soft); }
+        .pros h3,.cons h3 { font-size:18px; margin-bottom:14px; }
+        .pros h3 { color:#2e7d63; } .cons h3 { color:#c26a3c; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:8px; }
+        .cta { background:#fff; border-radius:30px; padding:40px 32px; margin:44px 0; text-align:center; box-shadow:var(--shadow); }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--ink-soft); font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:16px; text-decoration:none; padding:16px 36px; border-radius:999px; background:var(--rose); color:#fff; box-shadow:0 12px 26px rgba(242,127,176,.4); transition:var(--t); }
+        .btn:hover { transform:translateY(-3px); }
+        .related { margin-top:52px; }
+        .related h2 { font-size:22px; margin-bottom:18px; }
+        .related a { display:block; background:#fff; border-radius:18px; padding:16px 22px; margin-bottom:12px; text-decoration:none; font-family:'Fredoka',sans-serif; font-weight:600; color:var(--ink); box-shadow:var(--shadow); transition:var(--t); }
+        .related a:hover { transform:translateX(5px); color:var(--rose); }
+        footer { padding:52px 0 30px; margin-top:20px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:30px; }
+        .foot-col h4 { font-size:16px; margin-bottom:14px; }
+        .foot-col p,.foot-col a { color:var(--ink-soft); font-size:14.5px; }
+        .foot-col a { display:block; text-decoration:none; margin-bottom:9px; transition:var(--t); }
+        .foot-col a:hover { color:var(--rose); }
+        .copyright { text-align:center; color:var(--ink-soft); font-size:13px; padding-top:20px; border-top:1px solid rgba(180,155,230,.25); }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Petal<span>&picks</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="chip">Travel</span>
+    <h1>Hoteles Xcaret: cuál elegir según tu viaje</h1>
+        <p>Elegir hotel en la Riviera Maya suele empezar por el precio y terminar por el buffet. En Hoteles Xcaret la decisión es distinta: los tres alojamientos — Hotel Xcaret México, Hotel Xcaret Arte y La Casa de la Playa — comparten el mismo concepto All-Fun Inclusive™, pero cambian el público, el tamaño y el tipo de día que vas a tener. Antes de mirar tarifas conviene entender qué se compra en cada uno, porque los parques incluidos son los mismos y la diferencia está en todo lo demás.</p>
+        <h2>Qué incluye All-Fun Inclusive™, sin adornos</h2>
+        <p>El concepto añade a un todo incluido convencional el acceso ilimitado a los parques de Grupo Xcaret — Xcaret, Xel-Há, Xplor, Xplor Fuego, Xenses, Xoxi y Xenotes — además de los ferris de Xcaret Xailing entre Cancún e Isla Mujeres y entre Playa del Carmen y Cozumel, con transporte de ida y vuelta a los parques y al aeropuerto. Se suma la oferta del Culinary Group, con chefs mexicanos e internacionales. La letra pequeña que importa: el concepto tiene detalles distintos en cada hotel y según la categoría de suite que reserves.</p>
+        <h2>Los tres hoteles, comparados</h2>
+        <table>
+            <thead><tr><th>Hotel</th><th>Para quién</th><th>Qué lo distingue</th><th>Tamaño</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Hotel Xcaret México</td><td>Familias y grupos</td><td>Hasta 20 restaurantes, instalaciones nuevas, premio Five Diamond de AAA</td><td>Suites de diseño contemporáneo</td></tr>
+            <tr>
+            <td>Hotel Xcaret Arte</td><td>Adultos y adolescentes desde 16 años</td><td>Homenaje a artistas mexicanos, artesanía de talento local</td><td>900 suites</td></tr>
+            <tr>
+            <td>La Casa de la Playa</td><td>Solo adultos, viaje en pareja</td><td>Hotel boutique, servicio íntimo, diseño ecointegrador</td><td>63 suites frente al Caribe</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/99beZ0_aKrIH9mNcAK5iiA1VTCft8TJ_a7atDgSr8me17iqQ1AwGqeB7oG1FO7re65KquUhWJT3r6K5iIIdEV5yzLTHo0PtgA2PUV2Uhzp7g_c_c?url=https%3A%2F%2Fwww.hotelxcaret.com%2Fes%2F" target="_blank" rel="sponsored nofollow noopener">Shop Hotelxcaret</a>.</p>
+        <p>La tabla ordena la decisión en treinta segundos: si viajas con niños, el primero; si viajas con adolescentes o en pareja y te interesa el arte y el diseño, el segundo; si buscas silencio y pocas habitaciones, el tercero. Ninguna de las tres respuestas depende del precio, y esa es justamente la idea.</p>
+        <h2>Hotel Xcaret México: el de la familia</h2>
+        <p>Es el más grande de los tres y el que más cambia: la página anuncia instalaciones nuevas, más restaurantes, más bares y más entretenimiento para toda la familia, hasta 20 restaurantes. Si el viaje incluye niños pequeños, este es el punto de partida, y hay una promoción concreta de menores que se alojan gratis que conviene revisar antes de comparar precios, porque mueve la cuenta más que cualquier descuento puntual. La categoría de suite decide cuánto del hotel usas: no es lo mismo una suite estándar que una con acceso a las Casas.</p>
+        <h2>Hotel Xcaret Arte: adultos, con matiz</h2>
+        <p>Arte se presenta como homenaje a los mejores artistas de México en un formato solo para adultos que, sin embargo, admite adolescentes desde los 16 años. Ese matiz es la diferencia práctica con La Casa de la Playa: puedes viajar con un hijo adolescente y seguir en un hotel de ambiente adulto. Las 900 suites están diseñadas en estilo mexicano contemporáneo con artesanía de talento local, y el conjunto se entiende mejor como una galería habitable que como un resort de playa al uso.</p>
+        <h2>La Casa de la Playa: 63 suites y otra lógica</h2>
+        <p>Sesenta y tres suites frente al Caribe cambian la experiencia entera: menos colas, menos restaurantes, más atención por huésped. Es un hotel boutique solo para adultos, con diseño ecointegrador y amenidades premium, pensado para quien ya conoce los parques y quiere que el hotel sea el destino y no la base de operaciones. Si tu plan es pasar cinco días entre Xcaret y Xenotes, este no es el hotel; si el plan es no hacer nada con interrupciones, sí lo es.</p>
+        <h2>Las Casas: Casa Fuego y Casa de los Artistas</h2>
+        <p>Dentro de los dos hoteles grandes hay espacios con personalidad propia. Casa Fuego, en Hotel Xcaret México, destaca por su ubicación frente al mar, dos piscinas privadas, la cúpula translúcida y un restaurante de autor. Casa de los Artistas, en Arte, suma taller de pintura, biblioteca, piscina privada con vista al mar y acceso a Kibi Kibi. Aviso útil: la asignación de Casa se gestiona por categoría de suite y se confirma a la llegada, salvo en las suites de Casa Fuego y Casa de los Artistas, que se reservan como tales.</p>
+        <h2>Cómo decidir en cuatro preguntas</h2>
+        <ul>
+            <li>¿Viajas con niños? Hotel Xcaret México, y revisa la promoción de menores antes de comparar tarifas.</li>
+            <li>¿Viajas con adolescentes de 16 años o más? Hotel Xcaret Arte es la única opción adulta que los admite.</li>
+            <li>¿El hotel es el plan? La Casa de la Playa, con 63 suites y servicio boutique.</li>
+            <li>¿Quieres una Casa concreta? Resérvala como categoría; si no, se asigna a la llegada.</li>
+        </ul>
+        <h2>Qué no elegir</h2>
+        <p>No elijas Arte si el viaje incluye niños pequeños: el formato es solo para adultos. No elijas La Casa de la Playa si piensas pasar el día entero fuera, porque estarás pagando un hotel que apenas vas a usar. Y no reserves una categoría superior esperando que eso decida la Casa, porque la asignación se confirma al llegar. Tampoco bases la elección en el número de restaurantes si vas a comer en los parques la mitad de los días.</p>
+        <blockquote><p>En los tres hoteles los parques son los mismos. Lo que cambia es la habitación a la que vuelves.</p></blockquote>
+        <h2>Resumen</h2>
+        <p>Los parques, los ferris y el transporte ya están en los tres hoteles; lo que compras al elegir uno es el público, el tamaño y el ritmo del día. Familia, Arte o boutique: decide eso primero y las tarifas se vuelven una comparación entre tres cosas parecidas, en lugar de tres cosas distintas. La sostenibilidad, con el sello EarthCheck y los programas de conservación, es el mismo argumento en los tres y no ayuda a elegir.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/99beZ0_aKrIH9mNcAK5iiA1VTCft8TJ_a7atDgSr8me17iqQ1AwGqeB7oG1FO7re65KquUhWJT3r6K5iIIdEV5yzLTHo0PtgA2PUV2Uhzp7g_c_c?url=https%3A%2F%2Fwww.hotelxcaret.com%2Fes%2F" target="_blank" rel="sponsored nofollow noopener">Ver Hoteles Xcaret</a></p>
+        </div>
+        <p>Los nombres de hoteles, colecciones y promociones citados son los que aparecían en la web en el momento de escribir; la disponibilidad de Casas y las ofertas exclusivas cambian por temporada, así que confirma las condiciones al reservar.</p>
+        <p style="font-size:13px;color:#888;">Hotelxcaret 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/99beZ0_aKrIH9mNcAK5iiA1VTCft8TJ_a7atDgSr8me17iqQ1AwGqeB7oG1FO7re65KquUhWJT3r6K5iIIdEV5yzLTHo0PtgA2PUV2Uhzp7g_c_c?url=https%3A%2F%2Fwww.hotelxcaret.com%2Fes%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Petal Picks</h4>
+                <p>Gentle, independent reviews for beauty, style, home and wellness. Made for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Beauty &amp; Skin</a>
+                <a href="../index.html#cats-sec">Style &amp; Wardrobe</a>
+                <a href="../index.html#cats-sec">Home &amp; Comfort</a>
+                <a href="../index.html#cats-sec">Wellness &amp; Move</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Petal Picks. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

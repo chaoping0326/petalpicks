@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Symbol.ua: як зібрати замовлення без повернень | Petal Picks</title>
+    <meta name="description" content="П'ять товарів у кошику, доставка Новою Поштою, примірка перед оплатою і 14 днів на повернення: практичний порядок покупки в інтернет-магазині Symbol.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --bg:#FFF6F9; --card:#fff; --ink:#3D2E44; --ink-soft:#6E5C72; --rose:#F27FB0; --rose-soft:#FFDCEA; --lav:#B49BE6; --lav-soft:#ECE6FF; --mint-soft:#DFF6EE; --peach-soft:#FFE9DC; --shadow:0 18px 40px rgba(186,140,180,.18); --t:all .3s cubic-bezier(.2,.8,.2,1); }
+        body { font-family:'Nunito',sans-serif; background:var(--bg); color:var(--ink); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Fredoka',sans-serif; font-weight:600; line-height:1.15; }
+        .container { max-width:1060px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:99; padding:14px 0; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; background:rgba(255,255,255,.78); backdrop-filter:blur(14px); border-radius:999px; padding:10px 12px 10px 24px; box-shadow:var(--shadow); }
+        .logo { font-family:'Fredoka',sans-serif; font-size:22px; font-weight:700; text-decoration:none; color:var(--ink); }
+        .logo span { color:var(--rose); }
+        .nav-links a { text-decoration:none; font-weight:700; font-size:14.5px; color:var(--ink-soft); padding:9px 16px; border-radius:999px; transition:var(--t); }
+        .nav-links a:hover { background:var(--rose-soft); color:var(--ink); }
+        .article { max-width:760px; margin:44px auto 0; }
+        .chip { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:13px; padding:7px 16px; border-radius:999px; background:var(--rose-soft); color:#b04d7c; margin-bottom:18px; }
+        .article h1 { font-size:44px; margin-bottom:24px; }
+        .article p { font-size:17px; color:var(--ink-soft); margin-bottom:20px; }
+        .article h2 { font-size:27px; margin:38px 0 14px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:9px; font-size:16px; }
+        .note { background:var(--lav-soft); border-radius:24px; padding:22px 26px; margin:28px 0; }
+        .note h4 { font-size:16px; margin-bottom:8px; color:#6a4db8; }
+        .note p { margin:0; font-size:15.5px; }
+        table { width:100%; border-collapse:separate; border-spacing:0; margin:26px 0; background:#fff; border-radius:20px; overflow:hidden; box-shadow:var(--shadow); }
+        th,td { padding:13px 16px; text-align:left; font-size:15px; }
+        th { background:var(--lav-soft); font-family:'Fredoka',sans-serif; font-weight:600; color:#5f45a0; }
+        td { border-top:1px solid #F1E9F3; }
+        .verdict { background:linear-gradient(135deg,#FFE3EF,#E9E2FF); border-radius:28px; padding:30px 32px; margin:34px 0; text-align:center; }
+        .verdict h4 { font-family:'Fredoka',sans-serif; font-size:14px; letter-spacing:1px; text-transform:uppercase; color:#7a5cc4; margin-bottom:6px; }
+        .verdict .n { font-family:'Fredoka',sans-serif; font-size:48px; font-weight:700; color:var(--rose); }
+        .verdict p { margin:12px 0 0; font-size:16px; color:var(--ink); }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin:34px 0; }
+        .pros,.cons { border-radius:26px; padding:26px; }
+        .pros { background:var(--mint-soft); }
+        .cons { background:var(--peach-soft); }
+        .pros h3,.cons h3 { font-size:18px; margin-bottom:14px; }
+        .pros h3 { color:#2e7d63; } .cons h3 { color:#c26a3c; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:8px; }
+        .cta { background:#fff; border-radius:30px; padding:40px 32px; margin:44px 0; text-align:center; box-shadow:var(--shadow); }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--ink-soft); font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:16px; text-decoration:none; padding:16px 36px; border-radius:999px; background:var(--rose); color:#fff; box-shadow:0 12px 26px rgba(242,127,176,.4); transition:var(--t); }
+        .btn:hover { transform:translateY(-3px); }
+        .related { margin-top:52px; }
+        .related h2 { font-size:22px; margin-bottom:18px; }
+        .related a { display:block; background:#fff; border-radius:18px; padding:16px 22px; margin-bottom:12px; text-decoration:none; font-family:'Fredoka',sans-serif; font-weight:600; color:var(--ink); box-shadow:var(--shadow); transition:var(--t); }
+        .related a:hover { transform:translateX(5px); color:var(--rose); }
+        footer { padding:52px 0 30px; margin-top:20px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:30px; }
+        .foot-col h4 { font-size:16px; margin-bottom:14px; }
+        .foot-col p,.foot-col a { color:var(--ink-soft); font-size:14.5px; }
+        .foot-col a { display:block; text-decoration:none; margin-bottom:9px; transition:var(--t); }
+        .foot-col a:hover { color:var(--rose); }
+        .copyright { text-align:center; color:var(--ink-soft); font-size:13px; padding-top:20px; border-top:1px solid rgba(180,155,230,.25); }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Petal<span>&picks</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="chip">Lifestyle</span>
+    <h1>Symbol.ua: як зібрати замовлення без повернень</h1>
+        <p>Кошик на symbol.ua має обмеження, які рідко зустрічаються в українських магазинах: не більше п'яти товарів в одному замовленні й не більше двох речей однієї категорії. Для покупця це не формальність, а підказка про те, як краще планувати покупку. Замість однієї великої корзини зручніше зробити дві невеликі, розділені за категоріями, і саме з цього починається вся логіка замовлення.</p>
+        <h2>Кошик: п'ять товарів і не більше двох з категорії</h2>
+        <p>Обмеження діють одночасно. Якщо у кошику вже п'ять речей, шосту додати не вийде, навіть якщо вона з іншої категорії. Якщо з однієї категорії вже дві речі, третю також не вийде додати. Окреме правило стосується прикрас: вони продаються парами, тому до кошика потрібно додати другу прикрасу — таку саму або будь-яку іншу. Хто цього не знає, той витрачає десять хвилин на оформлення, яке не проходить. Тому найпростіший спосіб — заздалегідь визначити, що саме потрібно, і складати кошик за категоріями.</p>
+        <h2>Три способи отримати замовлення</h2>
+        <table>
+            <thead><tr><th>Спосіб</th><th>Як працює</th><th>Коли підходить</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Відділення Нової Пошти</td><td>Замовлення надходить у вибране відділення, звідки його забирають особисто</td><td>коли потрібна доставка в інше місто</td></tr>
+            <tr>
+            <td>Самовивіз із партнерського магазину</td><td>Замовлення чекає в магазині Symbol у Києві, Харкові, Дніпрі або Одесі</td><td>коли поруч є магазин і хочеться побачити річ</td></tr>
+            <tr>
+            <td>Оплата при отриманні після примірки</td><td>Спочатку примірка, потім оплата на місці</td><td>коли розмір або посадка викликають сумнів</td></tr>
+            <tr>
+            <td>Онлайн-оплата карткою та Apple Pay</td><td>Оплата проходить одразу під час оформлення</td><td>коли річ уже перевірена або є звичний розмір</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/aafaDzKOsyIN_bZXW54820dWoU_bn_bLslqyIAujJ9S7VujrvRG9Y05iUnhSi_aLJi4AY4EhsUeTq5g8IdXfTm_bDGhLQebeN4cOeINGOZBDnrQ_c_c?url=https%3A%2F%2Fsymbol.ua%2F" target="_blank" rel="sponsored nofollow noopener">Shop Symbol</a>.</p>
+        <h2>Примірка — головна причина обрати самовивіз</h2>
+        <p>Варіант з оплатою після примірки виглядає як дрібниця, але він змінює весь підхід до покупки. Якщо річ не сіла, її не потрібно купувати, а потім повертати — її просто не оплачують. Це особливо важливо для одягу й хутра, де посадка залежить від крою та шару одягу під ним. Для взуття й аксесуарів це менш критично, але й там примірка економить час: повернення займає до 14 днів, а відмова під час примірки — п'ять хвилин.</p>
+        <p>Практична порада до примірки: беріть із собою те, з чим річ носитиметься. Хутро міряють поверх светра або піджака, а не поверх футболки, інакше посадка буде оманливою. Прикраси міряють на той одяг, з яким їх планують носити, бо ланцюжок на гольфі та на светрі лежить по-різному. Ці дві звички прибирають більшість причин для повернення ще до того, як воно стане питанням.</p>
+        <h2>Повернення: 14 днів і п'ять винятків</h2>
+        <p>Повернення товарів, придбаних в інтернет-магазині symbol.ua, відбувається відповідно до Закону України «Про захист прав споживачів». Повернути річ можна протягом 14 днів з дня покупки. Але не все: купальники, нижня білизна, панчішно-шкарпеткові вироби, предмети особистої гігієни та рукавички поверненню й обміну не підлягають. Це той самий перелік, який покупець зазвичай помічає вже після покупки, тому краще знати його до замовлення: якщо є сумнів щодо розміру купальника, краще міряти в магазині.</p>
+        <h2>Що потрібно, щоб повернення прийняли</h2>
+        <ul>
+            <li>Річ не була у використанні.</li>
+            <li>Збережено товарний вигляд: без пошкоджень і слідів носіння.</li>
+            <li>Є оригінальна упаковка, бірки, пломби, ярлики та фірмові знаки.</li>
+            <li>Заявку оформлено через контакт-центр, перш ніж везти річ до магазину.</li>
+            <li>Для іншого міста річ надсилається Новою Поштою на склад у Харкові.</li>
+        </ul>
+        <h2>Як проходить повернення на практиці</h2>
+        <p>Порядок такий: спочатку зв'язок із контакт-центром, потім заявка, потім передача речі. Повернути можна безпосередньо в партнерських магазинах Symbol у Києві, Харкові, Дніпрі та Одесі. Для жителів інших міст річ пересилають перевізником на склад інтернет-магазину в Харкові. Найчастіша помилка — привезти річ без заявки або без упаковки: у першому випадку її не оформлять, у другому можуть відмовити через втрачений товарний вигляд.</p>
+        <h2>Оформлення: дзвінок, SMS і кнопка «купити в 1 клік»</h2>
+        <p>Оформлення на symbol.ua побудоване навколо телефону. На формі потрібно ввести номер, після чого магазин передзвонює для обговорення деталей замовлення. Далі вводиться код із SMS — це підтвердження, що номер справді ваш. Для тих, хто вже визначився з розміром і кольором, є кнопка «купити в 1 клік»: вона пропускає кошик і одразу переходить до підтвердження. Різниця практична: звичайне оформлення дозволяє зібрати кілька речей і скористатися обмеженнями кошика, а «в 1 клік» зручне тоді, коли потрібна одна конкретна річ. Телефон у будь-якому разі залишається ключем до замовлення, тому номер має бути тим, на який ви відповідаєте.</p>
+        <h2>Знижки: Sale, FW 26/27 і хутро</h2>
+        <p>Розділ Sale зібрав усі товари зі знижкою, і знижки там різні: актуальні колекції позначені до -30%, колекції FW 26/27 — до -70%, а архівні хутряні колекції — до -90%. Різниця в відсотках не випадкова: що далі колекція від поточного сезону, то глибша знижка. Для покупця це означає, що найбільша економія лежить у найменш актуальних речах, а річ за повну ціну майже завжди належить до поточного сезону. Різдвяний декор іде окремим напрямком і теж потрапляє в акційні добірки.</p>
+        <h2>Додаток і каталог</h2>
+        <p>Symbol App повторює каталог магазину: повний перелік товарів, актуальні акції, навігація з фільтрами та мапа партнерських магазинів, щоб обрати найближчий. Додаток доступний у Play Store та App Store. Для тих, хто купує рідко, достатньо сайту; для тих, хто стежить за знижками й хоче бачити, де є магазин поруч, додаток економить кроки. Каталог охоплює догляд за обличчям, тілом і волоссям, а також одяг, хутро та прикраси.</p>
+        <h2>Шість пунктів перед замовленням</h2>
+        <ul>
+            <li>Скласти список за категоріями: не більше двох речей з однієї категорії.</li>
+            <li>Пам'ятати про п'ять товарів в одному замовленні й за потреби розділити покупку.</li>
+            <li>Для прикрас одразу підготувати пару, інакше кошик не оформиться.</li>
+            <li>Обрати самовивіз або оплату після примірки, якщо розмір невідомий.</li>
+            <li>Перевірити, чи річ не входить до переліку товарів, що не підлягають поверненню.</li>
+            <li>Зберегти упаковку, бірки та ярлики до моменту, коли річ остаточно підійшла.</li>
+        </ul>
+        <blockquote><p>Найдешевше повернення — те, якого не було: примірка перед оплатою коштує п'ять хвилин, а повернення — два тижні.</p></blockquote>
+        <h2>Коротко</h2>
+        <p>Порядок простий: визначити категорії, скласти кошик у межах п'яти товарів, обрати спосіб отримання, приміряти перед оплатою, а упаковку й бірки залишити до впевненості в розмірі. Знижки варто шукати в розділі Sale, пам'ятаючи, що глибина знижки залежить від сезону колекції. А перед поверненням — перевірити перелік винятків, бо купальники, білизна й рукавички не повертаються взагалі. І ще одне: якщо річ потрібна до конкретної дати, краще не розраховувати на останній день строку повернення — обмін займає час, а примірка в магазині його не займає зовсім.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/aafaDzKOsyIN_bZXW54820dWoU_bn_bLslqyIAujJ9S7VujrvRG9Y05iUnhSi_aLJi4AY4EhsUeTq5g8IdXfTm_bDGhLQebeN4cOeINGOZBDnrQ_c_c?url=https%3A%2F%2Fsymbol.ua%2F" target="_blank" rel="sponsored nofollow noopener">Перейти до магазину Symbol</a></p>
+        </div>
+        <p>Умови доставки, повернення та розмір знижок наведено за сторінками магазину; асортимент і акції змінюються, тому остаточні умови — ті, що показані під час оформлення замовлення. Найнадійніший порядок для першої покупки виглядає так: спершу категорія, потім спосіб отримання, потім примірка, і лише потім оплата.</p>
+        <p style="font-size:13px;color:#888;">Symbol 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/aafaDzKOsyIN_bZXW54820dWoU_bn_bLslqyIAujJ9S7VujrvRG9Y05iUnhSi_aLJi4AY4EhsUeTq5g8IdXfTm_bDGhLQebeN4cOeINGOZBDnrQ_c_c?url=https%3A%2F%2Fsymbol.ua%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Petal Picks</h4>
+                <p>Gentle, independent reviews for beauty, style, home and wellness. Made for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Beauty &amp; Skin</a>
+                <a href="../index.html#cats-sec">Style &amp; Wardrobe</a>
+                <a href="../index.html#cats-sec">Home &amp; Comfort</a>
+                <a href="../index.html#cats-sec">Wellness &amp; Move</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Petal Picks. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

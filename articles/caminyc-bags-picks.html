@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caminyc: the order to buy camisoles and rib knits | Petal Picks</title>
+    <meta name="description" content="A layering-first buying order for Caminyc: which cami comes first, when the rib knit earns its price, and what to leave for a second order.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --bg:#FFF6F9; --card:#fff; --ink:#3D2E44; --ink-soft:#6E5C72; --rose:#F27FB0; --rose-soft:#FFDCEA; --lav:#B49BE6; --lav-soft:#ECE6FF; --mint-soft:#DFF6EE; --peach-soft:#FFE9DC; --shadow:0 18px 40px rgba(186,140,180,.18); --t:all .3s cubic-bezier(.2,.8,.2,1); }
+        body { font-family:'Nunito',sans-serif; background:var(--bg); color:var(--ink); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Fredoka',sans-serif; font-weight:600; line-height:1.15; }
+        .container { max-width:1060px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:99; padding:14px 0; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; background:rgba(255,255,255,.78); backdrop-filter:blur(14px); border-radius:999px; padding:10px 12px 10px 24px; box-shadow:var(--shadow); }
+        .logo { font-family:'Fredoka',sans-serif; font-size:22px; font-weight:700; text-decoration:none; color:var(--ink); }
+        .logo span { color:var(--rose); }
+        .nav-links a { text-decoration:none; font-weight:700; font-size:14.5px; color:var(--ink-soft); padding:9px 16px; border-radius:999px; transition:var(--t); }
+        .nav-links a:hover { background:var(--rose-soft); color:var(--ink); }
+        .article { max-width:760px; margin:44px auto 0; }
+        .chip { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:13px; padding:7px 16px; border-radius:999px; background:var(--rose-soft); color:#b04d7c; margin-bottom:18px; }
+        .article h1 { font-size:44px; margin-bottom:24px; }
+        .article p { font-size:17px; color:var(--ink-soft); margin-bottom:20px; }
+        .article h2 { font-size:27px; margin:38px 0 14px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:9px; font-size:16px; }
+        .note { background:var(--lav-soft); border-radius:24px; padding:22px 26px; margin:28px 0; }
+        .note h4 { font-size:16px; margin-bottom:8px; color:#6a4db8; }
+        .note p { margin:0; font-size:15.5px; }
+        table { width:100%; border-collapse:separate; border-spacing:0; margin:26px 0; background:#fff; border-radius:20px; overflow:hidden; box-shadow:var(--shadow); }
+        th,td { padding:13px 16px; text-align:left; font-size:15px; }
+        th { background:var(--lav-soft); font-family:'Fredoka',sans-serif; font-weight:600; color:#5f45a0; }
+        td { border-top:1px solid #F1E9F3; }
+        .verdict { background:linear-gradient(135deg,#FFE3EF,#E9E2FF); border-radius:28px; padding:30px 32px; margin:34px 0; text-align:center; }
+        .verdict h4 { font-family:'Fredoka',sans-serif; font-size:14px; letter-spacing:1px; text-transform:uppercase; color:#7a5cc4; margin-bottom:6px; }
+        .verdict .n { font-family:'Fredoka',sans-serif; font-size:48px; font-weight:700; color:var(--rose); }
+        .verdict p { margin:12px 0 0; font-size:16px; color:var(--ink); }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin:34px 0; }
+        .pros,.cons { border-radius:26px; padding:26px; }
+        .pros { background:var(--mint-soft); }
+        .cons { background:var(--peach-soft); }
+        .pros h3,.cons h3 { font-size:18px; margin-bottom:14px; }
+        .pros h3 { color:#2e7d63; } .cons h3 { color:#c26a3c; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:8px; }
+        .cta { background:#fff; border-radius:30px; padding:40px 32px; margin:44px 0; text-align:center; box-shadow:var(--shadow); }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--ink-soft); font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:16px; text-decoration:none; padding:16px 36px; border-radius:999px; background:var(--rose); color:#fff; box-shadow:0 12px 26px rgba(242,127,176,.4); transition:var(--t); }
+        .btn:hover { transform:translateY(-3px); }
+        .related { margin-top:52px; }
+        .related h2 { font-size:22px; margin-bottom:18px; }
+        .related a { display:block; background:#fff; border-radius:18px; padding:16px 22px; margin-bottom:12px; text-decoration:none; font-family:'Fredoka',sans-serif; font-weight:600; color:var(--ink); box-shadow:var(--shadow); transition:var(--t); }
+        .related a:hover { transform:translateX(5px); color:var(--rose); }
+        footer { padding:52px 0 30px; margin-top:20px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:30px; }
+        .foot-col h4 { font-size:16px; margin-bottom:14px; }
+        .foot-col p,.foot-col a { color:var(--ink-soft); font-size:14.5px; }
+        .foot-col a { display:block; text-decoration:none; margin-bottom:9px; transition:var(--t); }
+        .foot-col a:hover { color:var(--rose); }
+        .copyright { text-align:center; color:var(--ink-soft); font-size:13px; padding-top:20px; border-top:1px solid rgba(180,155,230,.25); }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Petal<span>&picks</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="chip">Bags</span>
+    <h1>Caminyc: the order to buy camisoles and rib knits</h1>
+        <p>Most people buy the knit first, and that is exactly the order that leaves a knit unworn. It photographs well, it draws the compliment, and then it hangs there because nothing underneath it works. Caminyc splits its range into two halves that only pay off in sequence: CAMI CLASSICS for the layer that touches the skin, the Rib Knit Collection for the layer that gets seen. Get the order wrong and a small wardrobe becomes a pile of single pieces.</p>
+        <h2>Two collections, one job each</h2>
+        <p>The navigation is the buying plan. CAMI CLASSICS is the slip layer: straps that stay where you put them, a neckline that disappears under something else, a hem that stays put when it is tucked. The Rib Knit Collection is the outer layer, judged on gauge, weight, and whether the cuff still holds its shape after a week. The two halves fail in different places. A cami fails at the strap and the armhole. A knit fails at the shoulder seam.</p>
+        <p>Colour runs across both halves, and the list is longer than the two section names suggest: Astral, Dark Fuschia, Dark Green, Light Pink, Macadamia, Black, Chocolate, Gunmetal, Navy, Cornichon and White. That is a palette in two registers — six shades that behave like neutrals and five that make a decision for you before you have put anything else on.</p>
+        <h2>Step one: the cami you will layer, in a neutral</h2>
+        <p>Start with the neutral cami, not the interesting one. White reads under a knit without showing an outline; Macadamia and Black do the same job under darker colours. The colourways do not price the same — White is marked $195, Black and Chocolate are marked $295, and Astral is marked $395 — so the neutral is also the cheapest way into the shape. Buy the cheap one first, confirm the fit at the strap and the armhole, then spend more on a colour once you know the cut works on you.</p>
+        <p>Two camis is the number that works: one light, one dark. A third is almost always the same function in a shade you liked in a photograph. If that sounds harsh, count how many times this month you reached under a knit for a cami and wished it were a different colour. The answer is usually zero.</p>
+        <h2>Step two: the rib knit, bought after the base</h2>
+        <p>The rib knit carries the outfit, and it only carries it if the base is already solved. Price points on the site run from $195 to $395, with the middle sitting at $255, $295, $330 and $365. That spread reads better as a fit-and-finish ladder than as a colour ladder: the top of the range is where the knit should have the weight to hold a shoulder line, the bottom where it should be light enough to sit under a jacket.</p>
+        <p>Buy the plain knit before the patterned one, and buy it in a shade that already appears in your cami drawer. A rib knit in White, Black, Navy or Macadamia multiplies both camis. A rib knit in Dark Fuschia multiplies one outfit, once, on a particular evening.</p>
+        <h2>Step three: settle the palette before a fourth piece</h2>
+        <p>The palette has a trap in it. Gunmetal, Navy and Chocolate sit close enough together that buying all three produces three pieces that read as one — expensive repetition rather than a wardrobe. Cornichon, Dark Green and Dark Fuschia are the opposite problem: each limits what it can be worn with. Pick one register, near-neutral or statement, and stay in it. Astral sits at the top of the price range and belongs to the second group, which is why it should be the last thing you buy rather than the first thing you notice.</p>
+        <h2>The order, as a table</h2>
+        <table>
+            <thead><tr><th>Order</th><th>What you buy</th><th>Why it comes at this point</th><th>Reference on the page</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>1. The base layer</td><td>Cami in White, Black or Macadamia</td><td>Fixes the neckline and strap before anything sits on top</td><td>White $195, Black $295, Chocolate $295</td></tr>
+            <tr>
+            <td>2. The workhorse knit</td><td>Rib knit in a near-neutral</td><td>Earns its price by being worn over both camis</td><td>Mid-range $255 to $365</td></tr>
+            <tr>
+            <td>3. The second cami</td><td>The light or dark shade you skipped</td><td>Turns one knit into two outfits</td><td>Same band as step one</td></tr>
+            <tr>
+            <td>4. The statement piece</td><td>Astral, Dark Fuschia or Cornichon</td><td>Bought last, once the base already works</td><td>Astral $395</td></tr>
+            <tr>
+            <td>5. The repeat</td><td>A second knit in a colour you wear</td><td>Only after the first has been washed</td><td>Up to $395</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/5839FSXTNIUEo5qeMs5xp7nK8rR8JtRpJpz_bMkNxTjgnjcjU6mIZR8E8bme1W5AGaMO6nGg23FjxhHXZ5NrndFNu_blQVuFTBomn4V9QtFQ_c_c?url=https%3A%2F%2Fwww.caminyc.com" target="_blank" rel="sponsored nofollow noopener">Shop Caminyc</a>.</p>
+        <h2>What to leave in the cart</h2>
+        <ul>
+            <li>A second cami in the same shade as the first, in a different size, hoping one fits.</li>
+            <li>Two knits in the same week: you will learn the fit from one and guess at the other.</li>
+            <li>A statement colour before a neutral in the same shape.</li>
+            <li>A size up as insurance. The strap and the armhole are the fit points; sizing up moves both.</li>
+            <li>Anything added to reach a shipping threshold. Orders of $100 or more already ship free.</li>
+        </ul>
+        <h2>The $100 line, and what it should not make you do</h2>
+        <p>The store banner is explicit: spend $100 or more for free shipping, and shipping and taxes are calculated at checkout. For this range that is a low bar — a single cami at $195 clears it, and a knit clears it several times over, so the checkout will never ask you to top up. That makes the figure a permission rather than a target: buy one piece, live with it for a week, come back. A padded cart buys a piece you did not plan.</p>
+        <blockquote><p>Layer order first, colour second, price third — reverse it and the knit is the piece that waits in the wardrobe.</p></blockquote>
+        <h2>A buying order you can finish in one sitting</h2>
+        <p>Open CAMI CLASSICS, choose White at $195 or Black at $295, and read the strap and neckline notes rather than the styling photograph. Then open the Rib Knit Collection and take the near-neutral that matches both camis, watching the mid-range points at $255 to $365 instead of jumping to the top. Leave Astral at $395 and the saturated shades for a second order, once the shape has proved itself. Free shipping starts at $100, so nothing pushes the cart to grow.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/5839FSXTNIUEo5qeMs5xp7nK8rR8JtRpJpz_bMkNxTjgnjcjU6mIZR8E8bme1W5AGaMO6nGg23FjxhHXZ5NrndFNu_blQVuFTBomn4V9QtFQ_c_c?url=https%3A%2F%2Fwww.caminyc.com" target="_blank" rel="sponsored nofollow noopener">Shop Caminyc</a></p>
+        </div>
+        <p>If only one order happens this season, make it the cami. It is the cheapest way to learn whether the cut suits you, and every knit in the collection depends on that answer.</p>
+        <p style="font-size:13px;color:#888;">Caminyc 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/5839FSXTNIUEo5qeMs5xp7nK8rR8JtRpJpz_bMkNxTjgnjcjU6mIZR8E8bme1W5AGaMO6nGg23FjxhHXZ5NrndFNu_blQVuFTBomn4V9QtFQ_c_c?url=https%3A%2F%2Fwww.caminyc.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Petal Picks</h4>
+                <p>Gentle, independent reviews for beauty, style, home and wellness. Made for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Beauty &amp; Skin</a>
+                <a href="../index.html#cats-sec">Style &amp; Wardrobe</a>
+                <a href="../index.html#cats-sec">Home &amp; Comfort</a>
+                <a href="../index.html#cats-sec">Wellness &amp; Move</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Petal Picks. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

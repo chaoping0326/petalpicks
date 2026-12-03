@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>アレクサンダー・ワン：着丈の順に並べ替えると、最初に買う1着と後回しでいい1着が見える | Petal Picks</title>
+    <meta name="description" content="ミニ、クロップ、ミディ。着丈で3つに分けると、アレクサンダー・ワンで最初に買う1着と後回しでいい1着がはっきりします。土台のデニム、通勤のクロップ丈、夜のミディという順番と、$175から$1,295までの買い順を整理します。価格は購入前にストアで確認を。">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --bg:#FFF6F9; --card:#fff; --ink:#3D2E44; --ink-soft:#6E5C72; --rose:#F27FB0; --rose-soft:#FFDCEA; --lav:#B49BE6; --lav-soft:#ECE6FF; --mint-soft:#DFF6EE; --peach-soft:#FFE9DC; --shadow:0 18px 40px rgba(186,140,180,.18); --t:all .3s cubic-bezier(.2,.8,.2,1); }
+        body { font-family:'Nunito',sans-serif; background:var(--bg); color:var(--ink); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Fredoka',sans-serif; font-weight:600; line-height:1.15; }
+        .container { max-width:1060px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:99; padding:14px 0; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; background:rgba(255,255,255,.78); backdrop-filter:blur(14px); border-radius:999px; padding:10px 12px 10px 24px; box-shadow:var(--shadow); }
+        .logo { font-family:'Fredoka',sans-serif; font-size:22px; font-weight:700; text-decoration:none; color:var(--ink); }
+        .logo span { color:var(--rose); }
+        .nav-links a { text-decoration:none; font-weight:700; font-size:14.5px; color:var(--ink-soft); padding:9px 16px; border-radius:999px; transition:var(--t); }
+        .nav-links a:hover { background:var(--rose-soft); color:var(--ink); }
+        .article { max-width:760px; margin:44px auto 0; }
+        .chip { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:13px; padding:7px 16px; border-radius:999px; background:var(--rose-soft); color:#b04d7c; margin-bottom:18px; }
+        .article h1 { font-size:44px; margin-bottom:24px; }
+        .article p { font-size:17px; color:var(--ink-soft); margin-bottom:20px; }
+        .article h2 { font-size:27px; margin:38px 0 14px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:9px; font-size:16px; }
+        .note { background:var(--lav-soft); border-radius:24px; padding:22px 26px; margin:28px 0; }
+        .note h4 { font-size:16px; margin-bottom:8px; color:#6a4db8; }
+        .note p { margin:0; font-size:15.5px; }
+        table { width:100%; border-collapse:separate; border-spacing:0; margin:26px 0; background:#fff; border-radius:20px; overflow:hidden; box-shadow:var(--shadow); }
+        th,td { padding:13px 16px; text-align:left; font-size:15px; }
+        th { background:var(--lav-soft); font-family:'Fredoka',sans-serif; font-weight:600; color:#5f45a0; }
+        td { border-top:1px solid #F1E9F3; }
+        .verdict { background:linear-gradient(135deg,#FFE3EF,#E9E2FF); border-radius:28px; padding:30px 32px; margin:34px 0; text-align:center; }
+        .verdict h4 { font-family:'Fredoka',sans-serif; font-size:14px; letter-spacing:1px; text-transform:uppercase; color:#7a5cc4; margin-bottom:6px; }
+        .verdict .n { font-family:'Fredoka',sans-serif; font-size:48px; font-weight:700; color:var(--rose); }
+        .verdict p { margin:12px 0 0; font-size:16px; color:var(--ink); }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin:34px 0; }
+        .pros,.cons { border-radius:26px; padding:26px; }
+        .pros { background:var(--mint-soft); }
+        .cons { background:var(--peach-soft); }
+        .pros h3,.cons h3 { font-size:18px; margin-bottom:14px; }
+        .pros h3 { color:#2e7d63; } .cons h3 { color:#c26a3c; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:8px; }
+        .cta { background:#fff; border-radius:30px; padding:40px 32px; margin:44px 0; text-align:center; box-shadow:var(--shadow); }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--ink-soft); font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:16px; text-decoration:none; padding:16px 36px; border-radius:999px; background:var(--rose); color:#fff; box-shadow:0 12px 26px rgba(242,127,176,.4); transition:var(--t); }
+        .btn:hover { transform:translateY(-3px); }
+        .related { margin-top:52px; }
+        .related h2 { font-size:22px; margin-bottom:18px; }
+        .related a { display:block; background:#fff; border-radius:18px; padding:16px 22px; margin-bottom:12px; text-decoration:none; font-family:'Fredoka',sans-serif; font-weight:600; color:var(--ink); box-shadow:var(--shadow); transition:var(--t); }
+        .related a:hover { transform:translateX(5px); color:var(--rose); }
+        footer { padding:52px 0 30px; margin-top:20px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:30px; }
+        .foot-col h4 { font-size:16px; margin-bottom:14px; }
+        .foot-col p,.foot-col a { color:var(--ink-soft); font-size:14.5px; }
+        .foot-col a { display:block; text-decoration:none; margin-bottom:9px; transition:var(--t); }
+        .foot-col a:hover { color:var(--rose); }
+        .copyright { text-align:center; color:var(--ink-soft); font-size:13px; padding-top:20px; border-top:1px solid rgba(180,155,230,.25); }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Petal<span>&picks</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="chip">Lifestyle</span>
+    <h1>アレクサンダー・ワン：着丈の順に並べ替えると、最初に買う1着と後回しでいい1着が見える</h1>
+        <p>アレクサンダー・ワンの一覧は、値段ではなく<strong>着丈</strong>の順に並べ替えると読みやすくなる。ミニ、クロップ、ミディの3つに分けると、同じブランドの中で何が起きているのかが見えてくる。丈が短いほど脚の線が主役になり、丈が長いほど布の落ち方が主役になる。買う順番もこの3つで決まる。まず土台になるデニムかスウェット、次にクロップ丈の上下、最後にミディ丈のワンピース。この順で足していけば、1着ずつ増やしても全体がちぐはぐにならない。</p>
+        <h2>着丈で3つに分けると迷わない</h2>
+        <p>一覧の中心にあるのは、<strong>クリスタル・ベルトループのクロップドブレザー</strong>（<strong>$1,295</strong>）と同じくクリスタル・ベルトループの<strong>ミッドライズ・テーラードパンツ</strong>（<strong>$1,195</strong>）だ。どちらも腰の位置で切る寸法で、上は短く、下はまっすぐ長い。この組み合わせが決まると、次に何を足すかは自動的に決まる。逆に、丈を決めずに柄や色から入ると、同じブランドの服なのに合わない組み合わせができあがる。</p>
+        <h2>クロップ丈の上下はセットで考える</h2>
+        <p>クロップ丈は単品で買うと難しい。上だけ買えば合わせる下が見つからず、下だけ買えば上丈が余る。だから<strong>クロップドブレザー</strong>と<strong>テーラードパンツ</strong>は最初からセットとして予算を組むほうがいい。同じシルエットの入口としては<strong>ピンストライプ・スコート</strong>（<strong>$525</strong>）があり、価格は3分の1以下だが、丈の考え方は同じだ。上に着るのは<strong>シルク・レイヤード・キャミシャツトップ</strong>（<strong>$495</strong>）のような薄い1枚。これがあると、テーラードが制服に見えなくなる。</p>
+        <h2>ミニ丈のワンピースは3択</h2>
+        <p>ミニ丈は3つに絞られている。<strong>プリスタイルド・スカーフ・バスティエ・ミニドレス</strong>（<strong>$850</strong>）はスタイリング済みで、残る判断は靴だけ。<strong>ポロドレス・ウィズ・ヒートプレスド・スカート</strong>（<strong>$795</strong>）はもう少し柔らかい方向で、昼から夜まで使える。<strong>ツイード・ブレザードレス</strong>（<strong>$1,195</strong>）は1着で完結する仕立てで、上と下を考える手間がない。3択のどれを選ぶかは、その日いちばん長くいる場所で決める。</p>
+        <h2>ミディ丈のドレープが夜の担当</h2>
+        <p>夜は構造がゆるむ。<strong>アシンメトリック・ドレープ・ミディドレス</strong>（<strong>$695</strong>）は斜めに落ちる布が主役で、体の線を拾わない。同じ夜でも<strong>クリスタル・ツイスト・スリーブレストップ</strong>（<strong>$695</strong>）は逆で、上は構造、下は自由に組める。ミニとミディのどちらを買うか迷ったら、立っている時間が長い日はミディ、座って話す時間が長い日はミニを選ぶと外れにくい。丈の違いは好みではなく、その日の動き方の違いだ。</p>
+        <table>
+            <thead><tr><th>アイテム</th><th>着丈</th><th>価格</th><th>使う場面</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>クリスタル・ベルトループ クロップドブレザー</td><td>クロップ</td><td>$1,295</td><td>通勤、食事、二次会</td></tr>
+            <tr>
+            <td>クリスタル・ベルトループ テーラードパンツ</td><td>ロング</td><td>$1,195</td><td>オフィス、夜</td></tr>
+            <tr>
+            <td>ツイード・ブレザードレス</td><td>ミニ</td><td>$1,195</td><td>昼から夜まで1着で</td></tr>
+            <tr>
+            <td>プリスタイルド バスティエ ミニドレス</td><td>ミニ</td><td>$850</td><td>外出、パーティー</td></tr>
+            <tr>
+            <td>ポロドレス ヒートプレスドスカート</td><td>ミニ</td><td>$795</td><td>昼、休日</td></tr>
+            <tr>
+            <td>アシンメトリック ドレープ ミディドレス</td><td>ミディ</td><td>$695</td><td>ディナー、夜</td></tr>
+            <tr>
+            <td>フロート ミッドライズ リラックスデニム</td><td>ロング</td><td>$595</td><td>休日、日常</td></tr>
+            <tr>
+            <td>ピンストライプ スコート</td><td>ミニ</td><td>$525</td><td>通勤の入口</td></tr>
+            <tr>
+            <td>シャドウポケット ボタンダウンシャツ</td><td>ロング</td><td>$450</td><td>重ね着の土台</td></tr>
+            <tr>
+            <td>クリスタル ホットフィックス Tシャツ</td><td>レギュラー</td><td>$175</td><td>最初の1着</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/5847wHA79wXaVT76PPoKF9BZTOHK_bRsepEjh4418IyDQoimv1VVYBDlWGHCrYl5zzVtYuHXMZGhpvqv_aII4NF_byaybEO1TpQGT7xMRcAlA_c_c?url=https%3A%2F%2Fwww.alexanderwang.com%2Fjp-ja%2F" target="_blank" rel="sponsored nofollow noopener">Shop Alexanderwang</a>.</p>
+        <h2>デニムとスウェットが土台になる</h2>
+        <p>3つの帯をつなぐのは、デニムとスウェットの層だ。<strong>フロート・ミッドライズ・リラックス・クリスタル・ホットフィックス・ベルトループ・ジーン</strong>（<strong>$595</strong>）は、クロップドブレザーの下にも、ミディドレスの上にも入る。上に羽織るなら<strong>ブラッシュドデニム・オーバーサイズフーディ</strong>（<strong>$695</strong>）か<strong>シャドウポケット・ボタンダウンシャツ</strong>（<strong>$450</strong>）で、この2枚があると tailoring の組が急に普段着になる。土台を先に買う理由は、丈の違う服を後から足しても、土台が1枚あれば着る機会がゼロにならないからだ。</p>
+        <h2>クリスタルは「合わせる目印」</h2>
+        <p>このブランドでいちばん分かりやすいのは、クリスタルの位置だ。<strong>クリスタル・ベルトループ</strong>はブレザー、テーラードパンツ、<strong>ミニスコート</strong>（<strong>$795</strong>）、デニムに入っていて、この4点は互いに組める。<strong>クリスタル・ホットフィックス</strong>はTシャツ、フーディ、ツイストトップに入っていて、こちらは夜側の印になる。つまり、クリスタルが付いている場所を見るだけで、何と何が同じ組なのかが分かる。1点だけクリスタルを入れておけば、残りは無地でも関係があるように見える。</p>
+        <h2>最初の1着と、後回しでいいもの</h2>
+        <ul>
+            <li>最初の1着は<strong>$175</strong>のクリスタルTシャツ。この1枚でサイズ感とクリスタルの量が分かる。</li>
+            <li>次に<strong>$595</strong>のデニム。丈の違う服を買う前に、土台を1本確保しておく。</li>
+            <li>通勤用は<strong>クロップドブレザー</strong>と<strong>テーラードパンツ</strong>をセットで。単品で買うと合わせる下が見つからない。</li>
+            <li>夜用は<strong>$695</strong>のミディドレープか<strong>$850</strong>のプリスタイルドミニ。両方は要らない。</li>
+            <li>ニットは<strong>$695</strong>のシェニールVネックカーディガンまで。それ以上は持っている服と重なる。</li>
+            <li>定番の標準送料は米国全土で無料。急がないなら1回にまとめて送る。</li>
+        </ul>
+        <blockquote><p>この店では、丈が値段を決めている。短く切る1着と長く落とす1着は、価格の差ではなく、その日の動き方の差だ。</p></blockquote>
+        <h2>短くまとめると</h2>
+        <p>着丈で3つに分け、土台から買う。デニムかスウェットで床を作り、クロップ丈で通勤を組み、ミニかミディで夜を決める。クリスタルは飾りではなく、何と何が組めるかの目印として使う。$175のTシャツから始めて、$1,295のブレザーに進むかどうかは、その前に買ったデニムを何回はいたかで決めればいい。</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/5847wHA79wXaVT76PPoKF9BZTOHK_bRsepEjh4418IyDQoimv1VVYBDlWGHCrYl5zzVtYuHXMZGhpvqv_aII4NF_byaybEO1TpQGT7xMRcAlA_c_c?url=https%3A%2F%2Fwww.alexanderwang.com%2Fjp-ja%2F" target="_blank" rel="sponsored nofollow noopener">アレクサンダー・ワンを見る</a></p>
+        </div>
+        <p>商品名と価格は、執筆時点でアレクサンダー・ワンのストアで確認したものです。在庫、展開時期、価格は変わるため、注文前に現在の表示を確認してください。</p>
+        <p style="font-size:13px;color:#888;">Alexanderwang 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/5847wHA79wXaVT76PPoKF9BZTOHK_bRsepEjh4418IyDQoimv1VVYBDlWGHCrYl5zzVtYuHXMZGhpvqv_aII4NF_byaybEO1TpQGT7xMRcAlA_c_c?url=https%3A%2F%2Fwww.alexanderwang.com%2Fjp-ja%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Petal Picks</h4>
+                <p>Gentle, independent reviews for beauty, style, home and wellness. Made for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Beauty &amp; Skin</a>
+                <a href="../index.html#cats-sec">Style &amp; Wardrobe</a>
+                <a href="../index.html#cats-sec">Home &amp; Comfort</a>
+                <a href="../index.html#cats-sec">Wellness &amp; Move</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Petal Picks. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

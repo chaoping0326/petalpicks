@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fytoo: Build a Two-Pair Rotation Instead of One Pair | Petal Picks</title>
+    <meta name="description" content="Why a second pair costs less than it looks, how the free-shipping threshold changes the basket, and what the 30-day window really covers.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --bg:#FFF6F9; --card:#fff; --ink:#3D2E44; --ink-soft:#6E5C72; --rose:#F27FB0; --rose-soft:#FFDCEA; --lav:#B49BE6; --lav-soft:#ECE6FF; --mint-soft:#DFF6EE; --peach-soft:#FFE9DC; --shadow:0 18px 40px rgba(186,140,180,.18); --t:all .3s cubic-bezier(.2,.8,.2,1); }
+        body { font-family:'Nunito',sans-serif; background:var(--bg); color:var(--ink); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Fredoka',sans-serif; font-weight:600; line-height:1.15; }
+        .container { max-width:1060px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:99; padding:14px 0; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; background:rgba(255,255,255,.78); backdrop-filter:blur(14px); border-radius:999px; padding:10px 12px 10px 24px; box-shadow:var(--shadow); }
+        .logo { font-family:'Fredoka',sans-serif; font-size:22px; font-weight:700; text-decoration:none; color:var(--ink); }
+        .logo span { color:var(--rose); }
+        .nav-links a { text-decoration:none; font-weight:700; font-size:14.5px; color:var(--ink-soft); padding:9px 16px; border-radius:999px; transition:var(--t); }
+        .nav-links a:hover { background:var(--rose-soft); color:var(--ink); }
+        .article { max-width:760px; margin:44px auto 0; }
+        .chip { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:13px; padding:7px 16px; border-radius:999px; background:var(--rose-soft); color:#b04d7c; margin-bottom:18px; }
+        .article h1 { font-size:44px; margin-bottom:24px; }
+        .article p { font-size:17px; color:var(--ink-soft); margin-bottom:20px; }
+        .article h2 { font-size:27px; margin:38px 0 14px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:9px; font-size:16px; }
+        .note { background:var(--lav-soft); border-radius:24px; padding:22px 26px; margin:28px 0; }
+        .note h4 { font-size:16px; margin-bottom:8px; color:#6a4db8; }
+        .note p { margin:0; font-size:15.5px; }
+        table { width:100%; border-collapse:separate; border-spacing:0; margin:26px 0; background:#fff; border-radius:20px; overflow:hidden; box-shadow:var(--shadow); }
+        th,td { padding:13px 16px; text-align:left; font-size:15px; }
+        th { background:var(--lav-soft); font-family:'Fredoka',sans-serif; font-weight:600; color:#5f45a0; }
+        td { border-top:1px solid #F1E9F3; }
+        .verdict { background:linear-gradient(135deg,#FFE3EF,#E9E2FF); border-radius:28px; padding:30px 32px; margin:34px 0; text-align:center; }
+        .verdict h4 { font-family:'Fredoka',sans-serif; font-size:14px; letter-spacing:1px; text-transform:uppercase; color:#7a5cc4; margin-bottom:6px; }
+        .verdict .n { font-family:'Fredoka',sans-serif; font-size:48px; font-weight:700; color:var(--rose); }
+        .verdict p { margin:12px 0 0; font-size:16px; color:var(--ink); }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin:34px 0; }
+        .pros,.cons { border-radius:26px; padding:26px; }
+        .pros { background:var(--mint-soft); }
+        .cons { background:var(--peach-soft); }
+        .pros h3,.cons h3 { font-size:18px; margin-bottom:14px; }
+        .pros h3 { color:#2e7d63; } .cons h3 { color:#c26a3c; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:8px; }
+        .cta { background:#fff; border-radius:30px; padding:40px 32px; margin:44px 0; text-align:center; box-shadow:var(--shadow); }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--ink-soft); font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:16px; text-decoration:none; padding:16px 36px; border-radius:999px; background:var(--rose); color:#fff; box-shadow:0 12px 26px rgba(242,127,176,.4); transition:var(--t); }
+        .btn:hover { transform:translateY(-3px); }
+        .related { margin-top:52px; }
+        .related h2 { font-size:22px; margin-bottom:18px; }
+        .related a { display:block; background:#fff; border-radius:18px; padding:16px 22px; margin-bottom:12px; text-decoration:none; font-family:'Fredoka',sans-serif; font-weight:600; color:var(--ink); box-shadow:var(--shadow); transition:var(--t); }
+        .related a:hover { transform:translateX(5px); color:var(--rose); }
+        footer { padding:52px 0 30px; margin-top:20px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:30px; }
+        .foot-col h4 { font-size:16px; margin-bottom:14px; }
+        .foot-col p,.foot-col a { color:var(--ink-soft); font-size:14.5px; }
+        .foot-col a { display:block; text-decoration:none; margin-bottom:9px; transition:var(--t); }
+        .foot-col a:hover { color:var(--rose); }
+        .copyright { text-align:center; color:var(--ink-soft); font-size:13px; padding-top:20px; border-top:1px solid rgba(180,155,230,.25); }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Petal<span>&picks</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="chip">Eyewear</span>
+    <h1>Fytoo: Build a Two-Pair Rotation Instead of One Pair</h1>
+        <p>Almost everyone owns one pair of glasses and treats the second pair as a luxury, which is backwards. One pair means every scratch is a crisis, every lost frame is an emergency purchase at full price, and every trip becomes a decision about whether to risk the only pair you own. Two pairs turn the same budget into redundancy, and the arithmetic is friendlier than it sounds once you line it up against the store's thresholds. Fytoo's page is a good place to see why, because the offers are stacked in a way that rewards buying twice.</p>
+        <h2>The Second Pair Is Insurance, Not Vanity</h2>
+        <p>Think about where your current pair lives. If the answer is one bag, one bedside table and one car, the pair travels more than you think and takes more punishment than it should. A rotation fixes a practical problem: a pair for the desk, where a screen is always in the same place, and a pair that stays in the bag for the rest. When the bag pair disappears on a train, the desk pair does not stop working.</p>
+        <h2>Match the Pair to the Place</h2>
+        <p>Build the rotation by location rather than by style, because location is what predicts how a frame gets treated. A pair that never leaves the house can be lighter and less protected. A pair that lives in a bag needs a stronger frame and a case that closes. Styling comes after that, and it usually takes care of itself: two frames that suit your face will look different on you anyway.</p>
+        <table>
+            <thead><tr><th>Where the pair lives</th><th>What matters most</th><th>What to spend on</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Desk or home office</td><td>Comfort over hours, stable fit</td><td>A frame you forget you are wearing</td></tr>
+            <tr>
+            <td>Bag or commute</td><td>Frame strength, case quality</td><td>A spare case before a spare style</td></tr>
+            <tr>
+            <td>Car</td><td>Scratch resistance, easy storage</td><td>One dedicated case, kept in the car</td></tr>
+            <tr>
+            <td>Travel and weekends</td><td>Light weight, secure temples</td><td>A frame that grips without pinching</td></tr>
+            <tr>
+            <td>Backup drawer</td><td>Nothing to impress anyone</td><td>The cheapest frame that fits properly</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/04dd43Q2at3x_aVdkIdEd_abxh6fUUFE_aSeNIhxNWaITkJEXcrUqUCaB74YibumSUr_bch9kugs72n65v81aIq76uCSgceFdY7mJkrJYvTjyw_c_c?url=https%3A%2F%2Fwww.fytoo.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Fytoo</a>.</p>
+        <p>Most households need two of these rows, not five. Pick the two places your current pair actually goes and buy for those.</p>
+        <h2>The Threshold Does the Work</h2>
+        <p>Standard shipping is free on orders of <strong>$69</strong> or more, and that single number reorganises the whole basket. One frame often lands just below it; two frames cross it. Put the shipping you would otherwise pay into the second frame and you have bought redundancy without spending much more than the delivery charge. The same logic applies to the case and the cloth: they are cheap on their own and expensive as a separate shipment.</p>
+        <h2>Stacking the Offers, Honestly</h2>
+        <p>The site runs several promotions at once: a flash sale, a 20% off code, and a buy-one-get-the-second-frame-at-50% offer. Promotions rarely stack the way shoppers hope, so test the combination in the cart before you commit to a plan. What matters is not which code looks biggest but which one applies to the frame you actually want. A 50% second frame is only a bargain if the second frame is one you would have bought anyway.</p>
+        <ul>
+            <li>Put both frames in the cart before applying any code.</li>
+            <li>Check whether the code applies to sale items or only to full-price frames.</li>
+            <li>Compare the 50% second-frame offer with the code on the whole basket.</li>
+            <li>Add a case or cloth if it moves you past the free-shipping threshold.</li>
+            <li>Confirm the pay-in-four option adds no interest or fees before choosing it.</li>
+            <li>Note the loyalty points, but never let them decide the purchase.</li>
+        </ul>
+        <h2>Reading the Price Range</h2>
+        <p>Prices on the page run from <strong>$6.95</strong> to <strong>$42.95</strong>, and they do not all describe the same kind of object: an accessory, a frame and an add-on sit on different lines of the receipt. Add up what you are actually buying rather than comparing the cheapest number with the most expensive one. A rotation built from two modest frames usually costs less than one premium frame plus the shipping you paid twice.</p>
+        <h2>The 30-Day Window, Read Twice</h2>
+        <p>The store advertises a 30-day easy return and exchange, and the detail worth checking before you order is whether a frame that has been fitted with lenses still counts. The frame is returnable in principle; the moment it is cut for your prescription it becomes yours. That single sentence decides whether you should order both frames at once or confirm the first one before the second.</p>
+        <blockquote><p>One pair is a possession. Two pairs are a system, and systems survive bad days.</p></blockquote>
+        <h2>Fit Comes Before Colour</h2>
+        <p>Both frames in a rotation should fit, and fit is three measurements rather than a look: the width across the front, the bridge, and the temple length. A frame that is two millimetres too narrow presses at the temples and leaves a mark by lunchtime; one that is too wide slides and gets pushed up constantly, which is how hinges break. Measure the pair you already own, at home, with a ruler, and buy the second pair close to those numbers.</p>
+        <h2>What to Skip</h2>
+        <p>Skip a second frame in the same shape and a different colour, because it solves nothing the first pair did not. Skip the cheapest frame as the travel pair if the hinges feel loose in your hand. Skip buying two at once if you have never worn this brand before, since the 30-day window is there to be used on one pair first. And skip the points program as a reason to buy — it is a small bonus, not a strategy.</p>
+        <h2>The Order of Operations</h2>
+        <p>Buy the pair you will wear most first, wear it for a week, and note where it slips. Then buy the second pair for the place the first pair does not go, using the free-shipping threshold to decide how much goes in the same basket. Keep the case, keep the receipt, keep an eye on the 30-day window, and treat the promotions as a tiebreaker between two frames you already wanted. That is the whole method, and it survives the next sale.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/04dd43Q2at3x_aVdkIdEd_abxh6fUUFE_aSeNIhxNWaITkJEXcrUqUCaB74YibumSUr_bch9kugs72n65v81aIq76uCSgceFdY7mJkrJYvTjyw_c_c?url=https%3A%2F%2Fwww.fytoo.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Fytoo</a></p>
+        </div>
+        <p>Prices, codes and return terms change, so check the current listing and the conditions on the product page before ordering.</p>
+        <p style="font-size:13px;color:#888;">Fytoo 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/04dd43Q2at3x_aVdkIdEd_abxh6fUUFE_aSeNIhxNWaITkJEXcrUqUCaB74YibumSUr_bch9kugs72n65v81aIq76uCSgceFdY7mJkrJYvTjyw_c_c?url=https%3A%2F%2Fwww.fytoo.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Petal Picks</h4>
+                <p>Gentle, independent reviews for beauty, style, home and wellness. Made for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Beauty &amp; Skin</a>
+                <a href="../index.html#cats-sec">Style &amp; Wardrobe</a>
+                <a href="../index.html#cats-sec">Home &amp; Comfort</a>
+                <a href="../index.html#cats-sec">Wellness &amp; Move</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Petal Picks. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

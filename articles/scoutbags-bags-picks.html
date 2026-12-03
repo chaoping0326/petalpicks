@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scout Bags: pick the tote by capacity, not print | Petal Picks</title>
+    <meta name="description" content="Scout Bags totes compared: Deano, Bagette, Errand Boy and the 3 and 4 Boys zip totes by price and capacity, plus the $99 shipping threshold">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --bg:#FFF6F9; --card:#fff; --ink:#3D2E44; --ink-soft:#6E5C72; --rose:#F27FB0; --rose-soft:#FFDCEA; --lav:#B49BE6; --lav-soft:#ECE6FF; --mint-soft:#DFF6EE; --peach-soft:#FFE9DC; --shadow:0 18px 40px rgba(186,140,180,.18); --t:all .3s cubic-bezier(.2,.8,.2,1); }
+        body { font-family:'Nunito',sans-serif; background:var(--bg); color:var(--ink); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Fredoka',sans-serif; font-weight:600; line-height:1.15; }
+        .container { max-width:1060px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:99; padding:14px 0; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; background:rgba(255,255,255,.78); backdrop-filter:blur(14px); border-radius:999px; padding:10px 12px 10px 24px; box-shadow:var(--shadow); }
+        .logo { font-family:'Fredoka',sans-serif; font-size:22px; font-weight:700; text-decoration:none; color:var(--ink); }
+        .logo span { color:var(--rose); }
+        .nav-links a { text-decoration:none; font-weight:700; font-size:14.5px; color:var(--ink-soft); padding:9px 16px; border-radius:999px; transition:var(--t); }
+        .nav-links a:hover { background:var(--rose-soft); color:var(--ink); }
+        .article { max-width:760px; margin:44px auto 0; }
+        .chip { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:13px; padding:7px 16px; border-radius:999px; background:var(--rose-soft); color:#b04d7c; margin-bottom:18px; }
+        .article h1 { font-size:44px; margin-bottom:24px; }
+        .article p { font-size:17px; color:var(--ink-soft); margin-bottom:20px; }
+        .article h2 { font-size:27px; margin:38px 0 14px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:9px; font-size:16px; }
+        .note { background:var(--lav-soft); border-radius:24px; padding:22px 26px; margin:28px 0; }
+        .note h4 { font-size:16px; margin-bottom:8px; color:#6a4db8; }
+        .note p { margin:0; font-size:15.5px; }
+        table { width:100%; border-collapse:separate; border-spacing:0; margin:26px 0; background:#fff; border-radius:20px; overflow:hidden; box-shadow:var(--shadow); }
+        th,td { padding:13px 16px; text-align:left; font-size:15px; }
+        th { background:var(--lav-soft); font-family:'Fredoka',sans-serif; font-weight:600; color:#5f45a0; }
+        td { border-top:1px solid #F1E9F3; }
+        .verdict { background:linear-gradient(135deg,#FFE3EF,#E9E2FF); border-radius:28px; padding:30px 32px; margin:34px 0; text-align:center; }
+        .verdict h4 { font-family:'Fredoka',sans-serif; font-size:14px; letter-spacing:1px; text-transform:uppercase; color:#7a5cc4; margin-bottom:6px; }
+        .verdict .n { font-family:'Fredoka',sans-serif; font-size:48px; font-weight:700; color:var(--rose); }
+        .verdict p { margin:12px 0 0; font-size:16px; color:var(--ink); }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin:34px 0; }
+        .pros,.cons { border-radius:26px; padding:26px; }
+        .pros { background:var(--mint-soft); }
+        .cons { background:var(--peach-soft); }
+        .pros h3,.cons h3 { font-size:18px; margin-bottom:14px; }
+        .pros h3 { color:#2e7d63; } .cons h3 { color:#c26a3c; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:8px; }
+        .cta { background:#fff; border-radius:30px; padding:40px 32px; margin:44px 0; text-align:center; box-shadow:var(--shadow); }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--ink-soft); font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:16px; text-decoration:none; padding:16px 36px; border-radius:999px; background:var(--rose); color:#fff; box-shadow:0 12px 26px rgba(242,127,176,.4); transition:var(--t); }
+        .btn:hover { transform:translateY(-3px); }
+        .related { margin-top:52px; }
+        .related h2 { font-size:22px; margin-bottom:18px; }
+        .related a { display:block; background:#fff; border-radius:18px; padding:16px 22px; margin-bottom:12px; text-decoration:none; font-family:'Fredoka',sans-serif; font-weight:600; color:var(--ink); box-shadow:var(--shadow); transition:var(--t); }
+        .related a:hover { transform:translateX(5px); color:var(--rose); }
+        footer { padding:52px 0 30px; margin-top:20px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:30px; }
+        .foot-col h4 { font-size:16px; margin-bottom:14px; }
+        .foot-col p,.foot-col a { color:var(--ink-soft); font-size:14.5px; }
+        .foot-col a { display:block; text-decoration:none; margin-bottom:9px; transition:var(--t); }
+        .foot-col a:hover { color:var(--rose); }
+        .copyright { text-align:center; color:var(--ink-soft); font-size:13px; padding-top:20px; border-top:1px solid rgba(180,155,230,.25); }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Petal<span>&picks</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="chip">Bags</span>
+    <h1>Scout Bags: pick the tote by capacity, not print</h1>
+        <p>Most tote shopping starts with a print and ends with a bag that holds a laptop and nothing else. Scout Bags makes that mistake easy to avoid, because its range is named after capacity rather than after trends: Bagette, Original Deano, Errand Boy, 3 Boys, 4 Boys. Those names are a size ladder, and the print — Weenie Wonderland, Love Actually, Spotted at Sea — is the last decision rather than the first. Work the ladder from the top, decide the volume you actually carry, and the bag you end up with is the one that leaves the house every day.</p>
+        <h2>The size ladder, read properly</h2>
+        <p>The range covers three jobs. The market tote is the small one; the Deano and the Errand Boy are the everyday middle; the 3 Boys and 4 Boys zip totes are the large end, sized for a workday, a beach trip or a carry-on. What separates them is not just litres but shape: a market tote has to stand up on a counter, an everyday tote has to hang off a shoulder without swinging, and a zip tote has to close over whatever is inside. None of that is visible in a product photograph, which is why the price ladder on this site is more informative than the styling.</p>
+        <table>
+            <thead><tr><th>Style</th><th>Price</th><th>The job it does</th><th>Watch for</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Bagette Market Tote</td><td>$35.00</td><td>Small errands, market runs</td><td>Open top, so nothing loose</td></tr>
+            <tr>
+            <td>Original Deano Tote Large</td><td>$55.00</td><td>Everyday carry</td><td>Whether your laptop fits upright</td></tr>
+            <tr>
+            <td>Errand Boy Tote</td><td>$65.00</td><td>Everyday plus a little more</td><td>Strap drop over a coat</td></tr>
+            <tr>
+            <td>3 Boys Zip Tote X-Large</td><td>$69.00</td><td>Workday, gym, day bag</td><td>Zip closure and internal pockets</td></tr>
+            <tr>
+            <td>4 Boys Zip Tote XX-Large</td><td>$79.00</td><td>Travel, beach, family load</td><td>How much you can carry comfortably</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/9026RSIerC6wooaGuM2qDHrmCSX2TzHBLYYpGOdrC84x7aROhIO3DADaR6wooBFe0ZIN40tL_bsSXqskbt_apWYUD1diFhZJl971tSD2_bRXw_c_c?url=https%3A%2F%2Fwww.scoutbags.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Scoutbags</a>.</p>
+        <p>Read down the prices and the gaps are small — $10 between most steps — so the decision should never be made on cost. It should be made on the question each row asks in the last column. A $55 tote that your laptop does not fit into is more expensive than a $79 tote that it does, because the cheaper one is the one that stays in the cupboard.</p>
+        <h2>Zip or open is the real dividing line</h2>
+        <p>The zip totes and the open totes solve different problems, and the difference matters more than capacity. An open market tote is faster to load and easier to reach into at a counter; it is also the bag that spills on a bus. A zip tote is the one you carry on a commute, put under a seat on a train, and hand to a child without losing the contents. If your day includes public transport, a zip closure belongs on the shortlist before the print does. If your day is a walk to a market and back, the open tote is simply more convenient.</p>
+        <h2>Prints are the last decision, and the easiest</h2>
+        <p>The named prints here are the kind that sell a bag and then limit it: Weenie Wonderland on a large Deano, Love Actually on a market tote, Spotted at Sea on the Errand Boy, Fleetwood Black on the 3 Boys, Nantucket Navy on the 4 Boys. That is a useful spread, because it maps print to size — the playful prints sit on the smaller and mid-size bags, while the large zip totes come in the neutrals you can carry to work for years. Choose the size and closure first, then take whichever print the size comes in, and you will not end up with a very large joke.</p>
+        <h2>The $99 threshold and the code</h2>
+        <p>Shipping is free on orders over $99, and the site is blunt about the gap: you are $99 away from free shipping when the basket is empty. Two totes clear that line comfortably, one does not. So the honest question is whether you need a second bag or a small extra, because the small add-ons in the lower price band can push a single-tote order over the threshold for less than a second large tote. There is also an offer running on the Nooner with code LUNCHDATE30, which takes 30% off that style — worth checking on the product page if the Nooner was already on your list, and irrelevant if it was not.</p>
+        <h2>Gifting, and the most-gifted shortcut</h2>
+        <p>The site groups its popular styles under a most-gifted heading, which is the shortest honest answer to a gift problem: buy what other people already bought for the same occasion. For a tote, the safest gift is the mid-size everyday bag in a neutral print, because it does not commit the recipient to a colour scheme or a hobby. The riskiest is the XX-Large zip tote, which is a bag you buy for a specific job — travel, the beach, a family — and a bag for someone else's job is usually a bag that stays folded.</p>
+        <h2>Reviews as a shipping signal</h2>
+        <p>The customer reviews on the page are mostly about delivery rather than design: quick shipping, orders arriving well packed, a long-standing customer who has never had a problem. That is the information that decides between two retailers selling similar totes, and it is worth reading for the operational detail — how fast, how well packed, how the order was handled — rather than for star ratings. The same reviews also carry the one complaint worth noting: a loyal customer who has never caught a special offer. Check the offers page before you check out, not after.</p>
+        <h2>What to skip</h2>
+        <ul>
+            <li>A large zip tote when an everyday tote would be used more often.</li>
+            <li>An open market tote for a commute that involves a bus or a train.</li>
+            <li>A playful print on the biggest size, where you want a neutral.</li>
+            <li>A second tote bought only to reach the $99 shipping threshold.</li>
+        </ul>
+        <blockquote><p>Buy the volume you carry on a Tuesday, not the volume you carry on holiday.</p></blockquote>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/9026RSIerC6wooaGuM2qDHrmCSX2TzHBLYYpGOdrC84x7aROhIO3DADaR6wooBFe0ZIN40tL_bsSXqskbt_apWYUD1diFhZJl971tSD2_bRXw_c_c?url=https%3A%2F%2Fwww.scoutbags.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Scout Bags</a></p>
+        </div>
+        <p>Choose the capacity, then the closure, then the print, and treat the shipping threshold as a reason to add a small item rather than a second bag. Prices and the current offers are shown on the product pages, so confirm the total in the basket before you order.</p>
+        <p style="font-size:13px;color:#888;">Scoutbags 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/9026RSIerC6wooaGuM2qDHrmCSX2TzHBLYYpGOdrC84x7aROhIO3DADaR6wooBFe0ZIN40tL_bsSXqskbt_apWYUD1diFhZJl971tSD2_bRXw_c_c?url=https%3A%2F%2Fwww.scoutbags.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Petal Picks</h4>
+                <p>Gentle, independent reviews for beauty, style, home and wellness. Made for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Beauty &amp; Skin</a>
+                <a href="../index.html#cats-sec">Style &amp; Wardrobe</a>
+                <a href="../index.html#cats-sec">Home &amp; Comfort</a>
+                <a href="../index.html#cats-sec">Wellness &amp; Move</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Petal Picks. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

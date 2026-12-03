@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BBC ICECREAM EU: Read the Print Line, Then Pick a Piece | Petal Picks</title>
+    <meta name="description" content="The EU webstore is four print programmes, not a category tree. How Script, Running Dog and the motorsport pieces differ, what each band costs, and what to skip.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --bg:#FFF6F9; --card:#fff; --ink:#3D2E44; --ink-soft:#6E5C72; --rose:#F27FB0; --rose-soft:#FFDCEA; --lav:#B49BE6; --lav-soft:#ECE6FF; --mint-soft:#DFF6EE; --peach-soft:#FFE9DC; --shadow:0 18px 40px rgba(186,140,180,.18); --t:all .3s cubic-bezier(.2,.8,.2,1); }
+        body { font-family:'Nunito',sans-serif; background:var(--bg); color:var(--ink); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Fredoka',sans-serif; font-weight:600; line-height:1.15; }
+        .container { max-width:1060px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:99; padding:14px 0; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; background:rgba(255,255,255,.78); backdrop-filter:blur(14px); border-radius:999px; padding:10px 12px 10px 24px; box-shadow:var(--shadow); }
+        .logo { font-family:'Fredoka',sans-serif; font-size:22px; font-weight:700; text-decoration:none; color:var(--ink); }
+        .logo span { color:var(--rose); }
+        .nav-links a { text-decoration:none; font-weight:700; font-size:14.5px; color:var(--ink-soft); padding:9px 16px; border-radius:999px; transition:var(--t); }
+        .nav-links a:hover { background:var(--rose-soft); color:var(--ink); }
+        .article { max-width:760px; margin:44px auto 0; }
+        .chip { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:13px; padding:7px 16px; border-radius:999px; background:var(--rose-soft); color:#b04d7c; margin-bottom:18px; }
+        .article h1 { font-size:44px; margin-bottom:24px; }
+        .article p { font-size:17px; color:var(--ink-soft); margin-bottom:20px; }
+        .article h2 { font-size:27px; margin:38px 0 14px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:9px; font-size:16px; }
+        .note { background:var(--lav-soft); border-radius:24px; padding:22px 26px; margin:28px 0; }
+        .note h4 { font-size:16px; margin-bottom:8px; color:#6a4db8; }
+        .note p { margin:0; font-size:15.5px; }
+        table { width:100%; border-collapse:separate; border-spacing:0; margin:26px 0; background:#fff; border-radius:20px; overflow:hidden; box-shadow:var(--shadow); }
+        th,td { padding:13px 16px; text-align:left; font-size:15px; }
+        th { background:var(--lav-soft); font-family:'Fredoka',sans-serif; font-weight:600; color:#5f45a0; }
+        td { border-top:1px solid #F1E9F3; }
+        .verdict { background:linear-gradient(135deg,#FFE3EF,#E9E2FF); border-radius:28px; padding:30px 32px; margin:34px 0; text-align:center; }
+        .verdict h4 { font-family:'Fredoka',sans-serif; font-size:14px; letter-spacing:1px; text-transform:uppercase; color:#7a5cc4; margin-bottom:6px; }
+        .verdict .n { font-family:'Fredoka',sans-serif; font-size:48px; font-weight:700; color:var(--rose); }
+        .verdict p { margin:12px 0 0; font-size:16px; color:var(--ink); }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin:34px 0; }
+        .pros,.cons { border-radius:26px; padding:26px; }
+        .pros { background:var(--mint-soft); }
+        .cons { background:var(--peach-soft); }
+        .pros h3,.cons h3 { font-size:18px; margin-bottom:14px; }
+        .pros h3 { color:#2e7d63; } .cons h3 { color:#c26a3c; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:8px; }
+        .cta { background:#fff; border-radius:30px; padding:40px 32px; margin:44px 0; text-align:center; box-shadow:var(--shadow); }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--ink-soft); font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:16px; text-decoration:none; padding:16px 36px; border-radius:999px; background:var(--rose); color:#fff; box-shadow:0 12px 26px rgba(242,127,176,.4); transition:var(--t); }
+        .btn:hover { transform:translateY(-3px); }
+        .related { margin-top:52px; }
+        .related h2 { font-size:22px; margin-bottom:18px; }
+        .related a { display:block; background:#fff; border-radius:18px; padding:16px 22px; margin-bottom:12px; text-decoration:none; font-family:'Fredoka',sans-serif; font-weight:600; color:var(--ink); box-shadow:var(--shadow); transition:var(--t); }
+        .related a:hover { transform:translateX(5px); color:var(--rose); }
+        footer { padding:52px 0 30px; margin-top:20px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:30px; }
+        .foot-col h4 { font-size:16px; margin-bottom:14px; }
+        .foot-col p,.foot-col a { color:var(--ink-soft); font-size:14.5px; }
+        .foot-col a { display:block; text-decoration:none; margin-bottom:9px; transition:var(--t); }
+        .foot-col a:hover { color:var(--rose); }
+        .copyright { text-align:center; color:var(--ink-soft); font-size:13px; padding-top:20px; border-top:1px solid rgba(180,155,230,.25); }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Petal<span>&picks</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="chip">Lifestyle</span>
+    <h1>BBC ICECREAM EU: Read the Print Line, Then Pick a Piece</h1>
+        <p>The first thing to notice about the BBC ICECREAM EU storefront is that the navigation runs by print programme rather than by garment type. Script, Running Dog, Drift, and the motorsport-flavoured Speedway and Pit Crew pieces are effectively four separate small collections sharing one checkout. Once you see that, the range stops looking like fourteen things you might buy and starts looking like four decisions about which graphic language you want to wear, made once.</p>
+        <h2>Script Is the Collegiate Half</h2>
+        <p>Script is the crest-and-patch family, and it is where the store puts its heavier construction. The <strong>SCRIPT PATCH POLO SHIRT</strong> at <strong>£115</strong> and the <strong>SCRIPT PANELLED RUGBY SHIRT</strong> at <strong>£155</strong> are the two shirts, both built around panels rather than an all-over print. Below them sit the two sweat pieces: the <strong>SCRIPT CREST WIDE LEG SWEATPANTS</strong> at <strong>£165</strong> and the <strong>SCRIPT PANELLED QUARTER ZIP SWEATSHIRT</strong> at <strong>£175</strong>. The <strong>SCRIPT BEANIE</strong> at <strong>£75</strong> closes the family as the cheapest way in. If you want the brand to read as a uniform rather than a joke, this is the half to buy from.</p>
+        <h2>The Four Programmes Side by Side</h2>
+        <table>
+            <thead><tr><th>Programme</th><th>Anchor pieces</th><th>Listed prices</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Script</td><td>Patch polo, panelled rugby, crest wide-leg sweatpants, quarter zip, beanie</td><td>£75 to £175</td></tr>
+            <tr>
+            <td>Running Dog</td><td>Striped polo, denim pants, ripstop denim tote</td><td>£75 to £95</td></tr>
+            <tr>
+            <td>Pit Crew / Speedway</td><td>Ripstop jacket, hockey top</td><td>£105 to £175</td></tr>
+            <tr>
+            <td>Collaboration and hardware</td><td>Reebok x ICECREAM board flip, ripstop tote</td><td>£95 to £135</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/17ec4gX2_b4rneI9kbjqU2bS6Q0LeydtFD5UOrr3EEQiyt34_ba1SGdpg1Mlr98ce6EB7ciDPO5ILrmOBzXOptANeDGOP3a_bvkVgah7iZWkQ_c_c?url=https%3A%2F%2Fbbcicecream.eu" target="_blank" rel="sponsored nofollow noopener">Shop Bbcicecream</a>.</p>
+        <p>The table explains the pricing logic better than any product page. Every programme has a shirt near <strong>£75</strong>, and the differences appear in the outerwear and the sweat weights. That is useful, because it means the choice between programmes is not a budget decision at the top of the range — it is a decision about which print you want on the piece you will wear most, and the entry price is the same whichever way you go.</p>
+        <h2>Running Dog Is the Value Half</h2>
+        <p>Running Dog is the graphic, lower-priced half, and the pricing inside it is genuinely unusual. The <strong>RUNNING DOG STRIPED POLO SHIRT</strong> is <strong>£75</strong>, the <strong>RUNNING DOG DENIM PANTS</strong> are also <strong>£75</strong>, and the <strong>RUNNING DOG RIPSTOP DENIM TOTE BAG</strong> is <strong>£95</strong>. Compare that with the Script sweatpants at <strong>£165</strong>: the denim trouser is less than half the price of the sweatpant in the same store. If you are buying one bottom half and you are unsure how much of the graphic you can live with, the denim is the low-risk answer, and the tote is the piece that lets you test the print without wearing it.</p>
+        <h2>Two Pieces Outside the Clothing Logic</h2>
+        <p>The <strong>Reebok x ICECREAM Pink Lemonade Board Flip</strong> at <strong>£135</strong> and the ripstop tote at <strong>£95</strong> are the two items here that are not really clothing purchases. The flip is footwear, so sizing works like footwear and not like apparel, and it is the one item where a wrong size is not merely a preference. The tote is the opposite: one size, no fit risk, and it carries the Running Dog print more visibly than a T-shirt does. Buy the tote to test the graphic without committing to a silhouette; buy the flip only if you know how that collaboration fits.</p>
+        <h2>The Shipping Threshold Should Decide the Basket</h2>
+        <p>The store states free standard shipping and delivery on orders over <strong>£120/€150</strong>, and it presents the range with prices in pounds. That combination is the single most useful planning fact on the site, because it sets a minimum basket value that is roughly one polo shirt and a beanie, or one rugby shirt alone. A single <strong>£75</strong> T-shirt does not clear it, and neither does a <strong>£115</strong> polo. Two mid-priced pieces do. If your basket is sitting at <strong>£95</strong> or <strong>£105</strong>, the honest question is whether the second item you are adding is something you wanted anyway — and if it is a beanie or a tote, it usually is.</p>
+        <h2>What to Skip on a First Order</h2>
+        <p>Skip the third graphic T-shirt. The captured range includes several pieces at the same <strong>£75</strong> with different prints — an oversized tee, a golf-club tee, a striped polo — and they are variations on one purchase, not three. Skip the quarter zip at <strong>£175</strong> if you are already taking the rugby shirt at <strong>£155</strong>: both are panelled mid-layers and they do the same job in the same wardrobe. Skip the beanie as a standalone order, since <strong>£75</strong> plus shipping is a poor ratio for an accessory, and skip anything in the Drift capsule on price grounds until you have seen the listing, because those pieces appeared in the page navigation without a captured price and the capsule is the newest of the four.</p>
+        <blockquote><p>Four programmes, one entry price: choose the print you will still wear in a year, then let the shipping threshold decide how many pieces that is.</p></blockquote>
+        <h2>An Order That Holds Together</h2>
+        <ul>
+            <li>First: one Script shirt — the patch polo at £115 is the quieter buy, the panelled rugby at £155 the more distinctive one.</li>
+            <li>Second: the Running Dog denim pants at £75, the cheapest bottom half in the store and the easiest print to wear repeatedly.</li>
+            <li>Third: add until the basket clears £120/€150, preferring the tote at £95 or the beanie at £75 over a second T-shirt.</li>
+            <li>Fourth: the sweat set — wide-leg crest sweatpants at £165 and quarter zip at £175 — only once the two shirts have proved the fit.</li>
+        </ul>
+        <p>The pattern is deliberately narrow. One Script shirt, one Running Dog bottom, one carrier or hat to clear the free-shipping line, and the sweats only after the fit is known. Nothing in that basket duplicates anything else, and it stays close to the shipping threshold instead of racing past it.</p>
+        <h2>One Regional Detail</h2>
+        <p>This is the EU webstore, and the page states that it offers BBC ICECREAM products exclusive to the EU store, with international shipping available. What you see is the stock allocated to this region, so a piece that sells out here may still be listed elsewhere. The currency and delivery terms also follow this storefront, which is why a pound-priced basket still has to clear a euro threshold. Check the total in your own currency at checkout rather than assuming the pound figure converts cleanly.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/17ec4gX2_b4rneI9kbjqU2bS6Q0LeydtFD5UOrr3EEQiyt34_ba1SGdpg1Mlr98ce6EB7ciDPO5ILrmOBzXOptANeDGOP3a_bvkVgah7iZWkQ_c_c?url=https%3A%2F%2Fbbcicecream.eu" target="_blank" rel="sponsored nofollow noopener">Shop BBC ICECREAM</a></p>
+        </div>
+        <p>Product names, prices and the shipping threshold in this article were taken from the bbcicecream.eu listing at the time of writing, together with the page's own note that it carries the EU-exclusive range. Sizes, stock and pricing change between drops, so confirm the current product page before ordering.</p>
+        <p style="font-size:13px;color:#888;">Bbcicecream 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/17ec4gX2_b4rneI9kbjqU2bS6Q0LeydtFD5UOrr3EEQiyt34_ba1SGdpg1Mlr98ce6EB7ciDPO5ILrmOBzXOptANeDGOP3a_bvkVgah7iZWkQ_c_c?url=https%3A%2F%2Fbbcicecream.eu" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Petal Picks</h4>
+                <p>Gentle, independent reviews for beauty, style, home and wellness. Made for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Beauty &amp; Skin</a>
+                <a href="../index.html#cats-sec">Style &amp; Wardrobe</a>
+                <a href="../index.html#cats-sec">Home &amp; Comfort</a>
+                <a href="../index.html#cats-sec">Wellness &amp; Move</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Petal Picks. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

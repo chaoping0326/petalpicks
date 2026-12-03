@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spinnaker Boutique: Buying Winter Clothes in the Right Order | Petal Picks</title>
+    <meta name="description" content="A multibrand winter wardrobe works when you buy outer layer first, knitwear second, shoes last, and Prada, Moncler and Cucinelli pieces sort that way.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --bg:#FFF6F9; --card:#fff; --ink:#3D2E44; --ink-soft:#6E5C72; --rose:#F27FB0; --rose-soft:#FFDCEA; --lav:#B49BE6; --lav-soft:#ECE6FF; --mint-soft:#DFF6EE; --peach-soft:#FFE9DC; --shadow:0 18px 40px rgba(186,140,180,.18); --t:all .3s cubic-bezier(.2,.8,.2,1); }
+        body { font-family:'Nunito',sans-serif; background:var(--bg); color:var(--ink); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Fredoka',sans-serif; font-weight:600; line-height:1.15; }
+        .container { max-width:1060px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:99; padding:14px 0; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; background:rgba(255,255,255,.78); backdrop-filter:blur(14px); border-radius:999px; padding:10px 12px 10px 24px; box-shadow:var(--shadow); }
+        .logo { font-family:'Fredoka',sans-serif; font-size:22px; font-weight:700; text-decoration:none; color:var(--ink); }
+        .logo span { color:var(--rose); }
+        .nav-links a { text-decoration:none; font-weight:700; font-size:14.5px; color:var(--ink-soft); padding:9px 16px; border-radius:999px; transition:var(--t); }
+        .nav-links a:hover { background:var(--rose-soft); color:var(--ink); }
+        .article { max-width:760px; margin:44px auto 0; }
+        .chip { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:13px; padding:7px 16px; border-radius:999px; background:var(--rose-soft); color:#b04d7c; margin-bottom:18px; }
+        .article h1 { font-size:44px; margin-bottom:24px; }
+        .article p { font-size:17px; color:var(--ink-soft); margin-bottom:20px; }
+        .article h2 { font-size:27px; margin:38px 0 14px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:9px; font-size:16px; }
+        .note { background:var(--lav-soft); border-radius:24px; padding:22px 26px; margin:28px 0; }
+        .note h4 { font-size:16px; margin-bottom:8px; color:#6a4db8; }
+        .note p { margin:0; font-size:15.5px; }
+        table { width:100%; border-collapse:separate; border-spacing:0; margin:26px 0; background:#fff; border-radius:20px; overflow:hidden; box-shadow:var(--shadow); }
+        th,td { padding:13px 16px; text-align:left; font-size:15px; }
+        th { background:var(--lav-soft); font-family:'Fredoka',sans-serif; font-weight:600; color:#5f45a0; }
+        td { border-top:1px solid #F1E9F3; }
+        .verdict { background:linear-gradient(135deg,#FFE3EF,#E9E2FF); border-radius:28px; padding:30px 32px; margin:34px 0; text-align:center; }
+        .verdict h4 { font-family:'Fredoka',sans-serif; font-size:14px; letter-spacing:1px; text-transform:uppercase; color:#7a5cc4; margin-bottom:6px; }
+        .verdict .n { font-family:'Fredoka',sans-serif; font-size:48px; font-weight:700; color:var(--rose); }
+        .verdict p { margin:12px 0 0; font-size:16px; color:var(--ink); }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin:34px 0; }
+        .pros,.cons { border-radius:26px; padding:26px; }
+        .pros { background:var(--mint-soft); }
+        .cons { background:var(--peach-soft); }
+        .pros h3,.cons h3 { font-size:18px; margin-bottom:14px; }
+        .pros h3 { color:#2e7d63; } .cons h3 { color:#c26a3c; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:8px; }
+        .cta { background:#fff; border-radius:30px; padding:40px 32px; margin:44px 0; text-align:center; box-shadow:var(--shadow); }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--ink-soft); font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:16px; text-decoration:none; padding:16px 36px; border-radius:999px; background:var(--rose); color:#fff; box-shadow:0 12px 26px rgba(242,127,176,.4); transition:var(--t); }
+        .btn:hover { transform:translateY(-3px); }
+        .related { margin-top:52px; }
+        .related h2 { font-size:22px; margin-bottom:18px; }
+        .related a { display:block; background:#fff; border-radius:18px; padding:16px 22px; margin-bottom:12px; text-decoration:none; font-family:'Fredoka',sans-serif; font-weight:600; color:var(--ink); box-shadow:var(--shadow); transition:var(--t); }
+        .related a:hover { transform:translateX(5px); color:var(--rose); }
+        footer { padding:52px 0 30px; margin-top:20px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:30px; }
+        .foot-col h4 { font-size:16px; margin-bottom:14px; }
+        .foot-col p,.foot-col a { color:var(--ink-soft); font-size:14.5px; }
+        .foot-col a { display:block; text-decoration:none; margin-bottom:9px; transition:var(--t); }
+        .foot-col a:hover { color:var(--rose); }
+        .copyright { text-align:center; color:var(--ink-soft); font-size:13px; padding-top:20px; border-top:1px solid rgba(180,155,230,.25); }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Petal<span>&picks</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="chip">Luxury Fashion</span>
+    <h1>Spinnaker Boutique: Buying Winter Clothes in the Right Order</h1>
+        <p>Most winter wardrobes fail on sequencing rather than on taste. People buy the knit they liked in the photograph, then discover no coat fits over it; or they buy the boots first and end up with a coat that stops at the wrong height. A multibrand shop makes this worse, because everything is equally available and the grid gives no hint about what to buy first. The order that works is outer layer, then knitwear, then shoes — and the prices on this page are a good argument for following it.</p>
+        <h2>One Order: Outer, Knit, Shoe</h2>
+        <p>The coat decides the silhouette of everything underneath it, and it is the piece with the least flexibility — a coat is either long enough for the trousers you own or it is not. Knitwear is the layer that handles temperature, so it is the one you can own three of and rotate. Shoes set how far you can walk in the weather you actually have, which is why they come last rather than first.</p>
+        <table>
+            <thead><tr><th>Layer</th><th>Piece on the page</th><th>Listed price</th><th>What it decides</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Outer</td><td>Prada Coat</td><td>€ 4.100</td><td>The line of the whole outfit</td></tr>
+            <tr>
+            <td>Outer, heavy</td><td>Brunello Cucinelli Handcrafted Coat</td><td>€ 7.450</td><td>The coldest four weeks</td></tr>
+            <tr>
+            <td>Outer, shearling</td><td>Ermanno Scervino Shearling Coat</td><td>€ 4.900</td><td>Warmth without a padded look</td></tr>
+            <tr>
+            <td>Outer, belted</td><td>Brunello Cucinelli Shearling Coat Whit Belt</td><td>€ 1.550</td><td>Shape at the waist</td></tr>
+            <tr>
+            <td>Technical outer</td><td>Moncler Grenoble `Bessin` Bomber Jacket</td><td>€ 290</td><td>The weeks either side of winter</td></tr>
+            <tr>
+            <td>Knit, base</td><td>Moncler Grenoble Crew Neck</td><td>€ 2.500</td><td>The layer that touches skin</td></tr>
+            <tr>
+            <td>Knit, statement</td><td>Brunello Cucinelli Cashmere Turtle-Neck Sweater</td><td>€ 13.000</td><td>The piece seen at the collar</td></tr>
+            <tr>
+            <td>Head</td><td>Moncler Grenoble Hats</td><td>€ 2.400</td><td>Proportion at the top</td></tr>
+            <tr>
+            <td>Shoe, weather</td><td>Ugg Classic Tread Fluffed Boots</td><td>€ 790</td><td>Slush and distance</td></tr>
+            <tr>
+            <td>Shoe, clean</td><td>Brunello Cucinelli Sneakers</td><td>€ 9.500</td><td>Dry days and indoors</td></tr>
+            <tr>
+            <td>Tailoring</td><td>Prada Gabardine Skirt</td><td>€ 4.900</td><td>Under a long coat</td></tr>
+            <tr>
+            <td>Occasion</td><td>Prada Dress</td><td>€ 4.900</td><td>The evening layer</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/e242fdJscAfvs4ksOQtCViPR5SEuTxwqyA1wgfZKUiy0DwduAbclPYBcjAY2NlgJbsOpvSGg6kHg6jrjnob1oM63iZx_baQA72OExeP_bYtg_c_c?url=https%3A%2F%2Fwww.spinnakerboutique.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Spinnaker Boutique</a>.</p>
+        <h2>Start With the Coat, Because It Sets the Budget</h2>
+        <p>Three coats carry the outer layer here, and they are three different decisions rather than three price points. The <strong>Prada Coat</strong> at <strong>€ 4.100</strong> is the everyday option — the one to choose if you will wear it four days out of five and need it to look correct over a skirt as well as over trousers. The <strong>Brunello Cucinelli Handcrafted Coat</strong> at <strong>€ 7.450</strong> is the cold-weather coat, the piece you buy when the walk to the station is the worst part of the day. And the <strong>Brunello Cucinelli Shearling Coat Whit Belt</strong> at <strong>€ 1.550</strong> is the shape-led choice: the belt does the work a tailored waist would do, which matters if the rest of your winter wardrobe is straight and loose.</p>
+        <p>The <strong>Ermanno Scervino Shearling Coat</strong> at <strong>€ 4.900</strong> sits between the last two — shearling warmth in a cut that is not technical. The honest way to choose between them is to count the days: the coat you reach for most should be the one you spend on. Buying the expensive coat for the rare weather is the most common winter mistake.</p>
+        <h2>Then the Knit, Which Does the Temperature Work</h2>
+        <p>Knitwear is where a winter wardrobe becomes adjustable. The <strong>Moncler Grenoble Crew Neck</strong> at <strong>€ 2.500</strong> is the base layer — the crew neck that sits under a coat without showing at the collar, and the one you will wear most. The <strong>Brunello Cucinelli Cashmere Turtle-Neck Sweater</strong> at <strong>€ 13.000</strong> is the opposite end: the collar is the point, so it is the piece you wear when the coat is open or off. Between them is the whole temperature range, and that is why knitwear is the category to buy second rather than last.</p>
+        <p>One rule here matters more than the price: fit the knit to the coat, not to the mirror. A turtleneck that bunches at the neck under a structured coat will make the coat look a size small, and a thick crew neck under a slim shearling will stop the front from closing. Try the knit with the coat you already own, and if you are buying both in one order, size the knit snug and the coat to the knit.</p>
+        <h2>Shoes Last, and They Decide the Day</h2>
+        <p>The <strong>Ugg Classic Tread Fluffed Boots</strong> at <strong>€ 790</strong> are the weather answer — the pair for slush, for standing outside, for the days a leather sole would be ruined by the pavement. The <strong>Brunello Cucinelli Sneakers</strong> at <strong>€ 9.500</strong> are the dry-day answer, and they are the clearest illustration of the point this page makes: the price order is not the usefulness order. A pair of sneakers that costs more than the coat is a choice about how you want to look on the days it is not raining, not a better winter shoe.</p>
+        <p>The practical sequence is one pair of weather boots, then one pair that works indoors, then anything decorative. Boots bought before the coat tend to be the wrong height — a mid-calf boot under a knee-length coat leaves a gap that no amount of layering fixes.</p>
+        <blockquote><p>A winter wardrobe is three decisions, not twelve. The coat sets the line, the knit sets the temperature, the shoes set the distance — and everything else on the page is either one of those three or an accessory to them.</p></blockquote>
+        <h2>What Deserves the Money</h2>
+        <ul>
+            <li>The coat you will wear four days a week — that is where the budget should sit, not on the coat for two weeks a year.</li>
+            <li>One knit that fits under that coat without bunching, bought in a size that survives a shirt underneath.</li>
+            <li>Weather boots with a real tread, before any shoe that only works on dry pavement.</li>
+            <li>A belt, a hat or a scarf only after the three layers are settled; accessories cannot fix a gap in the sequence.</li>
+            <li>Nothing in a second colourway until the first version has been worn for a winter.</li>
+        </ul>
+        <h2>Sizing, and the Check Before You Pay</h2>
+        <p>Multibrand listings make sizing the risky part, because the size printed on the label is a house size rather than a measurement. Read the size chart on each product page and compare it with a coat you already own, measured flat from armpit to armpit and from shoulder to hem. Shearling and padded pieces need room for a knit underneath, so size those to the layer, while the gabardine skirt and the Prada dress should be sized to the body. If a listing shows only one size in stock, treat that as a signal rather than a bargain: the piece you cannot try in two sizes is the piece most likely to go back.</p>
+        <h2>Where the Skirt and Dress Fit</h2>
+        <p>The <strong>Prada Gabardine Skirt</strong> and the <strong>Prada Dress</strong>, both <strong>€ 4.900</strong>, are the tailoring end, and both belong after the coat rather than before it, because each is chosen by length against the outer layer. A skirt that stops above the coat hem reads as a deliberate proportion; one that stops a few centimetres below it reads as an accident. Note the hem of the coat you buy, then buy the skirt to that line — and keep the dress for the evenings when the coat comes off.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/e242fdJscAfvs4ksOQtCViPR5SEuTxwqyA1wgfZKUiy0DwduAbclPYBcjAY2NlgJbsOpvSGg6kHg6jrjnob1oM63iZx_baQA72OExeP_bYtg_c_c?url=https%3A%2F%2Fwww.spinnakerboutique.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Spinnaker</a></p>
+        </div>
+        <p>Pieces and prices above were taken from the Spinnaker Boutique listing, which prices in euros. Stock moves quickly at a multibrand shop and the same reference can return at a different price in a later season, so confirm the figure and the size chart on the product page before ordering.</p>
+        <p style="font-size:13px;color:#888;">Spinnaker Boutique 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/e242fdJscAfvs4ksOQtCViPR5SEuTxwqyA1wgfZKUiy0DwduAbclPYBcjAY2NlgJbsOpvSGg6kHg6jrjnob1oM63iZx_baQA72OExeP_bYtg_c_c?url=https%3A%2F%2Fwww.spinnakerboutique.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Petal Picks</h4>
+                <p>Gentle, independent reviews for beauty, style, home and wellness. Made for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Beauty &amp; Skin</a>
+                <a href="../index.html#cats-sec">Style &amp; Wardrobe</a>
+                <a href="../index.html#cats-sec">Home &amp; Comfort</a>
+                <a href="../index.html#cats-sec">Wellness &amp; Move</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Petal Picks. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

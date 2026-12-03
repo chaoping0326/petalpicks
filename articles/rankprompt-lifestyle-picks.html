@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RankPrompt: how to judge AI visibility work before you commit | Petal Picks</title>
+    <meta name="description" content="What an AI visibility service actually changes, how to read the two case lines on the RankPrompt page, and the questions to ask before you hand over a site.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --bg:#FFF6F9; --card:#fff; --ink:#3D2E44; --ink-soft:#6E5C72; --rose:#F27FB0; --rose-soft:#FFDCEA; --lav:#B49BE6; --lav-soft:#ECE6FF; --mint-soft:#DFF6EE; --peach-soft:#FFE9DC; --shadow:0 18px 40px rgba(186,140,180,.18); --t:all .3s cubic-bezier(.2,.8,.2,1); }
+        body { font-family:'Nunito',sans-serif; background:var(--bg); color:var(--ink); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Fredoka',sans-serif; font-weight:600; line-height:1.15; }
+        .container { max-width:1060px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:99; padding:14px 0; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; background:rgba(255,255,255,.78); backdrop-filter:blur(14px); border-radius:999px; padding:10px 12px 10px 24px; box-shadow:var(--shadow); }
+        .logo { font-family:'Fredoka',sans-serif; font-size:22px; font-weight:700; text-decoration:none; color:var(--ink); }
+        .logo span { color:var(--rose); }
+        .nav-links a { text-decoration:none; font-weight:700; font-size:14.5px; color:var(--ink-soft); padding:9px 16px; border-radius:999px; transition:var(--t); }
+        .nav-links a:hover { background:var(--rose-soft); color:var(--ink); }
+        .article { max-width:760px; margin:44px auto 0; }
+        .chip { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:13px; padding:7px 16px; border-radius:999px; background:var(--rose-soft); color:#b04d7c; margin-bottom:18px; }
+        .article h1 { font-size:44px; margin-bottom:24px; }
+        .article p { font-size:17px; color:var(--ink-soft); margin-bottom:20px; }
+        .article h2 { font-size:27px; margin:38px 0 14px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:9px; font-size:16px; }
+        .note { background:var(--lav-soft); border-radius:24px; padding:22px 26px; margin:28px 0; }
+        .note h4 { font-size:16px; margin-bottom:8px; color:#6a4db8; }
+        .note p { margin:0; font-size:15.5px; }
+        table { width:100%; border-collapse:separate; border-spacing:0; margin:26px 0; background:#fff; border-radius:20px; overflow:hidden; box-shadow:var(--shadow); }
+        th,td { padding:13px 16px; text-align:left; font-size:15px; }
+        th { background:var(--lav-soft); font-family:'Fredoka',sans-serif; font-weight:600; color:#5f45a0; }
+        td { border-top:1px solid #F1E9F3; }
+        .verdict { background:linear-gradient(135deg,#FFE3EF,#E9E2FF); border-radius:28px; padding:30px 32px; margin:34px 0; text-align:center; }
+        .verdict h4 { font-family:'Fredoka',sans-serif; font-size:14px; letter-spacing:1px; text-transform:uppercase; color:#7a5cc4; margin-bottom:6px; }
+        .verdict .n { font-family:'Fredoka',sans-serif; font-size:48px; font-weight:700; color:var(--rose); }
+        .verdict p { margin:12px 0 0; font-size:16px; color:var(--ink); }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin:34px 0; }
+        .pros,.cons { border-radius:26px; padding:26px; }
+        .pros { background:var(--mint-soft); }
+        .cons { background:var(--peach-soft); }
+        .pros h3,.cons h3 { font-size:18px; margin-bottom:14px; }
+        .pros h3 { color:#2e7d63; } .cons h3 { color:#c26a3c; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:8px; }
+        .cta { background:#fff; border-radius:30px; padding:40px 32px; margin:44px 0; text-align:center; box-shadow:var(--shadow); }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--ink-soft); font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:16px; text-decoration:none; padding:16px 36px; border-radius:999px; background:var(--rose); color:#fff; box-shadow:0 12px 26px rgba(242,127,176,.4); transition:var(--t); }
+        .btn:hover { transform:translateY(-3px); }
+        .related { margin-top:52px; }
+        .related h2 { font-size:22px; margin-bottom:18px; }
+        .related a { display:block; background:#fff; border-radius:18px; padding:16px 22px; margin-bottom:12px; text-decoration:none; font-family:'Fredoka',sans-serif; font-weight:600; color:var(--ink); box-shadow:var(--shadow); transition:var(--t); }
+        .related a:hover { transform:translateX(5px); color:var(--rose); }
+        footer { padding:52px 0 30px; margin-top:20px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:30px; }
+        .foot-col h4 { font-size:16px; margin-bottom:14px; }
+        .foot-col p,.foot-col a { color:var(--ink-soft); font-size:14.5px; }
+        .foot-col a { display:block; text-decoration:none; margin-bottom:9px; transition:var(--t); }
+        .foot-col a:hover { color:var(--rose); }
+        .copyright { text-align:center; color:var(--ink-soft); font-size:13px; padding-top:20px; border-top:1px solid rgba(180,155,230,.25); }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Petal<span>&picks</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="chip">Lifestyle</span>
+    <h1>RankPrompt: how to judge AI visibility work before you commit</h1>
+        <p>Search used to be a list you could count your way up. An answer engine is a sentence, and a sentence either contains your brand or does not. That shift is why a category like this exists at all, and it is also why the category is hard to buy: the deliverable is not a position, it is a mention inside somebody else's paragraph, and the work that produces it happens mostly out of sight.</p>
+        <h2>What is actually being sold</h2>
+        <p>RankPrompt positions itself as a way to get a brand into AI answers, and the page describes a fairly specific mechanism: your site is <strong>fixed and published every week</strong>. That is the honest core of the offer. Models repeat what is well-structured, well-sourced and clearly attributed, so the work is site remediation plus content plus consistency, repeated on a schedule rather than delivered once.</p>
+        <p>The page also separates two audiences. One is brands that want to be visible themselves. The other is people who want to <strong>sell AI visibility</strong> as a service while someone else runs the backoffice. Those are genuinely different purchases, and the second one only makes sense if the reporting and approval layers are solid enough to put your own logo on.</p>
+        <h2>The two case lines, read like an operator</h2>
+        <p>Two proof points carry a lot of weight on the page, and both are worth reading more carefully than the headline. The first is a move from <strong>0% to 18% AI visibility in a brand new market</strong>. The second is a pair of city names, where the model knew one and did not know the other.</p>
+        <p>Neither is a coincidence, and neither is a promise. The first says the ceiling is not a hundred percent and that eighteen was a good outcome in a fresh market; you should ask what the same work produced in a crowded one. The second says the gap is often local specificity — a model that has confidently absorbed a metro area can still be blank on the suburb next door, and that is a content problem you can fix.</p>
+        <table>
+            <thead><tr><th>Claim on the page</th><th>What it implies</th><th>What to ask before you buy</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>0% to 18% in a new market</td><td>Early markets move faster than contested ones</td><td>What result did you get in a market that already had three competitors?</td></tr>
+            <tr>
+            <td>Knew Arlington, not Fort Worth</td><td>Local and entity specificity is the usual gap</td><td>How is the entity work scoped: pages, citations, listings, schema?</td></tr>
+            <tr>
+            <td>Site fixed and published weekly</td><td>The deliverable is a cadence, not a project</td><td>Who approves changes, and what happens in a week when nothing is approved?</td></tr>
+            <tr>
+            <td>Sell AI visibility, we run the backoffice</td><td>White-label operations with you owning the client</td><td>Is reporting branded per client, and can approvals happen without email?</td></tr>
+            <tr>
+            <td>Built for your industry</td><td>Templates and use cases, not bespoke research</td><td>Which use case is closest to mine, and what changes for it?</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/eeebxsQ6nXfkGF1Ofig3njmFgAno3r90OzSLsp3fJ1USpO4QENw92An2vOBHvU0mtJIBkd9Rpdxz5WRUNbK4GFZMekcRm0zIQTVJyvqw5Q_c_c?url=https%3A%2F%2Frankprompt.com" target="_blank" rel="sponsored nofollow noopener">Shop Rankprompt</a>.</p>
+        <h2>Four steps, and where buyers stall</h2>
+        <p>The page frames the work in four steps, which is a sensible shape: establish what the brand is, make the site legible, publish consistently, then measure. Where buyers stall is almost always step one, because they assume the brand is already defined. If two dozen pages describe the company three different ways, the model has three candidate answers and no reason to prefer any of them. The unglamorous work of settling that is what makes the rest compound.</p>
+        <h2>Agencies and e-commerce are not the same job</h2>
+        <p>The use cases on the page split cleanly, and the split matters when you are deciding whether this fits. An agency needs client-facing reporting, approvals that do not live in an email chain, and enough consistency that a junior can run a client. An e-commerce brand needs product-level answers: a question about which model to buy for a specific use resolves to a product page, and the work is structured data and comparison content rather than reputation.</p>
+        <p>If you are an agency buying this for resale, the operational questions are the whole decision — branded reporting, sign-off flow, and who owns the relationship. If you are a brand buying it for yourself, the strategic questions dominate: which questions do you want to appear in, and which pages currently compete to answer them.</p>
+        <h2>What to check in the first month</h2>
+        <ul>
+            <li>A baseline capture: the actual questions you care about, asked before any work starts, saved as evidence.</li>
+            <li>The list of pages being fixed, in the order they will be published, not a total count of pages.</li>
+            <li>One ordinary week of output, so you can see the real cadence rather than the launch cadence.</li>
+            <li>The reporting you will receive, opened once in a browser, before you agree to resell it.</li>
+            <li>The approval path for a single change, timed end to end, including a rejection.</li>
+            <li>A definition of success that is not a percentage, since visibility numbers move with the questions asked.</li>
+        </ul>
+        <h2>Reporting, approvals and the parts that decide renewals</h2>
+        <p>Two features low on the page are the ones that decide whether a subscription survives a year. <strong>Client reporting</strong> is described as branded and automatically delivered, which matters because a service that requires you to rebuild a deck every month is a service you stop using. <strong>Content approvals</strong> are described as sign-off without email chains, which matters for the opposite reason: a cadence of weekly publishing collapses the first time approval sits in an inbox for nine days.</p>
+        <blockquote><p>A visibility service is a publishing habit with a measurement layer. Judge the habit first and the dashboard second.</p></blockquote>
+        <h2>What to skip</h2>
+        <p>Skip any engagement that starts with a guaranteed position in an AI answer, because nobody controls the sentence. Skip a plan built on volume alone — three hundred thin pages will not do what thirty specific ones will. Skip integrations with your AI tools until the basic cadence is proven, since a plugin pointed at a site nobody is updating just makes the backlog visible faster. And skip the expectation that the first month shows the final number: the second and third months are where a publishing habit either exists or does not.</p>
+        <h2>A workable evaluation sequence</h2>
+        <p>Write down the ten questions you want to be part of the answer to. Ask them now and save the answers. Then look at what a provider proposes to change, in what order, and how quickly you can approve it. Then run one month and compare the same ten questions. That sequence costs you very little and tells you more than any case study, including the two on this page.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/eeebxsQ6nXfkGF1Ofig3njmFgAno3r90OzSLsp3fJ1USpO4QENw92An2vOBHvU0mtJIBkd9Rpdxz5WRUNbK4GFZMekcRm0zIQTVJyvqw5Q_c_c?url=https%3A%2F%2Frankprompt.com" target="_blank" rel="sponsored nofollow noopener">See RankPrompt</a></p>
+        </div>
+        <p>The case figures, use-case categories, cadence, reporting and approval features described here come from RankPrompt's own pages. The evaluation method and the caveats are editorial.</p>
+        <p style="font-size:13px;color:#888;">Rankprompt 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/eeebxsQ6nXfkGF1Ofig3njmFgAno3r90OzSLsp3fJ1USpO4QENw92An2vOBHvU0mtJIBkd9Rpdxz5WRUNbK4GFZMekcRm0zIQTVJyvqw5Q_c_c?url=https%3A%2F%2Frankprompt.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Petal Picks</h4>
+                <p>Gentle, independent reviews for beauty, style, home and wellness. Made for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Beauty &amp; Skin</a>
+                <a href="../index.html#cats-sec">Style &amp; Wardrobe</a>
+                <a href="../index.html#cats-sec">Home &amp; Comfort</a>
+                <a href="../index.html#cats-sec">Wellness &amp; Move</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Petal Picks. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

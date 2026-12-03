@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TBD Eyewear : choisir entre les lignes Welt, Cord et Hem | Petal Picks</title>
+    <meta name="description" content="Trois lignes, un seul atelier italien : comment choisir entre Welt et Cord à 335 $, Hem et Carré à 375 $, et le modèle optique à 365 $.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --bg:#FFF6F9; --card:#fff; --ink:#3D2E44; --ink-soft:#6E5C72; --rose:#F27FB0; --rose-soft:#FFDCEA; --lav:#B49BE6; --lav-soft:#ECE6FF; --mint-soft:#DFF6EE; --peach-soft:#FFE9DC; --shadow:0 18px 40px rgba(186,140,180,.18); --t:all .3s cubic-bezier(.2,.8,.2,1); }
+        body { font-family:'Nunito',sans-serif; background:var(--bg); color:var(--ink); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Fredoka',sans-serif; font-weight:600; line-height:1.15; }
+        .container { max-width:1060px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:99; padding:14px 0; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; background:rgba(255,255,255,.78); backdrop-filter:blur(14px); border-radius:999px; padding:10px 12px 10px 24px; box-shadow:var(--shadow); }
+        .logo { font-family:'Fredoka',sans-serif; font-size:22px; font-weight:700; text-decoration:none; color:var(--ink); }
+        .logo span { color:var(--rose); }
+        .nav-links a { text-decoration:none; font-weight:700; font-size:14.5px; color:var(--ink-soft); padding:9px 16px; border-radius:999px; transition:var(--t); }
+        .nav-links a:hover { background:var(--rose-soft); color:var(--ink); }
+        .article { max-width:760px; margin:44px auto 0; }
+        .chip { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:13px; padding:7px 16px; border-radius:999px; background:var(--rose-soft); color:#b04d7c; margin-bottom:18px; }
+        .article h1 { font-size:44px; margin-bottom:24px; }
+        .article p { font-size:17px; color:var(--ink-soft); margin-bottom:20px; }
+        .article h2 { font-size:27px; margin:38px 0 14px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:9px; font-size:16px; }
+        .note { background:var(--lav-soft); border-radius:24px; padding:22px 26px; margin:28px 0; }
+        .note h4 { font-size:16px; margin-bottom:8px; color:#6a4db8; }
+        .note p { margin:0; font-size:15.5px; }
+        table { width:100%; border-collapse:separate; border-spacing:0; margin:26px 0; background:#fff; border-radius:20px; overflow:hidden; box-shadow:var(--shadow); }
+        th,td { padding:13px 16px; text-align:left; font-size:15px; }
+        th { background:var(--lav-soft); font-family:'Fredoka',sans-serif; font-weight:600; color:#5f45a0; }
+        td { border-top:1px solid #F1E9F3; }
+        .verdict { background:linear-gradient(135deg,#FFE3EF,#E9E2FF); border-radius:28px; padding:30px 32px; margin:34px 0; text-align:center; }
+        .verdict h4 { font-family:'Fredoka',sans-serif; font-size:14px; letter-spacing:1px; text-transform:uppercase; color:#7a5cc4; margin-bottom:6px; }
+        .verdict .n { font-family:'Fredoka',sans-serif; font-size:48px; font-weight:700; color:var(--rose); }
+        .verdict p { margin:12px 0 0; font-size:16px; color:var(--ink); }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin:34px 0; }
+        .pros,.cons { border-radius:26px; padding:26px; }
+        .pros { background:var(--mint-soft); }
+        .cons { background:var(--peach-soft); }
+        .pros h3,.cons h3 { font-size:18px; margin-bottom:14px; }
+        .pros h3 { color:#2e7d63; } .cons h3 { color:#c26a3c; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:8px; }
+        .cta { background:#fff; border-radius:30px; padding:40px 32px; margin:44px 0; text-align:center; box-shadow:var(--shadow); }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--ink-soft); font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:16px; text-decoration:none; padding:16px 36px; border-radius:999px; background:var(--rose); color:#fff; box-shadow:0 12px 26px rgba(242,127,176,.4); transition:var(--t); }
+        .btn:hover { transform:translateY(-3px); }
+        .related { margin-top:52px; }
+        .related h2 { font-size:22px; margin-bottom:18px; }
+        .related a { display:block; background:#fff; border-radius:18px; padding:16px 22px; margin-bottom:12px; text-decoration:none; font-family:'Fredoka',sans-serif; font-weight:600; color:var(--ink); box-shadow:var(--shadow); transition:var(--t); }
+        .related a:hover { transform:translateX(5px); color:var(--rose); }
+        footer { padding:52px 0 30px; margin-top:20px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:30px; }
+        .foot-col h4 { font-size:16px; margin-bottom:14px; }
+        .foot-col p,.foot-col a { color:var(--ink-soft); font-size:14.5px; }
+        .foot-col a { display:block; text-decoration:none; margin-bottom:9px; transition:var(--t); }
+        .foot-col a:hover { color:var(--rose); }
+        .copyright { text-align:center; color:var(--ink-soft); font-size:13px; padding-top:20px; border-top:1px solid rgba(180,155,230,.25); }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Petal<span>&picks</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="chip">Eyewear</span>
+    <h1>TBD Eyewear : choisir entre les lignes Welt, Cord et Hem</h1>
+        <p>Chez TBD Eyewear, la première décision n'est pas la couleur mais la ligne. La page annonce elle-même « Three Lines, One Vision » et les modèles se rangent effectivement en trois familles de prix : <strong>335 $</strong> pour les <strong>Welt</strong> et les <strong>Cord</strong>, <strong>375 $</strong> pour les <strong>Hem</strong>, les <strong>Ellipse</strong>, les <strong>Carré</strong> et l'<strong>Ari</strong>, et <strong>365 $</strong> pour une monture optique. Comprendre ce que chaque palier achète évite d'acheter une couleur au hasard dans la mauvaise famille.</p>
+        <h2>Deux paliers de prix, deux propositions</h2>
+        <p>Le palier <strong>335 $</strong> contient les <strong>Welt Eco</strong> et les <strong>Cord Eco</strong>, en versions Black, Honey, Dark Havana, Champagne ou Bicolor selon les références. Le palier <strong>375 $</strong> contient les <strong>Hem Eco</strong>, les <strong>Ellipse Eco</strong>, les <strong>Carré Eco</strong> et l'<strong>Ari Golden Havana</strong>. L'écart de <strong>40 $</strong> n'est pas anodin : il sépare deux lignes, pas deux finitions de la même monture. Si vous hésitez entre un Welt et un Hem, la vraie question est la forme du visage et le style de la branche, pas l'économie réalisée.</p>
+        <table>
+            <thead><tr><th>Ligne</th><th>Modèles cités</th><th>Prix affiché</th><th>Usage visé</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Welt Eco</td><td>Black Orange, Black Blue, Honey Bottle Green</td><td>335 $</td><td>Solaires, porté quotidien</td></tr>
+            <tr>
+            <td>Cord Eco</td><td>Dark Havana, Black Orange, Champagne Bottle Green</td><td>335 $</td><td>Solaires, style plus habillé</td></tr>
+            <tr>
+            <td>Hem Eco</td><td>Bicolor, Black Grey, Black Optical</td><td>375 $ / 365 $</td><td>Solaires et vue</td></tr>
+            <tr>
+            <td>Ellipse Eco</td><td>Black Grey</td><td>375 $</td><td>Solaires, face plus large</td></tr>
+            <tr>
+            <td>Carré Eco</td><td>Black Bottle Green</td><td>375 $</td><td>Solaires, angles marqués</td></tr>
+            <tr>
+            <td>Ari</td><td>Golden Havana Tobacco</td><td>375 $</td><td>Solaires, finition chaude</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/4a23gvuDi0hkEnWrxjSsNIy3NtEflNbfFBhjjE97S8pqm5jSUDCYmDscZUubCvhxQzjxYIQyP_b3zgJr7o_bH02r96S_aC7X6BCmDNPPwl07Q_c_c?url=https%3A%2F%2Fwww.tbdeyewear.com%2Ffr" target="_blank" rel="sponsored nofollow noopener">Shop Tbdeyewear</a>.</p>
+        <h2>Le modèle optique se choisit autrement</h2>
+        <p>Le <strong>Hem Eco Black Optical</strong> est affiché à <strong>365 $</strong> et il ne se compare pas aux solaires. Une monture de vue se choisit sur la largeur, l'écart pupillaire et le confort des plaquettes, parce qu'elle sera portée huit heures par jour et non deux heures. La page prévoit d'ailleurs une section <strong>Prescription Glasses</strong> et un <strong>Fit Guide</strong> : utilisez-les avant de regarder les couleurs. Vérifiez aussi le poids : une monture épaisse en acétate pèse plus lourd qu'une fine, et la différence se sent au bout d'une journée de travail. Un solaire mal choisi se range dans un tiroir, une monture de vue mal choisie se subit toute la journée.</p>
+        <h2>L'essayage virtuel ne remplace pas trois mesures</h2>
+        <p>Le <strong>Virtual Try On</strong> est utile pour éliminer, pas pour décider. Il vous dit qu'une forme ne va pas ; il ne vous dit pas si la branche appuie derrière l'oreille ni si la monture glisse quand vous baissez la tête. Servez-vous-en pour descendre de dix références à trois, puis vérifiez les mesures du <strong>Fit Guide</strong> : largeur totale, largeur du verre, hauteur. Comparez ces chiffres à une paire que vous portez déjà et qui vous va. C'est la seule méthode qui fonctionne sans avoir l'objet entre les mains.</p>
+        <h2>Ce que veut dire « Eco » dans les noms</h2>
+        <p>Presque toutes les références portent le suffixe <strong>Eco</strong>, et la page rattache cette famille à un atelier italien, avec la mention « handmade in Italy » et un bloc <strong>Heritage et Values</strong>. Cela vous dit d'où vient la monture, pas qu'elle soit plus solide qu'une autre. Le vrai signal de qualité sur ce genre de produit reste le réglage : charnières, tenue de la branche, symétrie. Si vous commandez sans essayer, prévoyez de passer chez un opticien pour un ajustement, même minime.</p>
+        <h2>Les codes et la remise d'inscription</h2>
+        <p>La page affiche une opération <strong>BLACK FRIDAY</strong> avec le code <strong>BF35</strong> à saisir au moment du paiement, et une inscription à la newsletter qui donne <strong>10 % de remise</strong>. Ces deux leviers ne se cumulent pas forcément : dans la plupart des boutiques, un code événementiel remplace l'avantage de bienvenue au lieu de s'y ajouter. Testez le code qui vous rapporte le plus sur le panier réel, et ne créez pas un compte uniquement pour la remise si vous comptez utiliser <strong>BF35</strong>.</p>
+        <h2>Le choix de la couleur, dans le bon ordre</h2>
+        <p>Une fois la ligne et la forme arrêtées, la couleur devient facile. Les combinaisons proposées tournent autour de trois familles : noir et gris, noir et vert bouteille, et les tons chauds comme Honey, Champagne ou Golden Havana. Une monture foncée passe partout et vieillit bien ; une monture claire ou dorée change plus radicalement une tenue et se porte moins souvent. Le second critère, souvent oublié, est la teinte du verre : un verre très fumé convient mal à la conduite par temps couvert, alors qu'un verre plus clair reste utilisable plus longtemps dans l'année. Si c'est votre première paire de cette marque, prenez la plus sobre de la ligne qui vous va, et gardez la couleur marquante pour la deuxième.</p>
+        <h2>Une commande qui tient en cinq lignes</h2>
+        <ul>
+            <li>Choisir la ligne d'abord : Welt ou Cord à 335 $, Hem, Ellipse, Carré ou Ari à 375 $.</li>
+            <li>Réserver le modèle optique à 365 $ au port quotidien, pas au week-end.</li>
+            <li>Utiliser l'essayage virtuel pour éliminer, puis vérifier les mesures du Fit Guide.</li>
+            <li>Comparer la largeur totale à une paire que vous portez déjà.</li>
+            <li>Tester BF35 et la remise newsletter séparément, sans supposer qu'elles s'additionnent.</li>
+        </ul>
+        <blockquote><p>La ligne décide du prix, la forme décide du confort, et la couleur ne devrait décider de rien tant que les deux premières ne sont pas fixées.</p></blockquote>
+        <h2>Ce qu'il faut vérifier avant de valider</h2>
+        <p>Trois points méritent trente secondes avant le paiement : la disponibilité de la référence exacte dans la couleur voulue, le délai de livraison annoncé, et la politique de retour. La page met en avant une livraison rapide et des avis clients, ce qui est rassurant mais ne remplace pas la lecture des conditions. Les prix cités ici sont ceux affichés au moment de la lecture et ils évoluent avec les opérations commerciales : le total du panier est la seule référence qui compte.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/4a23gvuDi0hkEnWrxjSsNIy3NtEflNbfFBhjjE97S8pqm5jSUDCYmDscZUubCvhxQzjxYIQyP_b3zgJr7o_bH02r96S_aC7X6BCmDNPPwl07Q_c_c?url=https%3A%2F%2Fwww.tbdeyewear.com%2Ffr" target="_blank" rel="sponsored nofollow noopener">Voir la boutique TBD Eyewear</a></p>
+        </div>
+        <p>En résumé : partez de la ligne pour fixer le budget, de la forme pour fixer le confort, et de la couleur en dernier. Le palier à <strong>335 $</strong> couvre l'essentiel du quotidien, celui à <strong>375 $</strong> ouvre les formes plus travaillées, et le modèle optique à <strong>365 $</strong> mérite un essayage sérieux plutôt qu'un clic rapide.</p>
+        <p style="font-size:13px;color:#888;">Tbdeyewear 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/4a23gvuDi0hkEnWrxjSsNIy3NtEflNbfFBhjjE97S8pqm5jSUDCYmDscZUubCvhxQzjxYIQyP_b3zgJr7o_bH02r96S_aC7X6BCmDNPPwl07Q_c_c?url=https%3A%2F%2Fwww.tbdeyewear.com%2Ffr" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Petal Picks</h4>
+                <p>Gentle, independent reviews for beauty, style, home and wellness. Made for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Beauty &amp; Skin</a>
+                <a href="../index.html#cats-sec">Style &amp; Wardrobe</a>
+                <a href="../index.html#cats-sec">Home &amp; Comfort</a>
+                <a href="../index.html#cats-sec">Wellness &amp; Move</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Petal Picks. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sportiek: de volgorde van je filters bepaalt wat je betaalt | Petal Picks</title>
+    <meta name="description" content="518 skivakanties in Frankrijk met skipas inbegrepen. Welke filters je eerst zet, wat de gebiedskeuze kost en wanneer je de AI-reisadviseur beter overslaat.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --bg:#FFF6F9; --card:#fff; --ink:#3D2E44; --ink-soft:#6E5C72; --rose:#F27FB0; --rose-soft:#FFDCEA; --lav:#B49BE6; --lav-soft:#ECE6FF; --mint-soft:#DFF6EE; --peach-soft:#FFE9DC; --shadow:0 18px 40px rgba(186,140,180,.18); --t:all .3s cubic-bezier(.2,.8,.2,1); }
+        body { font-family:'Nunito',sans-serif; background:var(--bg); color:var(--ink); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Fredoka',sans-serif; font-weight:600; line-height:1.15; }
+        .container { max-width:1060px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:99; padding:14px 0; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; background:rgba(255,255,255,.78); backdrop-filter:blur(14px); border-radius:999px; padding:10px 12px 10px 24px; box-shadow:var(--shadow); }
+        .logo { font-family:'Fredoka',sans-serif; font-size:22px; font-weight:700; text-decoration:none; color:var(--ink); }
+        .logo span { color:var(--rose); }
+        .nav-links a { text-decoration:none; font-weight:700; font-size:14.5px; color:var(--ink-soft); padding:9px 16px; border-radius:999px; transition:var(--t); }
+        .nav-links a:hover { background:var(--rose-soft); color:var(--ink); }
+        .article { max-width:760px; margin:44px auto 0; }
+        .chip { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:13px; padding:7px 16px; border-radius:999px; background:var(--rose-soft); color:#b04d7c; margin-bottom:18px; }
+        .article h1 { font-size:44px; margin-bottom:24px; }
+        .article p { font-size:17px; color:var(--ink-soft); margin-bottom:20px; }
+        .article h2 { font-size:27px; margin:38px 0 14px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:9px; font-size:16px; }
+        .note { background:var(--lav-soft); border-radius:24px; padding:22px 26px; margin:28px 0; }
+        .note h4 { font-size:16px; margin-bottom:8px; color:#6a4db8; }
+        .note p { margin:0; font-size:15.5px; }
+        table { width:100%; border-collapse:separate; border-spacing:0; margin:26px 0; background:#fff; border-radius:20px; overflow:hidden; box-shadow:var(--shadow); }
+        th,td { padding:13px 16px; text-align:left; font-size:15px; }
+        th { background:var(--lav-soft); font-family:'Fredoka',sans-serif; font-weight:600; color:#5f45a0; }
+        td { border-top:1px solid #F1E9F3; }
+        .verdict { background:linear-gradient(135deg,#FFE3EF,#E9E2FF); border-radius:28px; padding:30px 32px; margin:34px 0; text-align:center; }
+        .verdict h4 { font-family:'Fredoka',sans-serif; font-size:14px; letter-spacing:1px; text-transform:uppercase; color:#7a5cc4; margin-bottom:6px; }
+        .verdict .n { font-family:'Fredoka',sans-serif; font-size:48px; font-weight:700; color:var(--rose); }
+        .verdict p { margin:12px 0 0; font-size:16px; color:var(--ink); }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin:34px 0; }
+        .pros,.cons { border-radius:26px; padding:26px; }
+        .pros { background:var(--mint-soft); }
+        .cons { background:var(--peach-soft); }
+        .pros h3,.cons h3 { font-size:18px; margin-bottom:14px; }
+        .pros h3 { color:#2e7d63; } .cons h3 { color:#c26a3c; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:8px; }
+        .cta { background:#fff; border-radius:30px; padding:40px 32px; margin:44px 0; text-align:center; box-shadow:var(--shadow); }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--ink-soft); font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:16px; text-decoration:none; padding:16px 36px; border-radius:999px; background:var(--rose); color:#fff; box-shadow:0 12px 26px rgba(242,127,176,.4); transition:var(--t); }
+        .btn:hover { transform:translateY(-3px); }
+        .related { margin-top:52px; }
+        .related h2 { font-size:22px; margin-bottom:18px; }
+        .related a { display:block; background:#fff; border-radius:18px; padding:16px 22px; margin-bottom:12px; text-decoration:none; font-family:'Fredoka',sans-serif; font-weight:600; color:var(--ink); box-shadow:var(--shadow); transition:var(--t); }
+        .related a:hover { transform:translateX(5px); color:var(--rose); }
+        footer { padding:52px 0 30px; margin-top:20px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:30px; }
+        .foot-col h4 { font-size:16px; margin-bottom:14px; }
+        .foot-col p,.foot-col a { color:var(--ink-soft); font-size:14.5px; }
+        .foot-col a { display:block; text-decoration:none; margin-bottom:9px; transition:var(--t); }
+        .foot-col a:hover { color:var(--rose); }
+        .copyright { text-align:center; color:var(--ink-soft); font-size:13px; padding-top:20px; border-top:1px solid rgba(180,155,230,.25); }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Petal<span>&picks</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="chip">Winter Sports</span>
+    <h1>Sportiek: de volgorde van je filters bepaalt wat je betaalt</h1>
+        <p>Wie bij Sportiek aankomt, ziet meteen een getal: 518 vakanties in Frankrijk, standaard gefilterd op 6 tot 8 nachten. Dat getal is geen aanbod, het is een uitnodiging om te filteren — en de volgorde waarin je dat doet, bepaalt meer over de prijs dan welk skigebied je kiest. Dezelfde week in Les Sybelles kan duurder uitvallen dan een week in Les 3-Vallées, puur omdat je in de ene week in de krokusvakantie zit en in de andere niet. Daarom begint een goede boeking hier niet met het gebied, maar met de kalender.</p>
+        <h2>Eerst de week, dan het gebied</h2>
+        <p>De kalender op de site loopt van november 2026 tot en met april 2027, en hij is niet neutraal: onder “Kies populair” staan de schoolvakanties als aparte knoppen — Kerst (19-12-2026), Oud & Nieuw (26-12-2026), Krokusvakantie BE (06-02-2027), Voorjaarsvakantie NL-Zuid (06-02-2027), NL-Midden en NL-Noord (20-02-2027) en Paasverlof BE (03-04-2027). Dat is precies de lijst met weken waarin heel Nederland en België tegelijk weg wil. Zet je die weken eerst vast, dan zie je meteen wat er overblijft; zet je ze later, dan heb je al een gebied gekozen dat je in die week niet kunt betalen.</p>
+        <h2>Wat de 518 resultaten betekenen</h2>
+        <table>
+            <thead><tr><th>Skigebied</th><th>Vakanties</th><th>Schaal</th><th>Past bij</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Paradiski</td><td>152</td><td>La Plagne en Les Arcs samen</td><td>wie veel kilometers wil zonder twee boekingen</td></tr>
+            <tr>
+            <td>Les 3-Vallées</td><td>118</td><td>incl. Val Thorens en Les Menuires</td><td>hoogte, zekerheid, après-ski in het dorp</td></tr>
+            <tr>
+            <td>La Plagne</td><td>80</td><td>onderdeel van Paradiski</td><td>gezinnen die één groot dal genoeg vinden</td></tr>
+            <tr>
+            <td>Les Sybelles</td><td>78</td><td>circa 310 km aaneengesloten piste</td><td>wie een compact maar groot gebied wil</td></tr>
+            <tr>
+            <td>Les Menuires</td><td>48</td><td>onderdeel van Les 3-Vallées</td><td>prijsbewust binnen een groot gebied</td></tr>
+            <tr>
+            <td>Ski Amadé</td><td>21</td><td>Oostenrijk, meerdere dalen</td><td>wie ook eens buiten Frankrijk wil kijken</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/96a2N8FSaMHR54OAlJI2bTDA_au8MW8YFEm0AKsfSlSP5VVjBGAqK0YD1_aXg628V_bqoPDpR4_bPNMZ3TBQfdU4VIkiY9bAprzRRPJ7Vas8Ug_c_c?url=https%3A%2F%2Fwww.sportiek.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Sportiek</a>.</p>
+        <p>De tabel laat zien waar de site zijn gewicht heeft liggen: twee derde van de Franse resultaten hangt aan Paradiski, Les 3-Vallées en Les Sybelles — de gebieden waar de meeste accommodaties staan, en dus waar de keuze in prijs en ligging het grootst is. Oostenrijk is met 21 vakanties in Ski Amadé een kleine nevenafdeling; als je die optie wilt, filter je hem bewust. Voor een eerste winter met kinderen is een kleiner gebied als La Norma of Le Corbier praktischer dan de grote namen, ook al staan die bovenaan.</p>
+        <h2>De skipas zit erin — dat verandert de vergelijking</h2>
+        <p>Op de site staat “Altijd inclusief skipas”, met de uitleg dat de skipas bij de prijs inbegrepen is en door groot inkopen goedkoper uitvalt dan wat je ter plaatse betaalt. Dat is het belangrijkste kenmerk van dit aanbod en tegelijk het lastigste om te vergelijken: een losse accommodatie plus een skipas aan de kassa lijkt goedkoper zolang je de skipas niet meetelt. Reken dus altijd dezelfde eenheid: week, skipas, aantal personen. Let wel op de keerzijde — als je maar drie dagen wilt skiën, betaal je vier dagen die je niet gebruikt.</p>
+        <h2>Aan de piste is een prijsargument, geen luxe</h2>
+        <p>De meeste accommodaties liggen volgens de site aan of dicht bij de piste, en dat is bij een skivakantie geen detail maar een kostenpost: hoe verder van de lift, hoe vaker je een skibus, een parkeerplaats of een auto nodig hebt. Hetzelfde geldt voor de sneeuwzekerheid — de site noemt de hoge ligging van de gebieden als reden dat het seizoen van november tot in het voorjaar loopt, met vaak meer dan een meter sneeuw. Een hoog gebied is niet automatisch duurder, maar het is wel het argument waarmee je een goedkopere week in een laag dal kunt afstrepen.</p>
+        <h2>Vijf filters die je kunt overslaan</h2>
+        <ul>
+            <li>Het reizigersfilter: het gaat van 1 tot 20 personen, maar de prijs per persoon verandert pas echt bij de bezetting van de accommodatie.</li>
+            <li>Het huisdierenfilter: alleen relevant als je hond echt meegaat — het beperkt het aanbod sterker dan het de prijs verlaagt.</li>
+            <li>De duurfilter: 2 tot 5 nachten naast 6 tot 8 nachten is een keuze voor een kort weekend of een echte week, niet voor een prijsverschil.</li>
+            <li>De populariteitsknoppen zonder jaartal: kies de datum, niet de naam van de vakantie — de datums achter de knoppen zijn wat telt.</li>
+            <li>Het gebiedsfilter als eerste stap: zet eerst de week vast en kijk daarna welke gebieden er nog zijn.</li>
+        </ul>
+        <h2>De AI-reisadviseur: wanneer wel, wanneer niet</h2>
+        <p>De site biedt een AI-reisadviseur aan wie liever niet zelf filtert: je beschrijft je ideale wintersportvakantie en de adviseur helpt je verder. Gebruik hem aan het begin, als je nog geen idee hebt welk gebied bij je past — dat is precies het probleem dat hij oplost. Gebruik hem niet als vervanging van de filters wanneer je de week en de plaats al weet. En controleer de uitkomst altijd in het gewone zoekscherm, met dezelfde week en hetzelfde aantal personen.</p>
+        <h2>Les Sybelles als testcase</h2>
+        <p>Les Sybelles is een goed voorbeeld van hoe je de site moet lezen: ongeveer 310 kilometer aaneengesloten piste, 78 vakanties, en zes dorpen die allemaal onder hetzelfde gebied vallen — La Toussuire met 17 vakanties, Le Corbier met 34, Saint Sorlin d'Arves met 21, Saint Jean d'Arves met 6. Wie hier boekt, kiest dus niet één gebied maar één dorp binnen een gebied, en dat is waar de prijs en de sfeer verschillen. Dezelfde piste, een andere uitvalsbasis.</p>
+        <p>Datzelfde patroon zie je bij de andere grote namen: Les Menuires met 48 vakanties is een dorp binnen Les 3-Vallées, La Plagne met 80 is een dorp binnen Paradiski. De gebiedsnaam op de kaart is dus zelden de naam van je accommodatie. Wie dat verwart, boekt een week in een groot gebied en ontdekt bij aankomst dat de lift naar de rest van het gebied een busrit verderop begint.</p>
+        <blockquote><p>Bij een all-in skivakantie is de week belangrijker dan het gebied: dezelfde piste kost in de krokusvakantie meer dan in januari.</p></blockquote>
+        <h2>Wat je niet moet boeken</h2>
+        <p>Boek geen losse accommodatie elders en vergelijk die met een pakket zonder de skipas mee te rekenen — dat is de meest gemaakte vergelijkingsfout bij dit soort aanbieders. Boek geen grote naam als je eerste eis een korte afstand tot de lift is; in een groot gebied zegt de gebiedsnaam niets over de ligging van je kamer. En boek niet op de Black Friday-actie zonder dezelfde week daarna nog eens te bekijken: korting op een pakket is pas korting als de vertrekdatum klopt.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/96a2N8FSaMHR54OAlJI2bTDA_au8MW8YFEm0AKsfSlSP5VVjBGAqK0YD1_aXg628V_bqoPDpR4_bPNMZ3TBQfdU4VIkiY9bAprzRRPJ7Vas8Ug_c_c?url=https%3A%2F%2Fwww.sportiek.com%2F" target="_blank" rel="sponsored nofollow noopener">Bekijk de skivakanties van Sportiek</a></p>
+        </div>
+        <p>De aantallen, gebiedsnamen, weekindeling en de belofte “altijd inclusief skipas” komen uit het huidige aanbod op de site; prijzen per week en beschikbaarheid wisselen per vertrekdatum. Wat je op de dag van boeken ziet, is wat geldt.</p>
+        <p style="font-size:13px;color:#888;">Sportiek 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/96a2N8FSaMHR54OAlJI2bTDA_au8MW8YFEm0AKsfSlSP5VVjBGAqK0YD1_aXg628V_bqoPDpR4_bPNMZ3TBQfdU4VIkiY9bAprzRRPJ7Vas8Ug_c_c?url=https%3A%2F%2Fwww.sportiek.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Petal Picks</h4>
+                <p>Gentle, independent reviews for beauty, style, home and wellness. Made for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Beauty &amp; Skin</a>
+                <a href="../index.html#cats-sec">Style &amp; Wardrobe</a>
+                <a href="../index.html#cats-sec">Home &amp; Comfort</a>
+                <a href="../index.html#cats-sec">Wellness &amp; Move</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Petal Picks. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

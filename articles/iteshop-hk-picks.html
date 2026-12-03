@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ITESHOP 香港潮流店：聯名球鞋與服裝的選碼邏輯，以及下單前要確認的配送與退換 | Petal Picks</title>
+    <meta name="description" content="逛 ITESHOP 官方網店的實用順序：目錄怎麼看、聯名球鞋與寬版服裝怎麼對尺碼、香港配送與退換有哪些項目要自己確認，以及第一次下單該先買哪一類。">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --bg:#FFF6F9; --card:#fff; --ink:#3D2E44; --ink-soft:#6E5C72; --rose:#F27FB0; --rose-soft:#FFDCEA; --lav:#B49BE6; --lav-soft:#ECE6FF; --mint-soft:#DFF6EE; --peach-soft:#FFE9DC; --shadow:0 18px 40px rgba(186,140,180,.18); --t:all .3s cubic-bezier(.2,.8,.2,1); }
+        body { font-family:'Nunito',sans-serif; background:var(--bg); color:var(--ink); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Fredoka',sans-serif; font-weight:600; line-height:1.15; }
+        .container { max-width:1060px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:99; padding:14px 0; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; background:rgba(255,255,255,.78); backdrop-filter:blur(14px); border-radius:999px; padding:10px 12px 10px 24px; box-shadow:var(--shadow); }
+        .logo { font-family:'Fredoka',sans-serif; font-size:22px; font-weight:700; text-decoration:none; color:var(--ink); }
+        .logo span { color:var(--rose); }
+        .nav-links a { text-decoration:none; font-weight:700; font-size:14.5px; color:var(--ink-soft); padding:9px 16px; border-radius:999px; transition:var(--t); }
+        .nav-links a:hover { background:var(--rose-soft); color:var(--ink); }
+        .article { max-width:760px; margin:44px auto 0; }
+        .chip { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:13px; padding:7px 16px; border-radius:999px; background:var(--rose-soft); color:#b04d7c; margin-bottom:18px; }
+        .article h1 { font-size:44px; margin-bottom:24px; }
+        .article p { font-size:17px; color:var(--ink-soft); margin-bottom:20px; }
+        .article h2 { font-size:27px; margin:38px 0 14px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:9px; font-size:16px; }
+        .note { background:var(--lav-soft); border-radius:24px; padding:22px 26px; margin:28px 0; }
+        .note h4 { font-size:16px; margin-bottom:8px; color:#6a4db8; }
+        .note p { margin:0; font-size:15.5px; }
+        table { width:100%; border-collapse:separate; border-spacing:0; margin:26px 0; background:#fff; border-radius:20px; overflow:hidden; box-shadow:var(--shadow); }
+        th,td { padding:13px 16px; text-align:left; font-size:15px; }
+        th { background:var(--lav-soft); font-family:'Fredoka',sans-serif; font-weight:600; color:#5f45a0; }
+        td { border-top:1px solid #F1E9F3; }
+        .verdict { background:linear-gradient(135deg,#FFE3EF,#E9E2FF); border-radius:28px; padding:30px 32px; margin:34px 0; text-align:center; }
+        .verdict h4 { font-family:'Fredoka',sans-serif; font-size:14px; letter-spacing:1px; text-transform:uppercase; color:#7a5cc4; margin-bottom:6px; }
+        .verdict .n { font-family:'Fredoka',sans-serif; font-size:48px; font-weight:700; color:var(--rose); }
+        .verdict p { margin:12px 0 0; font-size:16px; color:var(--ink); }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin:34px 0; }
+        .pros,.cons { border-radius:26px; padding:26px; }
+        .pros { background:var(--mint-soft); }
+        .cons { background:var(--peach-soft); }
+        .pros h3,.cons h3 { font-size:18px; margin-bottom:14px; }
+        .pros h3 { color:#2e7d63; } .cons h3 { color:#c26a3c; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:8px; }
+        .cta { background:#fff; border-radius:30px; padding:40px 32px; margin:44px 0; text-align:center; box-shadow:var(--shadow); }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--ink-soft); font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:16px; text-decoration:none; padding:16px 36px; border-radius:999px; background:var(--rose); color:#fff; box-shadow:0 12px 26px rgba(242,127,176,.4); transition:var(--t); }
+        .btn:hover { transform:translateY(-3px); }
+        .related { margin-top:52px; }
+        .related h2 { font-size:22px; margin-bottom:18px; }
+        .related a { display:block; background:#fff; border-radius:18px; padding:16px 22px; margin-bottom:12px; text-decoration:none; font-family:'Fredoka',sans-serif; font-weight:600; color:var(--ink); box-shadow:var(--shadow); transition:var(--t); }
+        .related a:hover { transform:translateX(5px); color:var(--rose); }
+        footer { padding:52px 0 30px; margin-top:20px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:30px; }
+        .foot-col h4 { font-size:16px; margin-bottom:14px; }
+        .foot-col p,.foot-col a { color:var(--ink-soft); font-size:14.5px; }
+        .foot-col a { display:block; text-decoration:none; margin-bottom:9px; transition:var(--t); }
+        .foot-col a:hover { color:var(--rose); }
+        .copyright { text-align:center; color:var(--ink-soft); font-size:13px; padding-top:20px; border-top:1px solid rgba(180,155,230,.25); }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Petal<span>&picks</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="chip">Streetwear</span>
+    <h1>ITESHOP 香港潮流店：聯名球鞋與服裝的選碼邏輯，以及下單前要確認的配送與退換</h1>
+        <p>潮流店的官方網店，逛法跟品牌官網不一樣。品牌官網只說一種語言，選品店的頁面裡卻同時躺著聯名球鞋、寬版上衣、帽款與配件，價格區間、尺碼邏輯、補貨節奏全都不一樣。第一次進 ITESHOP 這類香港潮流店的網店，最沒效率的做法是從首頁一路往下滑；比較省時間的順序是：先弄清楚目錄怎麼分類、尺碼表藏在哪裡，再決定這次要買鞋還是買衣服。</p>
+        <h2>先看懂目錄，再談選款</h2>
+        <p>選品店的目錄通常同時用三種維度切：品類（鞋、服裝、配件）、品牌、以及上新時間。三種維度互相重疊，同一雙聯名球鞋可能同時出現在「最新上架」、某個品牌頁、以及「鞋類」底下。逛的時候先開三個分頁——新品、鞋、服裝——把想看的先放進收藏或購物車，最後再回頭比一次，比在首頁橫向滑動有效得多。尺碼表通常不在首頁，而是在商品頁下方或頁尾的說明區；先找到它，再開始挑款。</p>
+        <h2>聯名球鞋：先看版型，再看配色</h2>
+        <p>聯名球鞋的價值通常不在配色，而在「改了什麼」：鞋型（低筒、中筒、高筒）、鞋楦寬窄、材質（麂皮、皮革、網布、漆皮），以及聯名方加入的識別細節。這四件事決定它好不好穿，也決定那個價差值不值得。實務上先問三個問題：這是男段、女段還是中性段？鞋楦偏窄還是偏寬？有沒有附額外鞋帶、特殊鞋盒或吊牌？最後一項不只是收藏問題，也直接影響退換——鞋盒常被視為包裝的一部分。</p>
+        <h2>衣服的尺碼：寬版不等於買大一號</h2>
+        <p>街頭品牌的尺碼大致有三套邏輯：日系偏小、歐美正常、寬版（boxy）刻意放大。只看 S、M、L 幾乎一定出錯，要改看三個平量數字：肩寬、胸寬、衣長。肩線落在肩峰是合身，落在上臂就是寬版；如果肩線已經掉到上臂，再買大一號的結果不是更寬鬆，而是整件衣服變成「借來的」——袖子蓋住手、衣長壓到臀下、印花位置也跟著往下跑。</p>
+        <table>
+            <thead><tr><th>品項</th><th>先量什麼</th><th>常見誤區</th><th>建議</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>聯名球鞋</td><td>腳長（cm）、腳背高度、鞋楦寬窄</td><td>拿其他品牌的尺碼直接換算</td><td>以該款鞋楦與品牌尺碼表為準，偏窄款可取半號</td></tr>
+            <tr>
+            <td>寬版 T 恤</td><td>肩寬、胸寬、衣長</td><td>覺得「寬版就要再大一號」</td><td>介於兩碼之間取小碼</td></tr>
+            <tr>
+            <td>外套／教練外套</td><td>肩寬、袖長、內搭厚度</td><td>只量胸寬</td><td>打算內搭帽 T 就往上一個尺碼</td></tr>
+            <tr>
+            <td>直筒褲／寬褲</td><td>腰圍、褲長、褲襠</td><td>只看腰圍標示</td><td>腰圍可改，褲長與褲襠不好改</td></tr>
+            <tr>
+            <td>帽款／包款</td><td>頭圍、容量、材質</td><td>忽略材質</td><td>材質決定挺度，也決定能不能水洗</td></tr>
+            </tbody>
+        </table>
+        <p>完整系列與即時價格： <a href="https://app.partnermatic.com/track/573aYxyx1IcFYJAoJQINIpdcbBrVepJhEfGkBlsH12lHeM5p2buR9wVWVIl9D_bqVbjjJZjhMEwwrEWp6wWVQdy2O4CEwtmwq1fPd_bvO9EQ_c_c?url=https%3A%2F%2Fhk.iteshop.com" target="_blank" rel="sponsored nofollow noopener">前往 ITESHOP 選購</a>.</p>
+        <h2>聯名款值不值得：五個判斷點</h2>
+        <ul>
+            <li>改動幅度：只換配色，溢價通常有限；改鞋型、材質、結構才有討論空間。</li>
+            <li>發售量與補貨：限量且不再補貨的款式，斷碼最快，猶豫的成本最高。</li>
+            <li>跟你衣櫃的關係：能不能跟現有的三件單品搭起來；搭不起來，它就只是收藏。</li>
+            <li>保養成本：淺色麂皮、漆皮、網布的清潔難度差很多，這筆錢要算進去。</li>
+            <li>轉售心態：若打算轉售，先看香港本地二手市場的實際成交，而不是看標價。</li>
+        </ul>
+        <h2>香港配送與退換：要自己確認的六件事</h2>
+        <p>這一塊最容易吃虧，因為條款各店不同、也會改，別人的經驗不能直接套用。下單前在官網的配送與退換頁面逐項確認：一，本地配送的時效與截單時間；二，是否支援順豐站、智能櫃或門市自取，自取的保留期限是幾天；三，運費門檻，以及偏遠地區與離島的附加費；四，退換期限與起算日，是算收貨日還是出貨日；五，聯名款、特價品與貼身衣物是否排除在退換之外；六，瑕疵品的處理方式——換貨、退款還是折讓，退回運費由誰負擔。另有兩個細節常被忽略：吊牌與原包裝是否必須完整，鞋盒算不算包裝的一部分。條款以官網當下公告為準，不要靠舊文章或客服的口頭說明。</p>
+        <h2>什麼時候買、什麼時候等</h2>
+        <p>聯名首發：尺碼最全，但幾乎沒有折扣。季末：常規款折扣多，可是熱門尺碼早就斷了。補貨：通常只補常見尺碼，邊界尺碼（例如 42.5 與 43 之間）不一定會回來。所以如果目標是聯名鞋、尺碼又剛好落在邊界，首發就決定的成本，通常低於等折扣之後再去找尺碼的成本；如果目標是常規款的上衣或褲子，季末再買反而合理。</p>
+        <blockquote><p>選品店賣的不是品牌，而是它幫你篩掉的那一半。尺碼表看得懂，聯名款才買得準。</p></blockquote>
+        <h2>第一次下單的順序</h2>
+        <p>先買一件常規款，確認這家店的尺碼與版型跟你合不合；再買聯名款，因為聯名款的版型通常更特殊；最後才買高單價的外套與鞋。收到貨先別剪吊牌，穿著在家走十分鐘、搭一次你常穿的褲子，確認了再說。這個順序看起來慢，但比買錯之後處理退換快。</p>
+        <p>ITESHOP 這類香港潮流店的價值在選品與聯名，不在折扣。把目錄結構、尺碼表、配送與退換條款這三件事看完，再決定買哪一件；價格、庫存與活動以官網即時標示為準，配送與退換細則以官網公告為準。</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/573aYxyx1IcFYJAoJQINIpdcbBrVepJhEfGkBlsH12lHeM5p2buR9wVWVIl9D_bqVbjjJZjhMEwwrEWp6wWVQdy2O4CEwtmwq1fPd_bvO9EQ_c_c?url=https%3A%2F%2Fhk.iteshop.com" target="_blank" rel="sponsored nofollow noopener">前往 ITESHOP 選購</a></p>
+        </div>
+        <p>尺碼表與條款會隨季節更新，下單前再確認一次，比事後處理省事。</p>
+        <p style="font-size:13px;color:#888;">ITESHOP 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/573aYxyx1IcFYJAoJQINIpdcbBrVepJhEfGkBlsH12lHeM5p2buR9wVWVIl9D_bqVbjjJZjhMEwwrEWp6wWVQdy2O4CEwtmwq1fPd_bvO9EQ_c_c?url=https%3A%2F%2Fhk.iteshop.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Petal Picks</h4>
+                <p>Gentle, independent reviews for beauty, style, home and wellness. Made for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Beauty &amp; Skin</a>
+                <a href="../index.html#cats-sec">Style &amp; Wardrobe</a>
+                <a href="../index.html#cats-sec">Home &amp; Comfort</a>
+                <a href="../index.html#cats-sec">Wellness &amp; Move</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Petal Picks. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

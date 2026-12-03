@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>One Hanes Place: Pick Basics by Occasion, Then by Size | Petal Picks</title>
+    <meta name="description" content="Bras, underwear and socks are bought by occasion and measurement, not by discount. The order that works: occasion, silhouette, size, then quantity.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --bg:#FFF6F9; --card:#fff; --ink:#3D2E44; --ink-soft:#6E5C72; --rose:#F27FB0; --rose-soft:#FFDCEA; --lav:#B49BE6; --lav-soft:#ECE6FF; --mint-soft:#DFF6EE; --peach-soft:#FFE9DC; --shadow:0 18px 40px rgba(186,140,180,.18); --t:all .3s cubic-bezier(.2,.8,.2,1); }
+        body { font-family:'Nunito',sans-serif; background:var(--bg); color:var(--ink); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Fredoka',sans-serif; font-weight:600; line-height:1.15; }
+        .container { max-width:1060px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:99; padding:14px 0; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; background:rgba(255,255,255,.78); backdrop-filter:blur(14px); border-radius:999px; padding:10px 12px 10px 24px; box-shadow:var(--shadow); }
+        .logo { font-family:'Fredoka',sans-serif; font-size:22px; font-weight:700; text-decoration:none; color:var(--ink); }
+        .logo span { color:var(--rose); }
+        .nav-links a { text-decoration:none; font-weight:700; font-size:14.5px; color:var(--ink-soft); padding:9px 16px; border-radius:999px; transition:var(--t); }
+        .nav-links a:hover { background:var(--rose-soft); color:var(--ink); }
+        .article { max-width:760px; margin:44px auto 0; }
+        .chip { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:13px; padding:7px 16px; border-radius:999px; background:var(--rose-soft); color:#b04d7c; margin-bottom:18px; }
+        .article h1 { font-size:44px; margin-bottom:24px; }
+        .article p { font-size:17px; color:var(--ink-soft); margin-bottom:20px; }
+        .article h2 { font-size:27px; margin:38px 0 14px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:9px; font-size:16px; }
+        .note { background:var(--lav-soft); border-radius:24px; padding:22px 26px; margin:28px 0; }
+        .note h4 { font-size:16px; margin-bottom:8px; color:#6a4db8; }
+        .note p { margin:0; font-size:15.5px; }
+        table { width:100%; border-collapse:separate; border-spacing:0; margin:26px 0; background:#fff; border-radius:20px; overflow:hidden; box-shadow:var(--shadow); }
+        th,td { padding:13px 16px; text-align:left; font-size:15px; }
+        th { background:var(--lav-soft); font-family:'Fredoka',sans-serif; font-weight:600; color:#5f45a0; }
+        td { border-top:1px solid #F1E9F3; }
+        .verdict { background:linear-gradient(135deg,#FFE3EF,#E9E2FF); border-radius:28px; padding:30px 32px; margin:34px 0; text-align:center; }
+        .verdict h4 { font-family:'Fredoka',sans-serif; font-size:14px; letter-spacing:1px; text-transform:uppercase; color:#7a5cc4; margin-bottom:6px; }
+        .verdict .n { font-family:'Fredoka',sans-serif; font-size:48px; font-weight:700; color:var(--rose); }
+        .verdict p { margin:12px 0 0; font-size:16px; color:var(--ink); }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin:34px 0; }
+        .pros,.cons { border-radius:26px; padding:26px; }
+        .pros { background:var(--mint-soft); }
+        .cons { background:var(--peach-soft); }
+        .pros h3,.cons h3 { font-size:18px; margin-bottom:14px; }
+        .pros h3 { color:#2e7d63; } .cons h3 { color:#c26a3c; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:8px; }
+        .cta { background:#fff; border-radius:30px; padding:40px 32px; margin:44px 0; text-align:center; box-shadow:var(--shadow); }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--ink-soft); font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:16px; text-decoration:none; padding:16px 36px; border-radius:999px; background:var(--rose); color:#fff; box-shadow:0 12px 26px rgba(242,127,176,.4); transition:var(--t); }
+        .btn:hover { transform:translateY(-3px); }
+        .related { margin-top:52px; }
+        .related h2 { font-size:22px; margin-bottom:18px; }
+        .related a { display:block; background:#fff; border-radius:18px; padding:16px 22px; margin-bottom:12px; text-decoration:none; font-family:'Fredoka',sans-serif; font-weight:600; color:var(--ink); box-shadow:var(--shadow); transition:var(--t); }
+        .related a:hover { transform:translateX(5px); color:var(--rose); }
+        footer { padding:52px 0 30px; margin-top:20px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:30px; }
+        .foot-col h4 { font-size:16px; margin-bottom:14px; }
+        .foot-col p,.foot-col a { color:var(--ink-soft); font-size:14.5px; }
+        .foot-col a { display:block; text-decoration:none; margin-bottom:9px; transition:var(--t); }
+        .foot-col a:hover { color:var(--rose); }
+        .copyright { text-align:center; color:var(--ink-soft); font-size:13px; padding-top:20px; border-top:1px solid rgba(180,155,230,.25); }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Petal<span>&picks</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="chip">Lingerie</span>
+    <h1>One Hanes Place: Pick Basics by Occasion, Then by Size</h1>
+        <p>The useful thing about <strong>One Hanes Place</strong> is that it sells the clothes nobody photographs well and everybody needs: bras, underwear, hosiery, sleepwear, sweats. That changes the shopping method. You are not looking for the piece that stands out; you are looking for the piece that survives a wash cycle and a twelve-hour day. The order that works is occasion, then silhouette, then size, then quantity — and most baskets get those four the wrong way round.</p>
+        <h2>Occasion First, Silhouette Second</h2>
+        <p>The site sorts bras by silhouette — wirefree, minimizer, underwire, front close, t-shirt, strapless — under a heading that says exactly that. It is a convenient way to browse and a poor way to buy, because the silhouette is the answer and the occasion is the question. A work week under a fitted shirt asks for something different from a weekend under a t-shirt, and a dress with a low back asks for something different again. Name the four occasions you actually dress for before you name a single style, and the range shrinks from a wall to a shortlist.</p>
+        <h2>A Basics List by Occasion</h2>
+        <p>The table is the short version: what to buy for the week you actually live, and the size note that decides whether it works. Prices on the category pages are the ones that count; they move with the offers.</p>
+        <table>
+            <thead><tr><th>Occasion</th><th>What to buy</th><th>Size and fit note</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Work week under a shirt</td><td>A smooth t-shirt bra in a neutral, plus a second in the tone that matches your skin rather than the shirt</td><td>Band first, cup second. A band that rides up at the back is too big, not too small</td></tr>
+            <tr>
+            <td>Long days on your feet</td><td>Wirefree support with wide straps and a band that sits level</td><td>Wirefree is not the same as unsupported; judge the underband, not the padding</td></tr>
+            <tr>
+            <td>Full bust, buttoned shirts</td><td>A minimizer cut</td><td>Minimizers run generous in the cup, so the same letter can fit differently from your usual bra</td></tr>
+            <tr>
+            <td>Low back, strapless, one shoulder</td><td>A convertible or strapless bra you have worn for an hour before the event</td><td>Strapless sizing is tighter in the band by design. Do not size the band down to get hold</td></tr>
+            <tr>
+            <td>Everyday underwear</td><td>Five to seven pairs in a fabric you have already washed once</td><td>Go by the hip measurement, not the label; a leg opening that digs means one size up</td></tr>
+            <tr>
+            <td>Evenings in, cold mornings</td><td>Sleepwear, sweats and comfywear in one colour family</td><td>The categories where sizing up is safe and shrinking is not</td></tr>
+            <tr>
+            <td>Hosiery and socks</td><td>One opaque pair, one sheer, one cushioned sock</td><td>Height matters as much as shoe size, and a sock sized only by shoe will slide</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/ef7buCCD97CAYrTdKGalb87fnPOILZMcqKFJ05o7tPDIXDnAJRjHfPpkNkj3MDiK_asQH2vo2WrJLyucqcQvRAj7lunUUWBFG9rV_b_bBsL3w_c_c?url=https%3A%2F%2Fonehanesplace.com" target="_blank" rel="sponsored nofollow noopener">Shop One Hanes Place</a>.</p>
+        <h2>Size: The Four Measurements That Decide</h2>
+        <p>Four numbers do nearly all the work: underbust, full bust, natural waist and hip at the widest point. Measure the underbust snug, the bust without a padded bra, the waist at its narrowest without holding your breath, and the hip over the fullest part with your feet together. The difference between underbust and bust gives the cup; the underbust alone gives the band. Two rules follow, and both are counterintuitive. A band that rides up is too big, so the fix is a smaller number with a larger letter, not a smaller letter. And a band that leaves marks but sits level is usually the right size, because the band does the holding and the straps only assist.</p>
+        <p>Then comes the question of when to size up, and the answer differs by category. Underwear: if the leg opening digs or the waistband rolls, one size up is almost always right, since a rolling waistband is a fit problem rather than a laundry problem. Bras: never size up in the band to fix a cup that gapes; a gaping cup over a snug band is a shape mismatch, and a different cut fixes it. Sleepwear and sweats: sizing up is the safer mistake, especially in cotton that will shrink once. Hosiery: read the height range, not just the shoe size, because a pair that fits one body will strain on the next.</p>
+        <h2>Reading the Offer Pages Without Overbuying</h2>
+        <p>The homepage runs bras from $19.99 and a clearance section advertised at up to 60% off, and those two numbers are exactly why basics orders go wrong. A discount on a size you have never tested is not a saving; it is a return waiting to be packed. The discipline is unglamorous: buy one of a new style at full price, wash it, wear it for a day, and only then buy the other four in the sale. What makes the offers worth using is that basics are repeat purchases. A bra you already own and like, in a size you have confirmed, at <strong>60% off</strong>, is the best order this site can give you.</p>
+        <h2>What to Skip</h2>
+        <ul>
+            <li>A multi-buy of a style you have never worn. Volume deals are for replenishment, not for experiments; the return postage undoes the saving.</li>
+            <li>A whole drawer in one order. Buy three, wash them four times, then buy the rest — the fabric after four washes says more than the description does.</li>
+            <li>Shapewear one size down. Control comes from how the garment is built, not from compressing yourself into a smaller letter.</li>
+            <li>Strapless bought the day before the event. The one piece that fails in public is the one that never had a trial hour at home.</li>
+            <li>A colour you love in a fabric you have not touched. Neutral first, colour second, once the fit has been proven at home.</li>
+        </ul>
+        <h2>A Week's Worth in One Order</h2>
+        <p>A first order that covers a normal week looks like this: two bras of the same style in two colours, five to seven pairs of underwear, one pair of socks for each day you actually leave the house, and one set of sleepwear. That is a basket with a purpose rather than a basket with a discount. Add the strapless or the minimizer when an occasion names it, and add the sweats when the season does. The site files the rest under everyday essentials and a line about active days to calm evenings, which is a fair summary of what these categories are for: not fashion, but the layer that makes the rest of the wardrobe wearable.</p>
+        <blockquote><p>A basic is not the cheap version of something better. It is the thing you wear most often, which makes it the worst possible place to save two dollars on a guess.</p></blockquote>
+        <h2>Restock, Do Not Re-Shop</h2>
+        <p>Once a style works, the cheapest habit is to stop shopping and start restocking. Keep the size, the style and the colour in a note on your phone, and buy the same thing when it wears out, in the sale if the sale happens to coincide. These categories reward that approach because they do not change much from season to season: a bra that fits this year fits next year unless the body has changed. And when it has changed, the tape measure comes out again rather than the old order, because reordering a size that no longer matches is how a drawer fills with things that almost work.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/ef7buCCD97CAYrTdKGalb87fnPOILZMcqKFJ05o7tPDIXDnAJRjHfPpkNkj3MDiK_asQH2vo2WrJLyucqcQvRAj7lunUUWBFG9rV_b_bBsL3w_c_c?url=https%3A%2F%2Fonehanesplace.com" target="_blank" rel="sponsored nofollow noopener">Shop One Hanes Place</a></p>
+        </div>
+        <p>Start with the occasions that fill your week, buy one of each in the size the tape measure gives you, and let the second purchase be a repeat rather than a guess. The offers will still be there next month, and so will the sizes — which is more than can be said for a strapless bra bought in a hurry the night before a wedding.</p>
+        <p style="font-size:13px;color:#888;">One Hanes Place 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/ef7buCCD97CAYrTdKGalb87fnPOILZMcqKFJ05o7tPDIXDnAJRjHfPpkNkj3MDiK_asQH2vo2WrJLyucqcQvRAj7lunUUWBFG9rV_b_bBsL3w_c_c?url=https%3A%2F%2Fonehanesplace.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Petal Picks</h4>
+                <p>Gentle, independent reviews for beauty, style, home and wellness. Made for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Beauty &amp; Skin</a>
+                <a href="../index.html#cats-sec">Style &amp; Wardrobe</a>
+                <a href="../index.html#cats-sec">Home &amp; Comfort</a>
+                <a href="../index.html#cats-sec">Wellness &amp; Move</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Petal Picks. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

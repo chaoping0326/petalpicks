@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stylevana 韓妝怎麼湊單最划算：$35 免運線、$59 與 $99 門檻，以及單位價格的算法 | Petal Picks</title>
+    <meta name="description" content="Stylevana 的折扣分三層：$35 免運、$59 拿 15%、$99 拿 18%。這篇用架上實際標價算給你看：哪些品項適合當湊單的最後一件、十片裝面膜與四入組為什麼常常買貴，以及常駐碼 SVPBF 與品牌促銷為什麼不能假設可以疊加，最後給出一張 $40 訂單的實際長相。">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --bg:#FFF6F9; --card:#fff; --ink:#3D2E44; --ink-soft:#6E5C72; --rose:#F27FB0; --rose-soft:#FFDCEA; --lav:#B49BE6; --lav-soft:#ECE6FF; --mint-soft:#DFF6EE; --peach-soft:#FFE9DC; --shadow:0 18px 40px rgba(186,140,180,.18); --t:all .3s cubic-bezier(.2,.8,.2,1); }
+        body { font-family:'Nunito',sans-serif; background:var(--bg); color:var(--ink); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Fredoka',sans-serif; font-weight:600; line-height:1.15; }
+        .container { max-width:1060px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:99; padding:14px 0; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; background:rgba(255,255,255,.78); backdrop-filter:blur(14px); border-radius:999px; padding:10px 12px 10px 24px; box-shadow:var(--shadow); }
+        .logo { font-family:'Fredoka',sans-serif; font-size:22px; font-weight:700; text-decoration:none; color:var(--ink); }
+        .logo span { color:var(--rose); }
+        .nav-links a { text-decoration:none; font-weight:700; font-size:14.5px; color:var(--ink-soft); padding:9px 16px; border-radius:999px; transition:var(--t); }
+        .nav-links a:hover { background:var(--rose-soft); color:var(--ink); }
+        .article { max-width:760px; margin:44px auto 0; }
+        .chip { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:13px; padding:7px 16px; border-radius:999px; background:var(--rose-soft); color:#b04d7c; margin-bottom:18px; }
+        .article h1 { font-size:44px; margin-bottom:24px; }
+        .article p { font-size:17px; color:var(--ink-soft); margin-bottom:20px; }
+        .article h2 { font-size:27px; margin:38px 0 14px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:9px; font-size:16px; }
+        .note { background:var(--lav-soft); border-radius:24px; padding:22px 26px; margin:28px 0; }
+        .note h4 { font-size:16px; margin-bottom:8px; color:#6a4db8; }
+        .note p { margin:0; font-size:15.5px; }
+        table { width:100%; border-collapse:separate; border-spacing:0; margin:26px 0; background:#fff; border-radius:20px; overflow:hidden; box-shadow:var(--shadow); }
+        th,td { padding:13px 16px; text-align:left; font-size:15px; }
+        th { background:var(--lav-soft); font-family:'Fredoka',sans-serif; font-weight:600; color:#5f45a0; }
+        td { border-top:1px solid #F1E9F3; }
+        .verdict { background:linear-gradient(135deg,#FFE3EF,#E9E2FF); border-radius:28px; padding:30px 32px; margin:34px 0; text-align:center; }
+        .verdict h4 { font-family:'Fredoka',sans-serif; font-size:14px; letter-spacing:1px; text-transform:uppercase; color:#7a5cc4; margin-bottom:6px; }
+        .verdict .n { font-family:'Fredoka',sans-serif; font-size:48px; font-weight:700; color:var(--rose); }
+        .verdict p { margin:12px 0 0; font-size:16px; color:var(--ink); }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin:34px 0; }
+        .pros,.cons { border-radius:26px; padding:26px; }
+        .pros { background:var(--mint-soft); }
+        .cons { background:var(--peach-soft); }
+        .pros h3,.cons h3 { font-size:18px; margin-bottom:14px; }
+        .pros h3 { color:#2e7d63; } .cons h3 { color:#c26a3c; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:8px; }
+        .cta { background:#fff; border-radius:30px; padding:40px 32px; margin:44px 0; text-align:center; box-shadow:var(--shadow); }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--ink-soft); font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:16px; text-decoration:none; padding:16px 36px; border-radius:999px; background:var(--rose); color:#fff; box-shadow:0 12px 26px rgba(242,127,176,.4); transition:var(--t); }
+        .btn:hover { transform:translateY(-3px); }
+        .related { margin-top:52px; }
+        .related h2 { font-size:22px; margin-bottom:18px; }
+        .related a { display:block; background:#fff; border-radius:18px; padding:16px 22px; margin-bottom:12px; text-decoration:none; font-family:'Fredoka',sans-serif; font-weight:600; color:var(--ink); box-shadow:var(--shadow); transition:var(--t); }
+        .related a:hover { transform:translateX(5px); color:var(--rose); }
+        footer { padding:52px 0 30px; margin-top:20px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:30px; }
+        .foot-col h4 { font-size:16px; margin-bottom:14px; }
+        .foot-col p,.foot-col a { color:var(--ink-soft); font-size:14.5px; }
+        .foot-col a { display:block; text-decoration:none; margin-bottom:9px; transition:var(--t); }
+        .foot-col a:hover { color:var(--rose); }
+        .copyright { text-align:center; color:var(--ink-soft); font-size:13px; padding-top:20px; border-top:1px solid rgba(180,155,230,.25); }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Petal<span>&picks</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="chip">Lifestyle</span>
+    <h1>Stylevana 韓妝怎麼湊單最划算：$35 免運線、$59 與 $99 門檻，以及單位價格的算法</h1>
+        <p>Stylevana 的架上有一支 $18.08 的潤色護唇膏，也有一支 $16.00 的水感唇膏，兩者只隔兩個品牌頁的距離，卻正好說明了一件事：韓妝該用<strong>單位價格</strong>挑，而不是照著保養流程挑。這個站的品項從一片面膜到一整盒十片裝都有，價格低到讓五件購物車比百貨公司一瓶精華還便宜；真正的問題出在運費線——美國訂單滿 $35 免運，所以該問的不是「買什麼」，而是「還差多少、補哪一件才不會浪費」。</p>
+        <h2>先把購物車湊到 $35，而不是湊到 $99</h2>
+        <p>兩件商品到免運線之間通常只差十幾美元，這代表最後加進去的那一件，決定了整張訂單划不划算。補這個缺口要用你每天都會用完的東西：防曬、卸妝、護唇膏、睫毛膏。不要用新奇小物補。HOUSE OF HUR 的 Weightless Sun Fluid SPF50+ PA++++ 標價 $19.00，是合理的補位選項，因為防曬是韓系保養裡汰換最快的一項；Fwee 的 Glowy Smoothie Tinted Lip Balm 標價 $18.08，對每天上唇色的人來說功能一樣。兩者單獨買就接近門檻，這正是重點。</p>
+        <h2>架上其實分成三層價格</h2>
+        <p>把頁面往下讀，價格會自動分成三層。$10 以下是最日常的補貨層：HOUSE OF HUR 的 Every Cheek Blush 6.5g 是 $7.20，LION 的 Pair Acne Cream W 24g 五入組是 $9.61。$10 到 $30 之間是彩妝與中等重量保養的主戰場：BBIA 的 Last Auto Gel Eyeliner 是 $11.20、Ready To Wear Water Lipstick 3g 是 $16.00、CLIO 的 Kill Lash Superproof Mascara 7g 是 $20.00、Pudaier 的 Fluff &amp; Hold 眉蠟 8g 是 $18.00、TFIT 的 Cover Up Pro Concealer 15g 是 $22.00、ILLIYOON 的 Ceramide Ato Concentrate Cream 230ml 是 $24.95、CANMAKE 的 Mermaid Skin Gel 四入組是 $28.79。$50 以上是濃度較高的那一端：Kérastase 的 Genesis 抗落髮精華 90ml 是 $51.80，Mediheal 的 N.M.F 安瓶面膜十片裝是 $96.81。</p>
+        <table>
+            <thead><tr><th>品項</th><th>容量</th><th>架上標價</th><th>它在哪一層</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>HOUSE OF HUR Every Cheek Blush</td><td>6.5g</td><td>$7.20</td><td>補貨層</td></tr>
+            <tr>
+            <td>LION Pair Acne Cream W 五入組</td><td>24g</td><td>$9.61</td><td>補貨層</td></tr>
+            <tr>
+            <td>BBIA Last Auto Gel Eyeliner</td><td>—</td><td>$11.20</td><td>彩妝中層</td></tr>
+            <tr>
+            <td>BBIA Ready To Wear Water Lipstick</td><td>3g</td><td>$16.00</td><td>彩妝中層</td></tr>
+            <tr>
+            <td>LANEIGE Lip Sleeping Mask EX</td><td>3g</td><td>$19.99</td><td>彩妝中層</td></tr>
+            <tr>
+            <td>ILLIYOON Ceramide Ato Cream</td><td>230ml</td><td>$24.95</td><td>保養中層</td></tr>
+            <tr>
+            <td>Kérastase Genesis 精華</td><td>90ml</td><td>$51.80</td><td>高單價端</td></tr>
+            <tr>
+            <td>Mediheal N.M.F 面膜十片裝</td><td>10 pcs</td><td>$96.81</td><td>高單價端</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/93d5h1_aPjbuDhbUeU7mOUEvDWSuTTedP_akkfrMxb_a1E0T874yhD_b6trX9DBk4PzQgx_ahbvBZPoUTnab_bjjF2YlUnPy95nxHIeGGXd2nQzQ_c_c?url=https%3A%2F%2Fwww.stylevana.com%2Fen_gb%2F" target="_blank" rel="sponsored nofollow noopener">Shop Stylevana</a>.</p>
+        <h2>彩妝先買，保養後買</h2>
+        <p>第一次買韓系品牌，建議從彩妝開始。顏色類商品便宜、效果立刻看得出來、買錯的代價只有幾美元；保養則是買錯代價較高的地方，一罐對你來說太滋潤的乳霜，是 $24.95 的錯誤，而且要用一週才會發現。LANEIGE 的 Lip Sleeping Mask EX 3g 標價 $19.99，剛好落在兩者之間：它是已知的品項、體積小、能讓你熟悉這個品牌的質地，再決定要不要投資整罐。</p>
+        <h2>單位價格要看容量，不要看標價</h2>
+        <p>6.5g 的腮紅與 230ml 的乳霜不是同一種計價單位，放在同一個購物車裡比較會失真。比較誠實的做法是自己換算：把標價除以容量，看每一毫升或每一公克多少錢，再對照你會用多久。十片裝面膜 $96.81 只有在「每週固定敷」的情況下才划算；如果你一個月敷兩次，那個盒子會在抽屜裡放到過期。同樣地，$28.79 的四入組凝膠，買之前先確認你是不是真的會用完四條。</p>
+        <h2>$59 拿 15%、$99 拿 18%，該不該追</h2>
+        <p>會員折扣分成兩階：$59 以上折 15%，$99 以上折 18%。這是一個很聰明的推力，因為第二階只有在你本來就快到了的時候才值得追。用 $40 的購物車去追 18%，等於為了省幾美元多買 $59 的東西，數學上是虧的；但如果清單本來就有 $90，補一件 $9.61 的痘痘藥膏或 $7.20 的腮紅把門檻補過，那 18% 才是真的省。判斷標準很簡單：這些加購品在你打開網站之前，是不是就已經寫在清單上。</p>
+        <h2>折價碼 SVPBF 與品牌折扣不能假設可疊</h2>
+        <p>站上有一個常駐碼 SVPBF，訴求是最高再折 18%，同時掛著「最高 50% 折扣」的活動價，以及像 numbuzin 最高 40% 這類品牌促銷。要注意的是頁面自己也寫了：優惠不可與站上其他優惠併用。所以結帳前該做的是看每一行的實際金額，而不是看橫幅上的百分比。贈品也一樣，頁面註明數量有限、先到先得，把它當成順便拿到的東西，不要當成下單的理由。</p>
+        <h2>第一張訂單該跳過什麼</h2>
+        <ul>
+            <li>除非敷面膜已經是習慣，否則先跳過十片裝 $96.81 的盒子。</li>
+            <li>沒試過的品項不要買多入組，就算 $28.79 四條平均下來很便宜。</li>
+            <li>不要一次把整套保養買齊，這裡的價格低到兩週後補買幾乎不痛。</li>
+            <li>不要為了 $99 的 18% 而去湊單，除非那些品項本來就在清單上。</li>
+            <li>容量標示要看清楚，一片面膜與一罐乳霜不能用同一個標準比價。</li>
+        </ul>
+        <blockquote><p>一張 $35 免運、全部用完的訂單，勝過一張為了 18% 而湊到 $99 的訂單。</p></blockquote>
+        <h2>一張 $40 的訂單長什麼樣</h2>
+        <p>具體組合是這樣：一支 $19.00 的防曬、一顆 $7.20 的腮紅、一支 $11.20 的眼線膠筆，總價 $37.40，剛好越過免運線，也順便試了三種不同品類。想再加一件就加 $9.61 的痘痘藥膏，總價 $47.01，離 $59 那階還有一段距離——這正是重點，不要為了跨階而亂加。第二張訂單再處理乳霜與面膜，那時你已經知道自己一個月用掉多少，也知道哪個品牌值得回購。</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/93d5h1_aPjbuDhbUeU7mOUEvDWSuTTedP_akkfrMxb_a1E0T874yhD_b6trX9DBk4PzQgx_ahbvBZPoUTnab_bjjF2YlUnPy95nxHIeGGXd2nQzQ_c_c?url=https%3A%2F%2Fwww.stylevana.com%2Fen_gb%2F" target="_blank" rel="sponsored nofollow noopener">前往選購</a></p>
+        </div>
+        <p>以上價格、免運門檻與折扣條件皆為撰寫當下頁面所示；活動價、折價碼與贈品庫存變動頻繁，下單前請以購物車與商品頁顯示的最新金額為準。</p>
+        <p style="font-size:13px;color:#888;">Stylevana 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/93d5h1_aPjbuDhbUeU7mOUEvDWSuTTedP_akkfrMxb_a1E0T874yhD_b6trX9DBk4PzQgx_ahbvBZPoUTnab_bjjF2YlUnPy95nxHIeGGXd2nQzQ_c_c?url=https%3A%2F%2Fwww.stylevana.com%2Fen_gb%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Petal Picks</h4>
+                <p>Gentle, independent reviews for beauty, style, home and wellness. Made for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Beauty &amp; Skin</a>
+                <a href="../index.html#cats-sec">Style &amp; Wardrobe</a>
+                <a href="../index.html#cats-sec">Home &amp; Comfort</a>
+                <a href="../index.html#cats-sec">Wellness &amp; Move</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Petal Picks. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTVRONT UK: Choose the Press by Substrate | Petal Picks</title>
+    <meta name="description" content="HTVRONT UK lists heat presses from £60 to £1,100. Sort them by what you press — fabric, drinkware, hats, cases — then use the £39 shipping line.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --bg:#FFF6F9; --card:#fff; --ink:#3D2E44; --ink-soft:#6E5C72; --rose:#F27FB0; --rose-soft:#FFDCEA; --lav:#B49BE6; --lav-soft:#ECE6FF; --mint-soft:#DFF6EE; --peach-soft:#FFE9DC; --shadow:0 18px 40px rgba(186,140,180,.18); --t:all .3s cubic-bezier(.2,.8,.2,1); }
+        body { font-family:'Nunito',sans-serif; background:var(--bg); color:var(--ink); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Fredoka',sans-serif; font-weight:600; line-height:1.15; }
+        .container { max-width:1060px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:99; padding:14px 0; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; background:rgba(255,255,255,.78); backdrop-filter:blur(14px); border-radius:999px; padding:10px 12px 10px 24px; box-shadow:var(--shadow); }
+        .logo { font-family:'Fredoka',sans-serif; font-size:22px; font-weight:700; text-decoration:none; color:var(--ink); }
+        .logo span { color:var(--rose); }
+        .nav-links a { text-decoration:none; font-weight:700; font-size:14.5px; color:var(--ink-soft); padding:9px 16px; border-radius:999px; transition:var(--t); }
+        .nav-links a:hover { background:var(--rose-soft); color:var(--ink); }
+        .article { max-width:760px; margin:44px auto 0; }
+        .chip { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:13px; padding:7px 16px; border-radius:999px; background:var(--rose-soft); color:#b04d7c; margin-bottom:18px; }
+        .article h1 { font-size:44px; margin-bottom:24px; }
+        .article p { font-size:17px; color:var(--ink-soft); margin-bottom:20px; }
+        .article h2 { font-size:27px; margin:38px 0 14px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:9px; font-size:16px; }
+        .note { background:var(--lav-soft); border-radius:24px; padding:22px 26px; margin:28px 0; }
+        .note h4 { font-size:16px; margin-bottom:8px; color:#6a4db8; }
+        .note p { margin:0; font-size:15.5px; }
+        table { width:100%; border-collapse:separate; border-spacing:0; margin:26px 0; background:#fff; border-radius:20px; overflow:hidden; box-shadow:var(--shadow); }
+        th,td { padding:13px 16px; text-align:left; font-size:15px; }
+        th { background:var(--lav-soft); font-family:'Fredoka',sans-serif; font-weight:600; color:#5f45a0; }
+        td { border-top:1px solid #F1E9F3; }
+        .verdict { background:linear-gradient(135deg,#FFE3EF,#E9E2FF); border-radius:28px; padding:30px 32px; margin:34px 0; text-align:center; }
+        .verdict h4 { font-family:'Fredoka',sans-serif; font-size:14px; letter-spacing:1px; text-transform:uppercase; color:#7a5cc4; margin-bottom:6px; }
+        .verdict .n { font-family:'Fredoka',sans-serif; font-size:48px; font-weight:700; color:var(--rose); }
+        .verdict p { margin:12px 0 0; font-size:16px; color:var(--ink); }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin:34px 0; }
+        .pros,.cons { border-radius:26px; padding:26px; }
+        .pros { background:var(--mint-soft); }
+        .cons { background:var(--peach-soft); }
+        .pros h3,.cons h3 { font-size:18px; margin-bottom:14px; }
+        .pros h3 { color:#2e7d63; } .cons h3 { color:#c26a3c; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:8px; }
+        .cta { background:#fff; border-radius:30px; padding:40px 32px; margin:44px 0; text-align:center; box-shadow:var(--shadow); }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--ink-soft); font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:16px; text-decoration:none; padding:16px 36px; border-radius:999px; background:var(--rose); color:#fff; box-shadow:0 12px 26px rgba(242,127,176,.4); transition:var(--t); }
+        .btn:hover { transform:translateY(-3px); }
+        .related { margin-top:52px; }
+        .related h2 { font-size:22px; margin-bottom:18px; }
+        .related a { display:block; background:#fff; border-radius:18px; padding:16px 22px; margin-bottom:12px; text-decoration:none; font-family:'Fredoka',sans-serif; font-weight:600; color:var(--ink); box-shadow:var(--shadow); transition:var(--t); }
+        .related a:hover { transform:translateX(5px); color:var(--rose); }
+        footer { padding:52px 0 30px; margin-top:20px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:30px; }
+        .foot-col h4 { font-size:16px; margin-bottom:14px; }
+        .foot-col p,.foot-col a { color:var(--ink-soft); font-size:14.5px; }
+        .foot-col a { display:block; text-decoration:none; margin-bottom:9px; transition:var(--t); }
+        .foot-col a:hover { color:var(--rose); }
+        .copyright { text-align:center; color:var(--ink-soft); font-size:13px; padding-top:20px; border-top:1px solid rgba(180,155,230,.25); }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Petal<span>&picks</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="chip">Home Tech</span>
+    <h1>HTVRONT UK: Choose the Press by Substrate</h1>
+        <p>HTVRONT UK sells a dozen machines that all press heat onto something, which is precisely why the catalogue reads as noise: a £60 tumbler press cannot do what a £369.99 multi press does, and the £1,100 DTF printer is not a bigger version of either. The useful sort is not by price but by substrate — flat fabric, curved drinkware, hats, phone cases — because that one question removes most of the range before you compare anything. Answer it first and the most expensive machine on the page stops looking like the safe choice.</p>
+        <h2>Sort the Range by What You Are Pressing</h2>
+        <table>
+            <thead><tr><th>What you press</th><th>Machine on the page</th><th>Price</th><th>Buy it when</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>T-shirts and flat fabric</td><td>Auto Heat Press 15x15 230V (2 colours)</td><td>£299.99</td><td>You need one machine that does the core job</td></tr>
+            <tr>
+            <td>Flat fabric, daily use</td><td>Auto Heat Press 2 Digit 230V</td><td>£399.99</td><td>The press will run most days of the week</td></tr>
+            <tr>
+            <td>Several products at once</td><td>A100 Auto Multi Heat Press</td><td>£369.99</td><td>You sell more than one blank type</td></tr>
+            <tr>
+            <td>Tumblers and mugs</td><td>Auto Tumbler Heat Press 230V / A200 Auto Tumbler</td><td>£199.99 and £60</td><td>Drinkware is your main product</td></tr>
+            <tr>
+            <td>Hats and caps</td><td>A300 Auto Hat Heat Press</td><td>£189.99</td><td>You already press garments and want a hat line</td></tr>
+            <tr>
+            <td>Phone cases</td><td>H17 Phone Case Heat Press</td><td>£80</td><td>Cases are an add-on, not the business</td></tr>
+            <tr>
+            <td>Printing transfers</td><td>D1 DTF Printer</td><td>£1,100</td><td>You currently outsource every print</td></tr>
+            <tr>
+            <td>Occasional use</td><td>H10 12x10in Heat Press</td><td>£109.99</td><td>A few dozen items a year</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/05b9urTpEJ_aemK0MH5veXhNU4mjOyofOf8mLYleqRk2dGqER_a0e2w7hzf2Jzm7MTEVOc_aRa8VzvAUesSly5OvPC2B_buxVHESs3_aC4a3KHg_c_c?url=https%3A%2F%2Fwww.htvront.co.uk%2F" target="_blank" rel="sponsored nofollow noopener">Shop Htvront</a>.</p>
+        <h2>Automatic and Manual Are Different Products</h2>
+        <p>The <strong>Auto</strong> prefix is doing real work here. An automatic press closes itself and holds temperature and pressure for the set time, which is the whole difference between item twenty being identical to item one and item twenty being scorched. A manual press saves money and spends your attention instead. If you sell what you press, buy automatic. If you make twenty shirts a year for a club, the H10 at £109.99 is enough and the £190 you keep buys a lot of vinyl.</p>
+        <h2>The £39 Line and the Consumables Trap</h2>
+        <p>Free shipping starts at £39, and almost any machine clears it alone, so the threshold only matters when your basket is consumables-only: the Sublimation Paper A4 at £9.99, the Adhesive Vinyl Roll Bundle at £13.99, the Heat Transfer Vinyl Bundle at £19.99. Three small packs still land under £39, which is exactly how a shipping charge appears on an order that felt complete. Either add the one consumable you will definitely use, or accept the postage as the cost of a small order.</p>
+        <h2>The Duplicate Listing You Will Meet</h2>
+        <p>Two entries look identical: Heat Transfer Vinyl Bundle 12x10 inch, 36 packs, 25 assorted colours — one at £19.99 and one at £839.99. That gap is not a pricing error you get to exploit; it is a variant difference, and the two listings even spell <em>colours</em> differently. Open the variant selector before you decide which one is the bargain. The same discipline applies to the category strips at the top of the homepage, where every headline price starts with <em>from</em> and is lower than anything you can actually configure.</p>
+        <h2>What the Bundles Are Actually For</h2>
+        <p>The vinyl, paper and adhesive lines exist so that a machine order arrives usable rather than decorative. A coherent first basket is one machine, one vinyl bundle, one sublimation pack — not three vinyl bundles bought before you know which one your blanks accept. Buy the 36-pack in the colour family you actually design in rather than the assorted pack, because an assorted pack is a sampler wearing a bulk price.</p>
+        <h2>Delivery, Pre-Orders and the Return Window</h2>
+        <p>Delivery runs three to ten business days and pre-order items are excluded from that estimate, which matters on the D1 printer and on anything newly released. The 30-day return guarantee is what makes a first machine purchase low risk, but treat it as a return window and not a trial period: press something in the first week, not the fourth, because a fault found on day two is a return and a fault found on day twenty-nine is an argument.</p>
+        <h2>Which Machine Pays for Itself</h2>
+        <p>The D1 at £1,100 is the only item in the catalogue with a business case rather than a hobby case: it replaces a per-print outsourcing bill, and it only wins once that bill grows larger than the machine. Presses work the other way round. They do not generate work, they only make the work you already have faster and more consistent. That is the test for every line here — a press buys back your evenings, a printer buys back your margin, and nothing on the page buys you customers.</p>
+        <h2>230V, Bench Depth and the Gap Behind</h2>
+        <p>Almost every machine carries 230V in its name, which is the detail worth checking before you order rather than after: it appears in the title precisely because the same models are sold in other regions. Beyond voltage, measure the space. An auto press needs clearance to swing open and a surface that does not flex underneath, and the multi and hat presses want more bench depth than their footprint suggests. A press kept on a kitchen table gets used twice; one on a permanent bench gets used weekly.</p>
+        <h2>A First Order That Works</h2>
+        <ul>
+            <li>One automatic press for the substrate you actually sell, at the lowest price that does that job.</li>
+            <li>One vinyl bundle in a single colour family you will use, not the assorted pack.</li>
+            <li>One pack of sublimation paper if you intend to try mugs or tumblers at all.</li>
+            <li>Nothing from the £1,100 DTF line until the outsourcing bill is bigger than the machine.</li>
+        </ul>
+        <blockquote><p>A heat press is not a hobby purchase with a spec sheet. It is a machine sized to one product.</p></blockquote>
+        <h2>The Short Version</h2>
+        <p>Decide the substrate, buy the cheapest automatic machine that handles it, add one consumable you will finish, and ignore every price that begins with <em>from</em>. The H10 at £109.99 and the Auto Heat Press 15x15 at £299.99 are the same product for two different volumes, and choosing between them is a question about your calendar rather than your budget.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/05b9urTpEJ_aemK0MH5veXhNU4mjOyofOf8mLYleqRk2dGqER_a0e2w7hzf2Jzm7MTEVOc_aRa8VzvAUesSly5OvPC2B_buxVHESs3_aC4a3KHg_c_c?url=https%3A%2F%2Fwww.htvront.co.uk%2F" target="_blank" rel="sponsored nofollow noopener">Shop HTVRONT UK</a></p>
+        </div>
+        <p>Prices, bundle sizes and delivery terms above were taken from the store at the time of writing; variants and sale pricing move, so confirm the configured price before checkout.</p>
+        <p style="font-size:13px;color:#888;">Htvront 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/05b9urTpEJ_aemK0MH5veXhNU4mjOyofOf8mLYleqRk2dGqER_a0e2w7hzf2Jzm7MTEVOc_aRa8VzvAUesSly5OvPC2B_buxVHESs3_aC4a3KHg_c_c?url=https%3A%2F%2Fwww.htvront.co.uk%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Petal Picks</h4>
+                <p>Gentle, independent reviews for beauty, style, home and wellness. Made for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Beauty &amp; Skin</a>
+                <a href="../index.html#cats-sec">Style &amp; Wardrobe</a>
+                <a href="../index.html#cats-sec">Home &amp; Comfort</a>
+                <a href="../index.html#cats-sec">Wellness &amp; Move</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Petal Picks. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

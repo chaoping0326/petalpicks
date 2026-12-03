@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Batterie solaire : choisir la capacité avant le prix | Petal Picks</title>
+    <meta name="description" content="Dimensionner une batterie solaire plug and play : consommation du soir, compatibilité avec l'onduleur et choix entre stockage et borne de recharge.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --bg:#FFF6F9; --card:#fff; --ink:#3D2E44; --ink-soft:#6E5C72; --rose:#F27FB0; --rose-soft:#FFDCEA; --lav:#B49BE6; --lav-soft:#ECE6FF; --mint-soft:#DFF6EE; --peach-soft:#FFE9DC; --shadow:0 18px 40px rgba(186,140,180,.18); --t:all .3s cubic-bezier(.2,.8,.2,1); }
+        body { font-family:'Nunito',sans-serif; background:var(--bg); color:var(--ink); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Fredoka',sans-serif; font-weight:600; line-height:1.15; }
+        .container { max-width:1060px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:99; padding:14px 0; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; background:rgba(255,255,255,.78); backdrop-filter:blur(14px); border-radius:999px; padding:10px 12px 10px 24px; box-shadow:var(--shadow); }
+        .logo { font-family:'Fredoka',sans-serif; font-size:22px; font-weight:700; text-decoration:none; color:var(--ink); }
+        .logo span { color:var(--rose); }
+        .nav-links a { text-decoration:none; font-weight:700; font-size:14.5px; color:var(--ink-soft); padding:9px 16px; border-radius:999px; transition:var(--t); }
+        .nav-links a:hover { background:var(--rose-soft); color:var(--ink); }
+        .article { max-width:760px; margin:44px auto 0; }
+        .chip { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:13px; padding:7px 16px; border-radius:999px; background:var(--rose-soft); color:#b04d7c; margin-bottom:18px; }
+        .article h1 { font-size:44px; margin-bottom:24px; }
+        .article p { font-size:17px; color:var(--ink-soft); margin-bottom:20px; }
+        .article h2 { font-size:27px; margin:38px 0 14px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:9px; font-size:16px; }
+        .note { background:var(--lav-soft); border-radius:24px; padding:22px 26px; margin:28px 0; }
+        .note h4 { font-size:16px; margin-bottom:8px; color:#6a4db8; }
+        .note p { margin:0; font-size:15.5px; }
+        table { width:100%; border-collapse:separate; border-spacing:0; margin:26px 0; background:#fff; border-radius:20px; overflow:hidden; box-shadow:var(--shadow); }
+        th,td { padding:13px 16px; text-align:left; font-size:15px; }
+        th { background:var(--lav-soft); font-family:'Fredoka',sans-serif; font-weight:600; color:#5f45a0; }
+        td { border-top:1px solid #F1E9F3; }
+        .verdict { background:linear-gradient(135deg,#FFE3EF,#E9E2FF); border-radius:28px; padding:30px 32px; margin:34px 0; text-align:center; }
+        .verdict h4 { font-family:'Fredoka',sans-serif; font-size:14px; letter-spacing:1px; text-transform:uppercase; color:#7a5cc4; margin-bottom:6px; }
+        .verdict .n { font-family:'Fredoka',sans-serif; font-size:48px; font-weight:700; color:var(--rose); }
+        .verdict p { margin:12px 0 0; font-size:16px; color:var(--ink); }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin:34px 0; }
+        .pros,.cons { border-radius:26px; padding:26px; }
+        .pros { background:var(--mint-soft); }
+        .cons { background:var(--peach-soft); }
+        .pros h3,.cons h3 { font-size:18px; margin-bottom:14px; }
+        .pros h3 { color:#2e7d63; } .cons h3 { color:#c26a3c; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:8px; }
+        .cta { background:#fff; border-radius:30px; padding:40px 32px; margin:44px 0; text-align:center; box-shadow:var(--shadow); }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--ink-soft); font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:16px; text-decoration:none; padding:16px 36px; border-radius:999px; background:var(--rose); color:#fff; box-shadow:0 12px 26px rgba(242,127,176,.4); transition:var(--t); }
+        .btn:hover { transform:translateY(-3px); }
+        .related { margin-top:52px; }
+        .related h2 { font-size:22px; margin-bottom:18px; }
+        .related a { display:block; background:#fff; border-radius:18px; padding:16px 22px; margin-bottom:12px; text-decoration:none; font-family:'Fredoka',sans-serif; font-weight:600; color:var(--ink); box-shadow:var(--shadow); transition:var(--t); }
+        .related a:hover { transform:translateX(5px); color:var(--rose); }
+        footer { padding:52px 0 30px; margin-top:20px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:30px; }
+        .foot-col h4 { font-size:16px; margin-bottom:14px; }
+        .foot-col p,.foot-col a { color:var(--ink-soft); font-size:14.5px; }
+        .foot-col a { display:block; text-decoration:none; margin-bottom:9px; transition:var(--t); }
+        .foot-col a:hover { color:var(--rose); }
+        .copyright { text-align:center; color:var(--ink-soft); font-size:13px; padding-top:20px; border-top:1px solid rgba(180,155,230,.25); }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Petal<span>&picks</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="chip">Home Tech</span>
+    <h1>Batterie solaire : choisir la capacité avant le prix</h1>
+        <p>Trois chiffres suffisent à éviter le surdimensionnement d'une batterie solaire : ce que vous consommez entre le coucher du soleil et le lever, la puissance réellement installée sur le toit ou le balcon, et la compatibilité avec l'onduleur déjà en place. La gamme Zendure s'étend des petits blocs plug and play aux ensembles domestiques complets, et c'est précisément pour cela qu'il faut arriver avec ces chiffres plutôt qu'avec une idée de budget.</p>
+        <h2>Ce que la gamme couvre, et ce qu'elle ne remplace pas</h2>
+        <p>Le catalogue français s'organise autour des SolarFlow : 800 Plus et 800 Pro 2 pour l'entrée de gamme, 1600 AC+ et 2400 AC+ pour les installations plus sérieuses, 2400 Pro au sommet, et une série Mix pour les configurations particulières. À côté, PowerHub et EVFlow forment la partie pilotage et recharge du véhicule. Ce sont deux métiers différents : une batterie stocke pour le soir, une borne recharge une voiture. Les mélanger dans un même panier est la première erreur de dimensionnement.</p>
+        <p>Le point fort mis en avant par la boutique est la compatibilité avec des onduleurs existants, et la promesse d'un système de gestion d'énergie tout-en-un pour la maison. C'est utile si vous avez déjà des panneaux. Si vous partez de zéro, la question n'est pas la compatibilité mais la cohérence de l'ensemble : modules, batterie et pilotage doivent être choisis ensemble.</p>
+        <h2>Les trois chiffres à sortir avant de comparer</h2>
+        <p>Premier chiffre : la consommation nocturne, relevée sur deux ou trois factures et non estimée au feeling. Deuxième : la puissance de crête réellement disponible, car une batterie plus grosse ne fait pas produire plus de modules. Troisième : le rendement aller-retour, annoncé à <strong>90 %</strong> sur les modèles SolarFlow, qui indique combien d'énergie vous récupérez réellement. Un écart de quelques points sur ce rendement pèse plus lourd, sur une année, qu'un écart de capacité mal calibré.</p>
+        <h2>Les chiffres qui comptent vraiment</h2>
+        <table>
+            <thead><tr><th>Donnée</th><th>Où la trouver</th><th>Erreur fréquente</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Consommation du soir</td><td>Relevé du compteur à 20 h et à 8 h</td><td>Diviser la consommation annuelle par 365</td></tr>
+            <tr>
+            <td>Puissance installée</td><td>Nombre et puissance réelle des modules</td><td>Croire que la pointe d'été sera là en novembre</td></tr>
+            <tr>
+            <td>Rendement aller-retour</td><td>Fiche technique du modèle</td><td>Comparer deux modèles sur la seule capacité</td></tr>
+            <tr>
+            <td>Durée de vie</td><td>Cycles annoncés et garantie</td><td>Oublier que la garantie et la durée de vie ne sont pas la même chose</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/8aa9s7Biv0vFALqEi8o6dTEFW3AN_bY6D3Nyo7mbQ_aycZP_bOBMieYdDW7SYf3ga_b5lRvDJYMUVBA2mUvBVfE_ao_bO_beOFecj9f1xBLU3WbiA_c_c?url=https%3A%2F%2Fzendure.fr%2F" target="_blank" rel="sponsored nofollow noopener">Shop Zendure</a>.</p>
+        <h2>Plug and play : ce que cela suppose quand même</h2>
+        <p>La boutique annonce jusqu'à 3 kW en AC en plug and play, 8 kWh de capacité sur les ensembles les plus grands, 10 000 cycles à 70 % de capacité restante et une durée de vie annoncée de quinze ans, avec une garantie de dix ans. Ces chiffres sont des maximums de gamme, pas la configuration par défaut. La question à poser avant d'acheter est simple : quelle puissance mon installation peut-elle réellement injecter, et quel raccord est prévu à cet endroit ?</p>
+        <p>Trois points à vérifier sur place : l'emplacement de la batterie, la proximité d'une prise ou d'un raccord dédié, et la place disponible pour un deuxième module si vous prévoyez d'agrandir. Une batterie posée dans un cellier sans ventilation ni accès est une batterie que vous n'irez pas surveiller.</p>
+        <h2>Garantie, durée de vie : les deux mots à ne pas confondre</h2>
+        <p>La boutique annonce une garantie de dix ans et une durée de vie de quinze ans sur les modèles SolarFlow les plus récents, avec des cellules données pour 10 000 cycles à 70 % de capacité restante. Ce sont deux promesses différentes : la garantie couvre une période contractuelle, la durée de vie décrit un usage attendu. Entre les deux, il y a cinq années que personne ne vous rembourse. Comprenez donc la durée de vie comme une hypothèse de conception, et la garantie comme le seul engagement opposable.</p>
+        <p>Cette distinction change la comparaison. Deux modèles à capacité égale ne se valent pas si l'un promet dix ans de couverture et l'autre cinq. Lisez les conditions de garantie et de retour, que la boutique publie séparément, avant de comparer les prix : c'est souvent là que se trouve la vraie différence entre deux offres proches.</p>
+        <h2>PowerHub, EVFlow et borne de recharge</h2>
+        <p>PowerHub et EVFlow sont présentés comme les nouveautés côté pilotage et recharge, avec une borne affichée à 839 €. Si votre objectif est de charger une voiture la nuit, c'est cette famille qu'il faut regarder, pas les SolarFlow. Si votre objectif est de décaler la production du jour vers le soir, c'est l'inverse. Acheter les deux en même temps est possible, mais cela double la surface de décision et rend l'arbitrage budgétaire illisible.</p>
+        <h2>La liste de vérification avant commande</h2>
+        <ul>
+            <li>Comparez les modèles sur le rendement et la garantie, pas seulement sur la capacité.</li>
+            <li>Vérifiez que l'onduleur déjà installé figure bien parmi les configurations compatibles.</li>
+            <li>Comptez le prix du raccord et de la pose, souvent absent du prix affiché.</li>
+            <li>Attendez une facture complète avant d'ajouter un second bloc : c'est elle qui donne le vrai profil nocturne.</li>
+            <li>Regardez les conditions de retour et de garantie avant la commande, pas après la livraison.</li>
+            <li>Tenez compte de la livraison offerte : elle change le seuil à partir duquel une commande devient intéressante.</li>
+        </ul>
+        <blockquote><p>Une batterie ne se choisit <em>pas sur sa capacité</em>, mais sur ce que votre maison consomme quand les panneaux ne produisent plus.</p></blockquote>
+        <h2>Ce qu'il ne faut pas commander</h2>
+        <p>N'achetez pas le plus gros bloc en premier. N'achetez pas une borne de recharge avant d'avoir vérifié votre tableau électrique. Et ne laissez pas une remise décider de la configuration : les promotions annoncées, jusqu'à -43 % avec un cadeau, portent sur des modèles précis, pas sur vos besoins. Une réduction sur un modèle surdimensionné reste un surdimensionnement.</p>
+        <h2>En résumé</h2>
+        <p>Relevez la consommation du soir, vérifiez la puissance installée et la compatibilité de l'onduleur, puis choisissez la capacité qui couvre la nuit sans viser le maximum de la gamme. Les prix et les remises évoluent vite : la fiche produit fait foi au moment de la commande.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/8aa9s7Biv0vFALqEi8o6dTEFW3AN_bY6D3Nyo7mbQ_aycZP_bOBMieYdDW7SYf3ga_b5lRvDJYMUVBA2mUvBVfE_ao_bO_beOFecj9f1xBLU3WbiA_c_c?url=https%3A%2F%2Fzendure.fr%2F" target="_blank" rel="sponsored nofollow noopener">Découvrir la boutique Zendure</a></p>
+        </div>
+        <p>Les caractéristiques, la compatibilité et les conditions de garantie citées viennent des pages de la boutique officielle. Les configurations et les tarifs changent : vérifiez la fiche avant de commander.</p>
+        <p style="font-size:13px;color:#888;">Zendure 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/8aa9s7Biv0vFALqEi8o6dTEFW3AN_bY6D3Nyo7mbQ_aycZP_bOBMieYdDW7SYf3ga_b5lRvDJYMUVBA2mUvBVfE_ao_bO_beOFecj9f1xBLU3WbiA_c_c?url=https%3A%2F%2Fzendure.fr%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Petal Picks</h4>
+                <p>Gentle, independent reviews for beauty, style, home and wellness. Made for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Beauty &amp; Skin</a>
+                <a href="../index.html#cats-sec">Style &amp; Wardrobe</a>
+                <a href="../index.html#cats-sec">Home &amp; Comfort</a>
+                <a href="../index.html#cats-sec">Wellness &amp; Move</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Petal Picks. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

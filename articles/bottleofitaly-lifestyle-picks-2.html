@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Commander du vin italien en France : seuil, frais et formats | Petal Picks</title>
+    <meta name="description" content="Le seuil de 149 € en Europe change la façon de remplir le panier. Seuils, frais réels, rayons, accords et pièges de commande chez Bottle of Italy.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --bg:#FFF6F9; --card:#fff; --ink:#3D2E44; --ink-soft:#6E5C72; --rose:#F27FB0; --rose-soft:#FFDCEA; --lav:#B49BE6; --lav-soft:#ECE6FF; --mint-soft:#DFF6EE; --peach-soft:#FFE9DC; --shadow:0 18px 40px rgba(186,140,180,.18); --t:all .3s cubic-bezier(.2,.8,.2,1); }
+        body { font-family:'Nunito',sans-serif; background:var(--bg); color:var(--ink); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Fredoka',sans-serif; font-weight:600; line-height:1.15; }
+        .container { max-width:1060px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:99; padding:14px 0; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; background:rgba(255,255,255,.78); backdrop-filter:blur(14px); border-radius:999px; padding:10px 12px 10px 24px; box-shadow:var(--shadow); }
+        .logo { font-family:'Fredoka',sans-serif; font-size:22px; font-weight:700; text-decoration:none; color:var(--ink); }
+        .logo span { color:var(--rose); }
+        .nav-links a { text-decoration:none; font-weight:700; font-size:14.5px; color:var(--ink-soft); padding:9px 16px; border-radius:999px; transition:var(--t); }
+        .nav-links a:hover { background:var(--rose-soft); color:var(--ink); }
+        .article { max-width:760px; margin:44px auto 0; }
+        .chip { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:13px; padding:7px 16px; border-radius:999px; background:var(--rose-soft); color:#b04d7c; margin-bottom:18px; }
+        .article h1 { font-size:44px; margin-bottom:24px; }
+        .article p { font-size:17px; color:var(--ink-soft); margin-bottom:20px; }
+        .article h2 { font-size:27px; margin:38px 0 14px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:9px; font-size:16px; }
+        .note { background:var(--lav-soft); border-radius:24px; padding:22px 26px; margin:28px 0; }
+        .note h4 { font-size:16px; margin-bottom:8px; color:#6a4db8; }
+        .note p { margin:0; font-size:15.5px; }
+        table { width:100%; border-collapse:separate; border-spacing:0; margin:26px 0; background:#fff; border-radius:20px; overflow:hidden; box-shadow:var(--shadow); }
+        th,td { padding:13px 16px; text-align:left; font-size:15px; }
+        th { background:var(--lav-soft); font-family:'Fredoka',sans-serif; font-weight:600; color:#5f45a0; }
+        td { border-top:1px solid #F1E9F3; }
+        .verdict { background:linear-gradient(135deg,#FFE3EF,#E9E2FF); border-radius:28px; padding:30px 32px; margin:34px 0; text-align:center; }
+        .verdict h4 { font-family:'Fredoka',sans-serif; font-size:14px; letter-spacing:1px; text-transform:uppercase; color:#7a5cc4; margin-bottom:6px; }
+        .verdict .n { font-family:'Fredoka',sans-serif; font-size:48px; font-weight:700; color:var(--rose); }
+        .verdict p { margin:12px 0 0; font-size:16px; color:var(--ink); }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin:34px 0; }
+        .pros,.cons { border-radius:26px; padding:26px; }
+        .pros { background:var(--mint-soft); }
+        .cons { background:var(--peach-soft); }
+        .pros h3,.cons h3 { font-size:18px; margin-bottom:14px; }
+        .pros h3 { color:#2e7d63; } .cons h3 { color:#c26a3c; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:8px; }
+        .cta { background:#fff; border-radius:30px; padding:40px 32px; margin:44px 0; text-align:center; box-shadow:var(--shadow); }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--ink-soft); font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:16px; text-decoration:none; padding:16px 36px; border-radius:999px; background:var(--rose); color:#fff; box-shadow:0 12px 26px rgba(242,127,176,.4); transition:var(--t); }
+        .btn:hover { transform:translateY(-3px); }
+        .related { margin-top:52px; }
+        .related h2 { font-size:22px; margin-bottom:18px; }
+        .related a { display:block; background:#fff; border-radius:18px; padding:16px 22px; margin-bottom:12px; text-decoration:none; font-family:'Fredoka',sans-serif; font-weight:600; color:var(--ink); box-shadow:var(--shadow); transition:var(--t); }
+        .related a:hover { transform:translateX(5px); color:var(--rose); }
+        footer { padding:52px 0 30px; margin-top:20px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:30px; }
+        .foot-col h4 { font-size:16px; margin-bottom:14px; }
+        .foot-col p,.foot-col a { color:var(--ink-soft); font-size:14.5px; }
+        .foot-col a { display:block; text-decoration:none; margin-bottom:9px; transition:var(--t); }
+        .foot-col a:hover { color:var(--rose); }
+        .copyright { text-align:center; color:var(--ink-soft); font-size:13px; padding-top:20px; border-top:1px solid rgba(180,155,230,.25); }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Petal<span>&picks</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="chip">Lifestyle</span>
+    <h1>Commander du vin italien en France : seuil, frais et formats</h1>
+        <p>Un panier de vin se remplit comme une caisse : par le bas. Sur une enoteca qui annonce 25 000 étiquettes et une expédition dans 97 pays, le réflexe est de chercher l'appellation, puis le prix. L'ordre qui évite les frais inutiles est presque l'inverse : on fixe d'abord la destination et le seuil de livraison, ensuite le budget par bouteille, et seulement après l'étiquette. Ce qui reste à décider — l'accord, le format, l'occasion — se joue à l'intérieur de ce cadre, pas avant.</p>
+        <h2>Le seuil de livraison décide de la taille du panier</h2>
+        <p>Depuis la France, la livraison est gratuite au-delà de <strong>149 €</strong> pour l'Europe, alors que le seuil italien est de <strong>99 €</strong>. En dessous, les frais partent de <strong>6,90 €</strong> pour l'Europe et de <strong>5,90 €</strong> pour l'Italie ; pour les États-Unis, le Royaume-Uni et la Suisse, ils démarrent à <strong>39,90 €</strong> et varient selon le nombre de bouteilles et le poids total. La conséquence est arithmétique : un panier à 140 € coûte plus cher qu'un panier à 149 €, et la bouteille qui manque pour franchir le seuil est souvent celle qui coûte le moins cher à ajouter.</p>
+        <h2>Le budget par bouteille, avant l'appellation</h2>
+        <p>Le catalogue est filtrable par tranche de prix — moins de 10 €, 10 à 20 €, 20 à 50 €, plus de 50 € — et propose une sélection « qualité-prix » à part. C'est le filtre le plus utile quand on cherche à boire plutôt qu'à collectionner. Une commande équilibrée tient en trois lignes : deux bouteilles de semaine dans la tranche 10-20 €, une bouteille de dimanche dans la tranche 20-50 €, et une seule bouteille au-delà de 50 € pour l'occasion qui justifie le seuil de livraison. Partir de l'appellation inverse les priorités : on paie un nom avant de savoir à table ce qu'on en fera.</p>
+        <h2>Six rayons, six façons de remplir le panier</h2>
+        <table>
+            <thead><tr><th>Rayon</th><th>Volume annoncé</th><th>Ce qu'on y cherche</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Vins rouges</td><td>7 800+ étiquettes</td><td>Montepulciano, Brunello, Barolo, Amarone, Chianti</td></tr>
+            <tr>
+            <td>Bulles</td><td>3 300+ étiquettes</td><td>Prosecco di Valdobbiadene, Franciacorta, Champagne</td></tr>
+            <tr>
+            <td>Spiritueux</td><td>8 500+ étiquettes</td><td>Whisky, rhum, gin, grappa, amari</td></tr>
+            <tr>
+            <td>Vins blancs</td><td>4 500+ étiquettes</td><td>Vermentino, Chardonnay, Moscato, vins minéraux</td></tr>
+            <tr>
+            <td>Huiles d'olive</td><td>tous formats</td><td>Le produit qui complète un panier sans ajouter de verre</td></tr>
+            <tr>
+            <td>Marketplace</td><td>sélection</td><td>Cantines et distilleries en marge du catalogue principal</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/e5f3u3nv8JaFahzw0O3regt2htAM9JoqkoqMT7HGfze9_bi_bcNQs6nPfSD_bBDjpb7R5eQaHKlIGfNoGVTkrjQCksLvVI76GfiK6m731jzJQ_c_c?url=https%3A%2F%2Fbottleofitaly.com%2Ffr" target="_blank" rel="sponsored nofollow noopener">Shop Bottleofitaly</a>.</p>
+        <p>Les 25 000 étiquettes ne se valent pas toutes : les rouges et les spiritueux portent l'essentiel du catalogue, les blancs et les bulles servent à équilibrer, et les huiles d'olive ou la marketplace sont ce qu'on ajoute en fin de panier pour franchir un seuil sans acheter une bouteille de plus.</p>
+        <h2>L'accord plutôt que la mode</h2>
+        <p>Le site classe aussi par accord : viande, poisson, sushi, fromages, desserts, apéritif. Ce classement vaut mieux qu'un filtre par région, parce qu'il répond à la seule question qui compte au moment de servir. Pour un dîner, choisir l'accord d'abord et la bouteille ensuite évite la bouteille impressionnante qui écrase le plat. Les occasions ont leur propre entrée — idée cadeau, sabrage, grand format, méditation — et les <strong>Mystery Box</strong>, vin ou bière, sont l'option inverse : on laisse le choix à la maison, ce qui est amusant quand on n'a pas de contrainte et risqué quand on en a une.</p>
+        <h2>Bottle Guard, suivi et remboursement</h2>
+        <p>Le transport du verre est la partie que le site traite le plus sérieusement. L'emballage <strong>Bottle Guard</strong> est conçu pour éviter la casse, chaque bouteille reçoit un cachet de cire de couleur variable, et les étiquettes sont conservées en entrepôt à température contrôlée. Les expéditions sont assurées : en cas de dommage pendant le transport ou de colis perdu, la commande est renvoyée gratuitement, et le suivi existe du départ du magasin jusqu'à la porte. La préparation démarre juste après l'achat ; sur les vingt-quatre derniers mois, plus de 95 % des commandes ont été remises au transporteur en 24 à 48 heures, le délai final dépendant du pays et du service choisi.</p>
+        <h2>Le prix affiché n'est pas le prix payé</h2>
+        <p>Le site précise que les prix sont recalculés automatiquement selon la TVA et les droits d'accises du pays de destination. C'est la ligne à lire avant de comparer deux paniers : une bouteille au même prix affiché ne coûte pas la même chose selon qu'elle part pour l'Italie, la France ou les États-Unis. S'y ajoutent deux remises réelles : la newsletter offre 5 % sur la première commande, valable dès 50 € d'achat, et certaines cantines partenaires — Colosi, Giorgi, Distilleria Mazzetti — affichent 10 % de moins supplémentaires. Le paiement accepte la carte, PayPal, Apple Pay, Google Pay, Amazon Pay, virement bancaire et contre-remboursement, ce qui règle la question pour les commandes sans carte.</p>
+        <h2>Trois erreurs de commande</h2>
+        <p>La première est de commander six bouteilles identiques d'une étiquette qu'on n'a jamais goûtée : la réduction de seuil n'est pas une raison de stocker un parfum inconnu. La deuxième est de laisser le panier juste sous le seuil : les frais annulent la remise. La troisième est de commander trop tard pour une date fixe, alors que la disponibilité de chaque référence fait varier la préparation. Un cadeau se commande une semaine avant, pas la veille.</p>
+        <ul>
+            <li>Régler le pays de livraison en haut de page avant de regarder les prix.</li>
+            <li>Viser 149 € pour l'Europe, 99 € pour l'Italie, et compléter avec une huile d'olive plutôt qu'une bouteille de plus.</li>
+            <li>Filtrer par tranche de prix avant de filtrer par région, et garder une seule bouteille au-dessus de 50 €.</li>
+            <li>Choisir l'accord — viande, poisson, fromages — avant la cuvée.</li>
+            <li>Prendre les 5 % de la newsletter sur la première commande, et vérifier les 10 % des cantines partenaires.</li>
+            <li>Pour une date fixe, commander en début de semaine et garder la référence en stock plutôt qu'en rupture.</li>
+        </ul>
+        <h2>Le panier d'une première commande</h2>
+        <p>Deux rouges de semaine, un blanc minéral, une bulle pour l'apéritif, une huile d'olive pour compléter, et le seuil est atteint sans avoir cédé sur le budget par bouteille. C'est le panier qui teste le service autant que le vin : un rouge souple à table, une bulle pour vérifier l'emballage, une huile pour vérifier la logistique. Les appellations primées — celles retenues par les guides Vitae, Bibenda, Gambero Rosso, Veronelli, Wine Spectator ou Robert Parker — se gardent pour la deuxième commande, quand on sait déjà ce que la maison expédie correctement.</p>
+        <blockquote><p>Le seuil de livraison est une contrainte de panier, pas une raison d'acheter une bouteille de plus.</p></blockquote>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/e5f3u3nv8JaFahzw0O3regt2htAM9JoqkoqMT7HGfze9_bi_bcNQs6nPfSD_bBDjpb7R5eQaHKlIGfNoGVTkrjQCksLvVI76GfiK6m731jzJQ_c_c?url=https%3A%2F%2Fbottleofitaly.com%2Ffr" target="_blank" rel="sponsored nofollow noopener">Découvrir l'enoteca</a></p>
+        </div>
+        <p>Les prix et les seuils cités sont ceux affichés sur le site au moment de la consultation : ils varient selon le pays de destination, la TVA et les accises locales. Vérifier le total au panier avant de valider.</p>
+        <p style="font-size:13px;color:#888;">Bottleofitaly 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/e5f3u3nv8JaFahzw0O3regt2htAM9JoqkoqMT7HGfze9_bi_bcNQs6nPfSD_bBDjpb7R5eQaHKlIGfNoGVTkrjQCksLvVI76GfiK6m731jzJQ_c_c?url=https%3A%2F%2Fbottleofitaly.com%2Ffr" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Petal Picks</h4>
+                <p>Gentle, independent reviews for beauty, style, home and wellness. Made for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Beauty &amp; Skin</a>
+                <a href="../index.html#cats-sec">Style &amp; Wardrobe</a>
+                <a href="../index.html#cats-sec">Home &amp; Comfort</a>
+                <a href="../index.html#cats-sec">Wellness &amp; Move</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Petal Picks. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Goldbrief: Gold verkaufen ohne falsches Tempo | Petal Picks</title>
+    <meta name="description" content="Wie Sie Ihr Gold vorbereiten, warum die Preisgarantie ein Verhandlungsinstrument ist und was die Versicherungsgrenze von 10.000 Euro praktisch bedeutet.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --bg:#FFF6F9; --card:#fff; --ink:#3D2E44; --ink-soft:#6E5C72; --rose:#F27FB0; --rose-soft:#FFDCEA; --lav:#B49BE6; --lav-soft:#ECE6FF; --mint-soft:#DFF6EE; --peach-soft:#FFE9DC; --shadow:0 18px 40px rgba(186,140,180,.18); --t:all .3s cubic-bezier(.2,.8,.2,1); }
+        body { font-family:'Nunito',sans-serif; background:var(--bg); color:var(--ink); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Fredoka',sans-serif; font-weight:600; line-height:1.15; }
+        .container { max-width:1060px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:99; padding:14px 0; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; background:rgba(255,255,255,.78); backdrop-filter:blur(14px); border-radius:999px; padding:10px 12px 10px 24px; box-shadow:var(--shadow); }
+        .logo { font-family:'Fredoka',sans-serif; font-size:22px; font-weight:700; text-decoration:none; color:var(--ink); }
+        .logo span { color:var(--rose); }
+        .nav-links a { text-decoration:none; font-weight:700; font-size:14.5px; color:var(--ink-soft); padding:9px 16px; border-radius:999px; transition:var(--t); }
+        .nav-links a:hover { background:var(--rose-soft); color:var(--ink); }
+        .article { max-width:760px; margin:44px auto 0; }
+        .chip { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:13px; padding:7px 16px; border-radius:999px; background:var(--rose-soft); color:#b04d7c; margin-bottom:18px; }
+        .article h1 { font-size:44px; margin-bottom:24px; }
+        .article p { font-size:17px; color:var(--ink-soft); margin-bottom:20px; }
+        .article h2 { font-size:27px; margin:38px 0 14px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:9px; font-size:16px; }
+        .note { background:var(--lav-soft); border-radius:24px; padding:22px 26px; margin:28px 0; }
+        .note h4 { font-size:16px; margin-bottom:8px; color:#6a4db8; }
+        .note p { margin:0; font-size:15.5px; }
+        table { width:100%; border-collapse:separate; border-spacing:0; margin:26px 0; background:#fff; border-radius:20px; overflow:hidden; box-shadow:var(--shadow); }
+        th,td { padding:13px 16px; text-align:left; font-size:15px; }
+        th { background:var(--lav-soft); font-family:'Fredoka',sans-serif; font-weight:600; color:#5f45a0; }
+        td { border-top:1px solid #F1E9F3; }
+        .verdict { background:linear-gradient(135deg,#FFE3EF,#E9E2FF); border-radius:28px; padding:30px 32px; margin:34px 0; text-align:center; }
+        .verdict h4 { font-family:'Fredoka',sans-serif; font-size:14px; letter-spacing:1px; text-transform:uppercase; color:#7a5cc4; margin-bottom:6px; }
+        .verdict .n { font-family:'Fredoka',sans-serif; font-size:48px; font-weight:700; color:var(--rose); }
+        .verdict p { margin:12px 0 0; font-size:16px; color:var(--ink); }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin:34px 0; }
+        .pros,.cons { border-radius:26px; padding:26px; }
+        .pros { background:var(--mint-soft); }
+        .cons { background:var(--peach-soft); }
+        .pros h3,.cons h3 { font-size:18px; margin-bottom:14px; }
+        .pros h3 { color:#2e7d63; } .cons h3 { color:#c26a3c; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:8px; }
+        .cta { background:#fff; border-radius:30px; padding:40px 32px; margin:44px 0; text-align:center; box-shadow:var(--shadow); }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--ink-soft); font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:16px; text-decoration:none; padding:16px 36px; border-radius:999px; background:var(--rose); color:#fff; box-shadow:0 12px 26px rgba(242,127,176,.4); transition:var(--t); }
+        .btn:hover { transform:translateY(-3px); }
+        .related { margin-top:52px; }
+        .related h2 { font-size:22px; margin-bottom:18px; }
+        .related a { display:block; background:#fff; border-radius:18px; padding:16px 22px; margin-bottom:12px; text-decoration:none; font-family:'Fredoka',sans-serif; font-weight:600; color:var(--ink); box-shadow:var(--shadow); transition:var(--t); }
+        .related a:hover { transform:translateX(5px); color:var(--rose); }
+        footer { padding:52px 0 30px; margin-top:20px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:30px; }
+        .foot-col h4 { font-size:16px; margin-bottom:14px; }
+        .foot-col p,.foot-col a { color:var(--ink-soft); font-size:14.5px; }
+        .foot-col a { display:block; text-decoration:none; margin-bottom:9px; transition:var(--t); }
+        .foot-col a:hover { color:var(--rose); }
+        .copyright { text-align:center; color:var(--ink-soft); font-size:13px; padding-top:20px; border-top:1px solid rgba(180,155,230,.25); }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Petal<span>&picks</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="chip">Lifestyle</span>
+    <h1>Goldbrief: Gold verkaufen ohne falsches Tempo</h1>
+        <p>Der teuerste Fehler beim Goldverkauf ist nicht ein schlechter Preis, sondern ein zu schneller Verkauf. Wer am Küchentisch entscheidet, hat weder den Tageskurs geprüft noch die Alternative in der Hand. Genau dafür ist ein Ankauf per Versandtasche gut geeignet: Sie bekommen ein schriftliches Angebot, können es in Ruhe lesen und müssen nicht in einem Laden unter Zeitdruck ja sagen. Goldbrief wirbt mit Goldankauf seit 2009, kostenlosem Versand und einer Preisgarantie – die drei Punkte sind unterschiedlich viel wert, und es lohnt sich, sie einzeln anzuschauen.</p>
+        <h2>Erst sortieren, dann verschicken</h2>
+        <p>Legen Sie alles auf einen Tisch und trennen Sie drei Gruppen: Bruchgold und Altgold, Schmuck, der noch getragen wird, und Stücke, bei denen Sie unsicher sind. Die dritte Gruppe ist die wichtigste. Münzen, Medaillen und ältere Stücke haben oft einen Sammlerwert, der über dem Materialwert liegt, und dieser Wert verschwindet, sobald die Stücke als Schmelzware behandelt werden. Fragen Sie bei Unsicherheit vorher nach, statt später zu bereuen.</p>
+        <h2>Der Goldbrief selbst</h2>
+        <p>Der Goldbrief ist eine Versandtasche, die laut Seite innerhalb von 48 Stunden ankommt, kostenlos. Sie packen hinein, was Sie verkaufen wollen, und geben die Sendung auf. Der Versand ist bis 10.000 Euro über den Anbieter versichert, das Porto entfällt. Diese Grenze ist eine praktische Information, keine Nebensache: Wer mehr als 10.000 Euro einschickt, sollte vorher klären, wie die Sendung in dem Fall abgesichert wird, und im Zweifel aufteilen.</p>
+        <table>
+            <thead><tr><th>Schritt</th><th>Was Sie tun</th><th>Worauf zu achten ist</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Vorbereiten</td><td>Gold wiegen, Gruppen bilden, Unsicheres zurücklegen</td><td>Sammlerwert nicht mit Materialwert verwechseln</td></tr>
+            <tr>
+            <td>Anfordern</td><td>Goldbrief kostenlos bestellen</td><td>Versandtasche kommt innerhalb von 48 Stunden</td></tr>
+            <tr>
+            <td>Einschicken</td><td>Sendung versichert aufgeben</td><td>Versicherung gilt bis 10.000 Euro</td></tr>
+            <tr>
+            <td>Bewerten lassen</td><td>Angebot mit Aufschlüsselung prüfen</td><td>Gewicht, Feingehalt und Abzug getrennt nachlesen</td></tr>
+            <tr>
+            <td>Entscheiden</td><td>Angebot annehmen oder Sendung zurückverlangen</td><td>Rückgabe muss vorher geklärt sein</td></tr>
+            <tr>
+            <td>Auszahlen</td><td>Auszahlung nach Freigabe</td><td>Sofortige Auszahlung wird zugesagt</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/9018zdP6j8lStVkyw80U4PdyKcjx7AlnbgJouC5SDQuCHnv_aBMr3VhD6WtCAqPeeKBgvOB_a47pGifQjs8uG8Q_aVU0RspLeISLKE3yCWgpA_c_c?url=https%3A%2F%2Fgoldbrief.de%2F" target="_blank" rel="sponsored nofollow noopener">Shop Goldbrief</a>.</p>
+        <p>Sechs Zeilen, mehr braucht der Ablauf nicht. Wer diese Reihenfolge einhält, hat zu keinem Zeitpunkt das Gefühl, unter Druck zu entscheiden.</p>
+        <h2>Die Preisgarantie richtig nutzen</h2>
+        <p>Die Preisgarantie ist der interessanteste Punkt auf der Seite: Finden Sie ein besseres Angebot, zahlt Goldbrief die Differenz – nach eigener Aussage für alle Goldankäufer in Deutschland, online wie im stationären Handel, und ein Link oder Screenshot genügt als Nachweis. Damit wird der Verkauf zu einem Vergleich, den Sie selbst führen. Holen Sie sich also zwei oder drei Gegenangebote ein, bevor Sie das Angebot annehmen, und halten Sie die Nachweise fest.</p>
+        <p>Zwei Einschränkungen gehören zur Ehrlichkeit dazu. Erstens muss das Vergleichsangebot tatsächlich vergleichbar sein, also dieselbe Menge, denselben Feingehalt und dieselben Bedingungen. Zweitens sollten Sie die Bedingungen der Garantie auf der Seite nachlesen, statt sich auf die Kurzfassung zu verlassen. Eine Garantie, deren Voraussetzungen Sie nicht kennen, ist im Streitfall kein Argument.</p>
+        <h2>Was den Preis wirklich bestimmt</h2>
+        <p>Der Goldpreis wird täglich neu festgelegt, deshalb ist jede Zahl, die Sie in einem Artikel lesen, eine Momentaufnahme. Entscheidend sind drei Dinge: das Gewicht, der Feingehalt und der Abzug, den der Ankäufer für Scheidung und Verarbeitung einbehält. Fragen Sie nach der Aufschlüsselung, nicht nur nach der Endsumme. Ein Angebot, das den Abzug offenlegt, ist fast immer besser als eines, das nur eine runde Zahl nennt.</p>
+        <ul>
+            <li>Gold wiegen, bevor Sie irgendetwas anfragen – Küchenwaage genügt für die Größenordnung.</li>
+            <li>Feingehaltsstempel suchen und notieren, nicht reinigen und nicht polieren.</li>
+            <li>Münzen und Medaillen getrennt halten, statt sie mit Bruchgold zu mischen.</li>
+            <li>Zwei Gegenangebote einholen, bevor Sie das erste Angebot annehmen.</li>
+            <li>Die Bedingungen der Preisgarantie auf der Seite nachlesen.</li>
+            <li>Bei mehr als 10.000 Euro die Versicherungsfrage vorher klären.</li>
+        </ul>
+        <h2>Bruchgold, Schmuck, Münzen</h2>
+        <p>Diese drei Kategorien verhalten sich völlig unterschiedlich, und wer sie gemeinsam behandelt, verliert Geld. Bruchgold ist reines Material und wird nach Gewicht und Feingehalt abgerechnet, da gibt es wenig zu diskutieren. Schmuck trägt zusätzlich eine handwerkliche Arbeit, die beim Ankauf meist nicht bezahlt wird – das ist kein Betrug, sondern der Normalfall, sollte Ihnen aber vorher klar sein. Münzen und Medaillen schließlich können einen Liebhaberwert haben, der mit dem Goldgehalt nichts zu tun hat.</p>
+        <p>Praktisch heißt das: Wenn Sie ein Schmuckstück lieber behalten als einschmelzen möchten, verkaufen Sie es nicht an einen Materialankäufer, sondern prüfen Sie den Weg über einen Händler oder ein Auktionshaus. Der Goldankauf ist der schnellste Weg, nicht der beste für jedes Stück. Diese Unterscheidung kostet zehn Minuten und kann den Unterschied zwischen Materialpreis und einem Vielfachen davon ausmachen.</p>
+        <h2>Was Sie nicht tun sollten</h2>
+        <p>Reinigen Sie Münzen nicht. Jede Politur nimmt Patina und damit Wert ab, und ein Sammler sieht sofort, dass jemand Hand angelegt hat. Werfen Sie Schmuckstücke nicht in einen Topf mit Bruchgold, wenn Sie den Stein oder die Fassung behalten wollen. Und verkaufen Sie nicht am Tag der Entscheidung: Der Kurs schwankt, Ihre Meinung auch, und ein Tag Bedenkzeit kostet nichts.</p>
+        <blockquote><p>Ein guter Goldverkauf ist kein Glücksfall, sondern eine Reihenfolge: wiegen, vergleichen, nachlesen, dann unterschreiben.</p></blockquote>
+        <h2>Seriosität prüfen</h2>
+        <p>Die Seite nennt Goldankauf seit 2009, zeigt Kundenbewertungen und führt einen Ratgeberbereich. Das sind gute Signale, aber keine Beweise. Prüfen Sie selbst: Gibt es ein Impressum mit Anschrift, wird die Rückgabe der Sendung ausdrücklich beschrieben, und ist erkennbar, wer das Angebot erstellt. Drei Minuten Kontrolle ersetzen kein Vertrauen, aber sie sortieren die Anbieter, bei denen Sie sich gar nicht erst melden müssen.</p>
+        <p>Konkret sollten drei Dinge in der Antwort stehen: das Gewicht, das der Anbieter gemessen hat, der Feingehalt, den er ansetzt, und der Abzug, den er abzieht. Fehlt einer dieser Punkte, fragen Sie nach, bevor Sie zustimmen. Ein Anbieter, der diese Aufschlüsselung nicht liefern will, hat ein Interesse daran, dass Sie die Rechnung nicht nachvollziehen können – und bei einem Rohstoff mit täglichem Börsenpreis ist das kein gutes Zeichen.</p>
+        <h2>Der Ablauf in einem Satz</h2>
+        <p>Tasche kostenlos bestellen, Gold sortiert und gewogen einschicken, Angebot mit Aufschlüsselung prüfen, mit zwei Gegenangeboten vergleichen, Garantie geltend machen, auszahlen lassen. Wer in dieser Reihenfolge arbeitet, verkauft nicht schneller, aber mit einem Preis, den er begründen kann – und das ist bei Gold der einzige Maßstab, der zählt.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/9018zdP6j8lStVkyw80U4PdyKcjx7AlnbgJouC5SDQuCHnv_aBMr3VhD6WtCAqPeeKBgvOB_a47pGifQjs8uG8Q_aVU0RspLeISLKE3yCWgpA_c_c?url=https%3A%2F%2Fgoldbrief.de%2F" target="_blank" rel="sponsored nofollow noopener">Zum Goldbrief</a></p>
+        </div>
+        <p>Kurse, Garantiebedingungen und Abläufe ändern sich: Prüfen Sie die aktuellen Angaben direkt auf der Seite, bevor Sie die Tasche bestellen.</p>
+        <p style="font-size:13px;color:#888;">Goldbrief 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/9018zdP6j8lStVkyw80U4PdyKcjx7AlnbgJouC5SDQuCHnv_aBMr3VhD6WtCAqPeeKBgvOB_a47pGifQjs8uG8Q_aVU0RspLeISLKE3yCWgpA_c_c?url=https%3A%2F%2Fgoldbrief.de%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Petal Picks</h4>
+                <p>Gentle, independent reviews for beauty, style, home and wellness. Made for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Beauty &amp; Skin</a>
+                <a href="../index.html#cats-sec">Style &amp; Wardrobe</a>
+                <a href="../index.html#cats-sec">Home &amp; Comfort</a>
+                <a href="../index.html#cats-sec">Wellness &amp; Move</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Petal Picks. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

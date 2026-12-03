@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Klook Transport: Book the Moving Parts Before the Fun | Petal Picks</title>
+    <meta name="description" content="Transfers, passes and single tickets do different jobs. How to sequence transport bookings first, place the hotel second and use the activity list last.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --bg:#FFF6F9; --card:#fff; --ink:#3D2E44; --ink-soft:#6E5C72; --rose:#F27FB0; --rose-soft:#FFDCEA; --lav:#B49BE6; --lav-soft:#ECE6FF; --mint-soft:#DFF6EE; --peach-soft:#FFE9DC; --shadow:0 18px 40px rgba(186,140,180,.18); --t:all .3s cubic-bezier(.2,.8,.2,1); }
+        body { font-family:'Nunito',sans-serif; background:var(--bg); color:var(--ink); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Fredoka',sans-serif; font-weight:600; line-height:1.15; }
+        .container { max-width:1060px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:99; padding:14px 0; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; background:rgba(255,255,255,.78); backdrop-filter:blur(14px); border-radius:999px; padding:10px 12px 10px 24px; box-shadow:var(--shadow); }
+        .logo { font-family:'Fredoka',sans-serif; font-size:22px; font-weight:700; text-decoration:none; color:var(--ink); }
+        .logo span { color:var(--rose); }
+        .nav-links a { text-decoration:none; font-weight:700; font-size:14.5px; color:var(--ink-soft); padding:9px 16px; border-radius:999px; transition:var(--t); }
+        .nav-links a:hover { background:var(--rose-soft); color:var(--ink); }
+        .article { max-width:760px; margin:44px auto 0; }
+        .chip { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:13px; padding:7px 16px; border-radius:999px; background:var(--rose-soft); color:#b04d7c; margin-bottom:18px; }
+        .article h1 { font-size:44px; margin-bottom:24px; }
+        .article p { font-size:17px; color:var(--ink-soft); margin-bottom:20px; }
+        .article h2 { font-size:27px; margin:38px 0 14px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:9px; font-size:16px; }
+        .note { background:var(--lav-soft); border-radius:24px; padding:22px 26px; margin:28px 0; }
+        .note h4 { font-size:16px; margin-bottom:8px; color:#6a4db8; }
+        .note p { margin:0; font-size:15.5px; }
+        table { width:100%; border-collapse:separate; border-spacing:0; margin:26px 0; background:#fff; border-radius:20px; overflow:hidden; box-shadow:var(--shadow); }
+        th,td { padding:13px 16px; text-align:left; font-size:15px; }
+        th { background:var(--lav-soft); font-family:'Fredoka',sans-serif; font-weight:600; color:#5f45a0; }
+        td { border-top:1px solid #F1E9F3; }
+        .verdict { background:linear-gradient(135deg,#FFE3EF,#E9E2FF); border-radius:28px; padding:30px 32px; margin:34px 0; text-align:center; }
+        .verdict h4 { font-family:'Fredoka',sans-serif; font-size:14px; letter-spacing:1px; text-transform:uppercase; color:#7a5cc4; margin-bottom:6px; }
+        .verdict .n { font-family:'Fredoka',sans-serif; font-size:48px; font-weight:700; color:var(--rose); }
+        .verdict p { margin:12px 0 0; font-size:16px; color:var(--ink); }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin:34px 0; }
+        .pros,.cons { border-radius:26px; padding:26px; }
+        .pros { background:var(--mint-soft); }
+        .cons { background:var(--peach-soft); }
+        .pros h3,.cons h3 { font-size:18px; margin-bottom:14px; }
+        .pros h3 { color:#2e7d63; } .cons h3 { color:#c26a3c; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:8px; }
+        .cta { background:#fff; border-radius:30px; padding:40px 32px; margin:44px 0; text-align:center; box-shadow:var(--shadow); }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--ink-soft); font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:16px; text-decoration:none; padding:16px 36px; border-radius:999px; background:var(--rose); color:#fff; box-shadow:0 12px 26px rgba(242,127,176,.4); transition:var(--t); }
+        .btn:hover { transform:translateY(-3px); }
+        .related { margin-top:52px; }
+        .related h2 { font-size:22px; margin-bottom:18px; }
+        .related a { display:block; background:#fff; border-radius:18px; padding:16px 22px; margin-bottom:12px; text-decoration:none; font-family:'Fredoka',sans-serif; font-weight:600; color:var(--ink); box-shadow:var(--shadow); transition:var(--t); }
+        .related a:hover { transform:translateX(5px); color:var(--rose); }
+        footer { padding:52px 0 30px; margin-top:20px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:30px; }
+        .foot-col h4 { font-size:16px; margin-bottom:14px; }
+        .foot-col p,.foot-col a { color:var(--ink-soft); font-size:14.5px; }
+        .foot-col a { display:block; text-decoration:none; margin-bottom:9px; transition:var(--t); }
+        .foot-col a:hover { color:var(--rose); }
+        .copyright { text-align:center; color:var(--ink-soft); font-size:13px; padding-top:20px; border-top:1px solid rgba(180,155,230,.25); }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Petal<span>&picks</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="chip">Travel</span>
+    <h1>Klook Transport: Book the Moving Parts Before the Fun</h1>
+        <p>Most trips go wrong on the second morning, at a station, over a ticket nobody re-read. The fix is an ordering problem rather than a budgeting one: settle the transport legs in the order you will actually travel them, and let the activities and the room fill the gaps that are left. On a listings page this large the temptation is to start with the fun and squeeze the travel in afterwards, which is exactly how a cheap ticket ends up costing you a morning.</p>
+        <h2>Three kinds of ticket, three different jobs</h2>
+        <p>Everything on a transport-heavy page is one of three things, and they are not interchangeable. A <strong>point-to-point transfer</strong> moves you once, between a named origin and a named destination, usually on a fixed date; its value is certainty at an awkward hour. A <strong>multi-day pass</strong> buys repeated use of a network over a window of days; its value depends entirely on how many separate journeys you will really take inside that window. A <strong>timed entry</strong> is not transport at all but a slot, and it behaves like transport because it pins the rest of the day. Before you compare anything, label each option on the page as one of those three. Half of the confusion in the reviews of travel bookings comes from comparing a transfer with a pass.</p>
+        <h2>Settle the long legs before the city</h2>
+        <p>The airport run and any intercity hop are the two bookings that constrain everything downstream, so they deserve the first hour and the least optimism about your own punctuality. Work out the arrival window, add the realistic time from the gate through the terminal, and only then look at what is on offer for that slot. A cheap option that departs forty minutes after you land is not cheap; it is a missed booking. The same logic applies at the other end: a return leg booked tight against a departure time leaves no room for the one thing every trip produces, which is a delay. If the page offers a choice of two departure windows twenty minutes apart, take the later one and use the spare time to eat something; that is a better buy than the earlier ticket.</p>
+        <table>
+            <thead><tr><th>Leg</th><th>What to book</th><th>What to check</th><th>Cost of getting it wrong</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Airport to city</td><td>A single transfer with a fixed time</td><td>Departure frequency after your landing slot</td><td>An hour in a queue with luggage</td></tr>
+            <tr>
+            <td>City to city</td><td>A dated point-to-point ticket</td><td>Whether the fare is tied to one train or one day</td><td>A re-purchase at walk-up price</td></tr>
+            <tr>
+            <td>Local days</td><td>A multi-day pass, only if you count the journeys</td><td>Zone coverage and the first activation</td><td>Paying twice for the same network</td></tr>
+            <tr>
+            <td>Pinned activities</td><td>A timed entry for the day you land nothing else</td><td>The arrival window versus your transfer</td><td>A slot you cannot reach</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/ae25MrX_aAUl6bb1fnCc4qd_b2lskjmPHRjQZLnWe0OKVxJMRbr_awVyISxTNpuQroJ01BVHtrkIoT2LwodoIOIfoF6DAlFnFxM5NzPxiBeQw_c_c?url=https%3A%2F%2Fwww.klook.com" target="_blank" rel="sponsored nofollow noopener">Shop Klook</a>.</p>
+        <p>Read the table as a sequence rather than a menu. Two of those rows are bought before you leave, one is decided by the shape of your week, and the last is bought once the first three are fixed. Buying them in that order is what keeps a transport budget from drifting.</p>
+        <h2>Then place the room, then the activities</h2>
+        <p>The page groups <em>Things to do</em> and <em>Nearby Hotels and Places to Stay</em> side by side, and that pairing is the useful part: a search for a city returns attractions and the accommodation clustered around them. Use it the other way round. Pick the two or three activities that need a specific location, and let those decide the neighbourhood you sleep in, not the other way round. A sample search on the site returned eight hotels in Jerusalem alongside the things to do there, which is enough choice to move the room to the right side of town instead of moving yourself across it every morning.</p>
+        <ul>
+            <li>Count the journeys before buying a pass: five rides over three days is a pass decision, two rides is a single-ticket decision.</li>
+            <li>Keep the airport transfer on the arrival day only, and never stack a timed activity on the same afternoon.</li>
+            <li>Check whether an option is one date or one open day; the two price tiers usually look similar until you read the small print.</li>
+            <li>Leave the last afternoon empty on purpose — that is the slot a delayed train eats.</li>
+        </ul>
+        <h2>A discount is a budget, not a reason</h2>
+        <p>The page advertises at least 10% off, and the honest way to treat a line like that is as margin you have already been given. Spend it on the better transfer at the awkward hour rather than on a fourth activity you will not have time to reach. Discounts of that size also reset what a fair comparison looks like: a full-price option at a sensible time can be the cheaper decision once a bad connection is priced in. Check the reduction on the specific item in the cart, not on the banner.</p>
+        <h2>What to skip</h2>
+        <p>Skip a transport pass for a city you are treating as a base and leaving each day; you will pay for a network you barely touch. Skip the cheapest transfer if it is the only one running at your landing hour and it has no refund route. Skip any activity that needs you to be somewhere at a fixed time on the day you change cities. And skip the habit of buying every leg at once: the two long legs and the room are worth booking early, while the local days are better decided once you know how the first two feel.</p>
+        <blockquote><p>A travel booking is judged at 6 a.m. with a suitcase, not at midnight with a wish list.</p></blockquote>
+        <h2>A workable order of operations</h2>
+        <p>Write the trip as four lines — arrival, one intercity hop, the days in each city, departure — and book in that order. Label each option as transfer, pass or slot. Count journeys before you count prices. Let the pinned activities choose the neighbourhood and the hotel. Only then scan <em>Explore more on Klook</em> for anything that fits the holes you have left, and treat the banner discount as money to spend on convenience rather than on volume. If you finish with a leg you cannot place, that leg is the one to drop — a trip with three well-connected days beats five fragmented ones, and the itinerary will tell you so before the station does.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/ae25MrX_aAUl6bb1fnCc4qd_b2lskjmPHRjQZLnWe0OKVxJMRbr_awVyISxTNpuQroJ01BVHtrkIoT2LwodoIOIfoF6DAlFnFxM5NzPxiBeQw_c_c?url=https%3A%2F%2Fwww.klook.com" target="_blank" rel="sponsored nofollow noopener">Plan your transport on Klook</a></p>
+        </div>
+        <p>Fares and timetables are revised constantly, so check the live page for the leg you are about to book rather than trusting a screenshot. The order of the decisions above is the part that stays stable.</p>
+        <p style="font-size:13px;color:#888;">Klook 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/ae25MrX_aAUl6bb1fnCc4qd_b2lskjmPHRjQZLnWe0OKVxJMRbr_awVyISxTNpuQroJ01BVHtrkIoT2LwodoIOIfoF6DAlFnFxM5NzPxiBeQw_c_c?url=https%3A%2F%2Fwww.klook.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Petal Picks</h4>
+                <p>Gentle, independent reviews for beauty, style, home and wellness. Made for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Beauty &amp; Skin</a>
+                <a href="../index.html#cats-sec">Style &amp; Wardrobe</a>
+                <a href="../index.html#cats-sec">Home &amp; Comfort</a>
+                <a href="../index.html#cats-sec">Wellness &amp; Move</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Petal Picks. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

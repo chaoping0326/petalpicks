@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kit & Kaboodal: Build a £70 Outfit, Not a £50 Basket | Petal Picks</title>
+    <meta name="description" content="Everything here sits between £18 and £48, so the £50 free-delivery line drives the order: which two pieces make an outfit, and where a third is filler.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --bg:#FFF6F9; --card:#fff; --ink:#3D2E44; --ink-soft:#6E5C72; --rose:#F27FB0; --rose-soft:#FFDCEA; --lav:#B49BE6; --lav-soft:#ECE6FF; --mint-soft:#DFF6EE; --peach-soft:#FFE9DC; --shadow:0 18px 40px rgba(186,140,180,.18); --t:all .3s cubic-bezier(.2,.8,.2,1); }
+        body { font-family:'Nunito',sans-serif; background:var(--bg); color:var(--ink); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Fredoka',sans-serif; font-weight:600; line-height:1.15; }
+        .container { max-width:1060px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:99; padding:14px 0; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; background:rgba(255,255,255,.78); backdrop-filter:blur(14px); border-radius:999px; padding:10px 12px 10px 24px; box-shadow:var(--shadow); }
+        .logo { font-family:'Fredoka',sans-serif; font-size:22px; font-weight:700; text-decoration:none; color:var(--ink); }
+        .logo span { color:var(--rose); }
+        .nav-links a { text-decoration:none; font-weight:700; font-size:14.5px; color:var(--ink-soft); padding:9px 16px; border-radius:999px; transition:var(--t); }
+        .nav-links a:hover { background:var(--rose-soft); color:var(--ink); }
+        .article { max-width:760px; margin:44px auto 0; }
+        .chip { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:13px; padding:7px 16px; border-radius:999px; background:var(--rose-soft); color:#b04d7c; margin-bottom:18px; }
+        .article h1 { font-size:44px; margin-bottom:24px; }
+        .article p { font-size:17px; color:var(--ink-soft); margin-bottom:20px; }
+        .article h2 { font-size:27px; margin:38px 0 14px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:9px; font-size:16px; }
+        .note { background:var(--lav-soft); border-radius:24px; padding:22px 26px; margin:28px 0; }
+        .note h4 { font-size:16px; margin-bottom:8px; color:#6a4db8; }
+        .note p { margin:0; font-size:15.5px; }
+        table { width:100%; border-collapse:separate; border-spacing:0; margin:26px 0; background:#fff; border-radius:20px; overflow:hidden; box-shadow:var(--shadow); }
+        th,td { padding:13px 16px; text-align:left; font-size:15px; }
+        th { background:var(--lav-soft); font-family:'Fredoka',sans-serif; font-weight:600; color:#5f45a0; }
+        td { border-top:1px solid #F1E9F3; }
+        .verdict { background:linear-gradient(135deg,#FFE3EF,#E9E2FF); border-radius:28px; padding:30px 32px; margin:34px 0; text-align:center; }
+        .verdict h4 { font-family:'Fredoka',sans-serif; font-size:14px; letter-spacing:1px; text-transform:uppercase; color:#7a5cc4; margin-bottom:6px; }
+        .verdict .n { font-family:'Fredoka',sans-serif; font-size:48px; font-weight:700; color:var(--rose); }
+        .verdict p { margin:12px 0 0; font-size:16px; color:var(--ink); }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin:34px 0; }
+        .pros,.cons { border-radius:26px; padding:26px; }
+        .pros { background:var(--mint-soft); }
+        .cons { background:var(--peach-soft); }
+        .pros h3,.cons h3 { font-size:18px; margin-bottom:14px; }
+        .pros h3 { color:#2e7d63; } .cons h3 { color:#c26a3c; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:8px; }
+        .cta { background:#fff; border-radius:30px; padding:40px 32px; margin:44px 0; text-align:center; box-shadow:var(--shadow); }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--ink-soft); font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:16px; text-decoration:none; padding:16px 36px; border-radius:999px; background:var(--rose); color:#fff; box-shadow:0 12px 26px rgba(242,127,176,.4); transition:var(--t); }
+        .btn:hover { transform:translateY(-3px); }
+        .related { margin-top:52px; }
+        .related h2 { font-size:22px; margin-bottom:18px; }
+        .related a { display:block; background:#fff; border-radius:18px; padding:16px 22px; margin-bottom:12px; text-decoration:none; font-family:'Fredoka',sans-serif; font-weight:600; color:var(--ink); box-shadow:var(--shadow); transition:var(--t); }
+        .related a:hover { transform:translateX(5px); color:var(--rose); }
+        footer { padding:52px 0 30px; margin-top:20px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:30px; }
+        .foot-col h4 { font-size:16px; margin-bottom:14px; }
+        .foot-col p,.foot-col a { color:var(--ink-soft); font-size:14.5px; }
+        .foot-col a { display:block; text-decoration:none; margin-bottom:9px; transition:var(--t); }
+        .foot-col a:hover { color:var(--rose); }
+        .copyright { text-align:center; color:var(--ink-soft); font-size:13px; padding-top:20px; border-top:1px solid rgba(180,155,230,.25); }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Petal<span>&picks</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="chip">Lifestyle</span>
+    <h1>Kit & Kaboodal: Build a £70 Outfit, Not a £50 Basket</h1>
+        <p>Nothing on the Kit & Kaboodal home page costs more than £48, and the cheapest thing on it costs £18. That narrow band is the whole story: with no expensive anchor piece to plan around, the order is decided by combination — which two pieces make an outfit — and by the free-delivery threshold at £50, which most single items fail to reach on their own.</p>
+        <h2>The £50 line decides the basket, so count before you click</h2>
+        <p>Delivery is free over £50, and the site is honest about the alternative: shipping is added at checkout, and the basket warns you how much more you would need to spend. That warning is where most over-buying happens. A single Amber Cotton Top at £25 leaves £25 to find; the cheapest way to close the gap is a Moyra Check Scarf at £18, which still leaves you short. Add both and you are at £43 — still below the line. The lesson is structural rather than moral: at these prices, the sensible order is two garments, not one garment and a filler.</p>
+        <h2>The five pieces that make up the catalogue</h2>
+        <table>
+            <thead><tr><th>Piece</th><th>Price</th><th>Wear it with</th><th>Before you choose</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Amber Cotton Top, navy</td><td>£25</td><td>Athol trousers, or under the pinafore</td><td>Navy and stone are the same price</td></tr>
+            <tr>
+            <td>Amber Cotton Top, stone</td><td>£25</td><td>Black trousers, or alone in summer</td><td>Stone shows marks sooner</td></tr>
+            <tr>
+            <td>Athol Seam Detail Trousers, black</td><td>£48</td><td>Either Amber top</td><td>The seam is the design, not the fit</td></tr>
+            <tr>
+            <td>Meredith Needlecord Pinafore, black</td><td>£45</td><td>A top underneath, tights in winter</td><td>Layers add bulk, so size for it</td></tr>
+            <tr>
+            <td>Meredith Needlecord Pinafore, khaki</td><td>£45</td><td>Cream or navy underneath</td><td>Khaki limits the colours above it</td></tr>
+            <tr>
+            <td>Moyra Check Scarf, brown, grey or navy</td><td>£18</td><td>Everything, over a coat</td><td>A third item, not a basket filler</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/4e20DYW7S5XX0kEWKJsU6yLluB_ajRAtTKW_bAfSxmkxjCAR0r1k_bW734XGzQhJLzWxsGeZDWn7TppnyFFjb_bW2Iv8P_a_a7ZmTIpFPGEf9_bPw_c_c?url=https%3A%2F%2Fkitandkaboodal.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Kitandkaboodal</a>.</p>
+        <p>Read the table as pairs. The top plus the trousers is £73 and clears delivery by £23. The top plus the pinafore is £70 and also clears it. The pinafore plus the trousers is £93, which is the most expensive outfit the catalogue can make and also the least versatile, because two dark structured pieces need something light between them.</p>
+        <h2>The pinafore goes over the top, and the order matters</h2>
+        <p>A needlecord pinafore is a winter garment that only works as a layer, which means the top underneath is not optional. Buy the pinafore first if you need the silhouette, then a top in the lightest colour that will survive being worn under corduroy — stone under black or khaki, navy under khaki. The practical point is the sizing: a pinafore worn over a long-sleeve top has to allow for that layer, so the fit you want is the one that sits comfortably over a top rather than the one that fits perfectly over a t-shirt in the changing room mirror.</p>
+        <h2>Black and khaki are two different garments</h2>
+        <p>The Meredith pinafore comes in black and khaki at the same £45, and the colours are not interchangeable. Black is the one that reads as a dress and can go to work over a navy top. Khaki is the one that reads as a workwear layer and pulls the palette toward cream, brown and rust. If you own neither, black is the safer buy; if you already own a black dress of any kind, khaki is the one that adds something. Buying both is £90 spent on the same silhouette, which is the single most common way to waste money in a catalogue this small.</p>
+        <h2>The £18 scarf: a good third piece, a bad excuse</h2>
+        <p>The Moyra Check Scarf comes in brown, grey and navy at £18, and it is genuinely useful — a check scarf is the fastest way to make a plain top and black trousers look deliberate. But it is also the item people add to reach a threshold, and at £18 it does not even do that job from a single top. The honest rule: buy the scarf when you have a coat it goes with, in the colour you would wear most, and never as the third item in a basket that was already complete.</p>
+        <h2>Sale prices do not apply to every colourway</h2>
+        <p>The site is running a Black Friday sale at 25% off, and one top is shown at £18.75 against a regular £25 — which is exactly 25% off. The catch is that a discount on one colourway is not a discount on the style: if navy is reduced and stone is not, the cheaper option may be the one you did not want. Check the price on the colour you have chosen rather than on the product as a whole, and treat a sale price as a property of the variant, not of the garment.</p>
+        <h2>The Guide Book answers the sizing question once</h2>
+        <p>The navigation has a Guide Book section next to New Arrivals, and in a catalogue where everything is priced within £30 of everything else, sizing is the only real risk. Read it before the first order rather than after: a returned £25 top costs you the postage both ways, which is a meaningful share of the item. Order two sizes only when the guide is genuinely ambiguous, and keep the packaging until you have tried the piece with the layers you intend to wear it with.</p>
+        <h2>The order I would place</h2>
+        <ul>
+            <li>Pick the outfit pair first — top plus trousers, or top plus pinafore — and confirm the total clears £50.</li>
+            <li>Choose one pinafore colour, not two: black if you own no black dress, khaki if you do.</li>
+            <li>Size the pinafore for the layer underneath, not for a summer fit.</li>
+            <li>Check the price on your chosen colourway before assuming the 25% applies.</li>
+            <li>Skip the scarf unless you have the coat it belongs to; at £18 it rarely fixes a threshold by itself.</li>
+            <li>Read the Guide Book before the first order, since postage on a return costs a fifth of a top.</li>
+        </ul>
+        <blockquote><p>In a catalogue where nothing costs more than £48, the outfit is the unit — not the item, and certainly not the discount.</p></blockquote>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/4e20DYW7S5XX0kEWKJsU6yLluB_ajRAtTKW_bAfSxmkxjCAR0r1k_bW734XGzQhJLzWxsGeZDWn7TppnyFFjb_bW2Iv8P_a_a7ZmTIpFPGEf9_bPw_c_c?url=https%3A%2F%2Fkitandkaboodal.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Kit & Kaboodal</a></p>
+        </div>
+        <p>Prices are the ones shown on the listings and the sale percentage applies to selected variants. Confirm the colourway price and the £50 delivery threshold in the basket before paying — <strong>two considered pieces beat five cheap ones in a shop this tightly priced.</strong></p>
+        <p style="font-size:13px;color:#888;">Kitandkaboodal 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/4e20DYW7S5XX0kEWKJsU6yLluB_ajRAtTKW_bAfSxmkxjCAR0r1k_bW734XGzQhJLzWxsGeZDWn7TppnyFFjb_bW2Iv8P_a_a7ZmTIpFPGEf9_bPw_c_c?url=https%3A%2F%2Fkitandkaboodal.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Petal Picks</h4>
+                <p>Gentle, independent reviews for beauty, style, home and wellness. Made for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Beauty &amp; Skin</a>
+                <a href="../index.html#cats-sec">Style &amp; Wardrobe</a>
+                <a href="../index.html#cats-sec">Home &amp; Comfort</a>
+                <a href="../index.html#cats-sec">Wellness &amp; Move</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Petal Picks. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

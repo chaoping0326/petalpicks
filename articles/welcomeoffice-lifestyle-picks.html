@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fournitures de bureau : la méthode pour commander juste | Petal Picks</title>
+    <meta name="description" content="Guide d'achat Welcome Office : quels rayons couvrent quoi, par quoi commencer, comment choisir une cartouche et quand le seuil de livraison change le panier.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --bg:#FFF6F9; --card:#fff; --ink:#3D2E44; --ink-soft:#6E5C72; --rose:#F27FB0; --rose-soft:#FFDCEA; --lav:#B49BE6; --lav-soft:#ECE6FF; --mint-soft:#DFF6EE; --peach-soft:#FFE9DC; --shadow:0 18px 40px rgba(186,140,180,.18); --t:all .3s cubic-bezier(.2,.8,.2,1); }
+        body { font-family:'Nunito',sans-serif; background:var(--bg); color:var(--ink); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Fredoka',sans-serif; font-weight:600; line-height:1.15; }
+        .container { max-width:1060px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:99; padding:14px 0; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; background:rgba(255,255,255,.78); backdrop-filter:blur(14px); border-radius:999px; padding:10px 12px 10px 24px; box-shadow:var(--shadow); }
+        .logo { font-family:'Fredoka',sans-serif; font-size:22px; font-weight:700; text-decoration:none; color:var(--ink); }
+        .logo span { color:var(--rose); }
+        .nav-links a { text-decoration:none; font-weight:700; font-size:14.5px; color:var(--ink-soft); padding:9px 16px; border-radius:999px; transition:var(--t); }
+        .nav-links a:hover { background:var(--rose-soft); color:var(--ink); }
+        .article { max-width:760px; margin:44px auto 0; }
+        .chip { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:13px; padding:7px 16px; border-radius:999px; background:var(--rose-soft); color:#b04d7c; margin-bottom:18px; }
+        .article h1 { font-size:44px; margin-bottom:24px; }
+        .article p { font-size:17px; color:var(--ink-soft); margin-bottom:20px; }
+        .article h2 { font-size:27px; margin:38px 0 14px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:9px; font-size:16px; }
+        .note { background:var(--lav-soft); border-radius:24px; padding:22px 26px; margin:28px 0; }
+        .note h4 { font-size:16px; margin-bottom:8px; color:#6a4db8; }
+        .note p { margin:0; font-size:15.5px; }
+        table { width:100%; border-collapse:separate; border-spacing:0; margin:26px 0; background:#fff; border-radius:20px; overflow:hidden; box-shadow:var(--shadow); }
+        th,td { padding:13px 16px; text-align:left; font-size:15px; }
+        th { background:var(--lav-soft); font-family:'Fredoka',sans-serif; font-weight:600; color:#5f45a0; }
+        td { border-top:1px solid #F1E9F3; }
+        .verdict { background:linear-gradient(135deg,#FFE3EF,#E9E2FF); border-radius:28px; padding:30px 32px; margin:34px 0; text-align:center; }
+        .verdict h4 { font-family:'Fredoka',sans-serif; font-size:14px; letter-spacing:1px; text-transform:uppercase; color:#7a5cc4; margin-bottom:6px; }
+        .verdict .n { font-family:'Fredoka',sans-serif; font-size:48px; font-weight:700; color:var(--rose); }
+        .verdict p { margin:12px 0 0; font-size:16px; color:var(--ink); }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin:34px 0; }
+        .pros,.cons { border-radius:26px; padding:26px; }
+        .pros { background:var(--mint-soft); }
+        .cons { background:var(--peach-soft); }
+        .pros h3,.cons h3 { font-size:18px; margin-bottom:14px; }
+        .pros h3 { color:#2e7d63; } .cons h3 { color:#c26a3c; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:8px; }
+        .cta { background:#fff; border-radius:30px; padding:40px 32px; margin:44px 0; text-align:center; box-shadow:var(--shadow); }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--ink-soft); font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:16px; text-decoration:none; padding:16px 36px; border-radius:999px; background:var(--rose); color:#fff; box-shadow:0 12px 26px rgba(242,127,176,.4); transition:var(--t); }
+        .btn:hover { transform:translateY(-3px); }
+        .related { margin-top:52px; }
+        .related h2 { font-size:22px; margin-bottom:18px; }
+        .related a { display:block; background:#fff; border-radius:18px; padding:16px 22px; margin-bottom:12px; text-decoration:none; font-family:'Fredoka',sans-serif; font-weight:600; color:var(--ink); box-shadow:var(--shadow); transition:var(--t); }
+        .related a:hover { transform:translateX(5px); color:var(--rose); }
+        footer { padding:52px 0 30px; margin-top:20px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:30px; }
+        .foot-col h4 { font-size:16px; margin-bottom:14px; }
+        .foot-col p,.foot-col a { color:var(--ink-soft); font-size:14.5px; }
+        .foot-col a { display:block; text-decoration:none; margin-bottom:9px; transition:var(--t); }
+        .foot-col a:hover { color:var(--rose); }
+        .copyright { text-align:center; color:var(--ink-soft); font-size:13px; padding-top:20px; border-top:1px solid rgba(180,155,230,.25); }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Petal<span>&picks</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="chip">Lifestyle</span>
+    <h1>Fournitures de bureau : la méthode pour commander juste</h1>
+        <p>Une commande de fournitures de bureau se rate rarement sur le choix du stylo. Elle se rate sur les quantités, sur une référence d'encre incompatible et sur un panier qui n'atteint pas le seuil de livraison. Chez Welcome Office, le catalogue dépasse les 100 000 produits : c'est assez pour équiper un bureau entier, et assez pour acheter trois fois la même chose sans s'en apercevoir. La méthode qui suit part donc d'une liste, <em>pas d'une envie</em>.</p>
+        <h2>Ce que le catalogue couvre vraiment</h2>
+        <p>L'offre est organisée en familles assez lisibles : papiers (papier blanc, étiquettes), fournitures de bureau (courrier, classement), mobilier (armoire, rangement), services généraux (hygiène, détente), bureautique (piles, équipement) et encre et toner. Derrière ces entrées, l'entrepôt de 15 000 m² sert aussi bien l'école que l'entreprise. Conséquence pratique : tout peut tenir dans une seule commande, mais chaque famille a sa propre logique de quantité. Le papier s'achète à la rame, le classement à l'unité, l'encre à la référence exacte.</p>
+        <p>Cette largeur a un revers. Un catalogue généraliste ne vous dit pas ce dont vous avez besoin ; il vous montre tout ce qui existe. La boutique se présente comme la plus grande papeterie en ligne et met en avant le stock disponible, pas un parcours guidé. C'est à vous d'arriver avec la structure : un besoin, une famille, une référence.</p>
+        <h2>Commencer par les consommables, pas par le mobilier</h2>
+        <p>Les consommables sont le seul poste qui revient tous les mois : papier, étiquettes, cartouches, piles. C'est là qu'un catalogue large fait gagner du temps, parce qu'on peut standardiser une référence et la retrouver d'une commande à l'autre. Le mobilier, lui, s'achète une fois tous les cinq ans : il mérite une décision séparée, après mesure de la pièce et vérification des passages.</p>
+        <p>L'ordre de priorité que nous conseillons tient en trois étages. D'abord ce qui bloque le travail : une imprimante sans cartouche, un dossier sans chemise. Ensuite ce qui l'accélère : plastifieuse, relieuse, massicot. Enfin ce qui l'embellit : armoire, fauteuil, rangement. Une commande qui mélange les trois étages finit toujours par surpayer le premier.</p>
+        <h2>Rayon par rayon : ce qu'on prend, ce qu'on évite</h2>
+        <table>
+            <thead><tr><th>Rayon</th><th>Ce qu'on y prend</th><th>L'erreur à éviter</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Papiers</td><td>Papier blanc en rame, étiquettes autocollantes</td><td>Commander un grammage différent de celui déjà en place</td></tr>
+            <tr>
+            <td>Fournitures</td><td>Courrier, enveloppes, chemises et classement</td><td>Prendre un lot de classeurs alors qu'un seul format est utilisé</td></tr>
+            <tr>
+            <td>Encre et toner</td><td>Cartouche choisie par imprimante ou par référence</td><td>Se fier à la marque de l'imprimante au lieu du modèle</td></tr>
+            <tr>
+            <td>Mobilier</td><td>Armoire, rangement et stockage</td><td>Acheter avant d'avoir mesuré la hauteur et la profondeur</td></tr>
+            <tr>
+            <td>Bureautique</td><td>Piles, petit équipement de bureau</td><td>Doubler le stock déjà présent dans le tiroir</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/aaa1Ia9AV86XWw68305UaoMiDYw1rXybmWiF4IW9nPswFgVqTf0xRZ1bBj_a_bx2VkQUId2yFvV0CzmPzGeZJmrA3_aLRp5_bPWkLsZKsOiXRA_c_c?url=https%3A%2F%2Fwww.welcomeoffice.com" target="_blank" rel="sponsored nofollow noopener">Shop Welcomeoffice</a>.</p>
+        <p>Si vous ne devez remplir qu'une seule ligne, prenez celle de l'encre et du papier : c'est le panier qui se répète, donc celui où la référence juste vaut le plus cher.</p>
+        <h2>Encre et toner : la catégorie où l'erreur coûte cher</h2>
+        <p>Le site propose deux entrées : par imprimante et par référence. C'est la bonne manière de commander, parce qu'une cartouche se choisit sur un modèle, pas sur une marque. La liste couverte va de Brother à Xerox-Tektronix, en passant par Canon, Dell, Epson, HP, IBM, Kyocera, Lexmark, Ricoh et Samsung. Relevez le numéro exact de la machine avant de valider : deux imprimantes de la même famille peuvent utiliser deux références différentes, et c'est l'erreur la plus fréquente sur ce rayon.</p>
+        <p>Deuxième point : la quantité. Une cartouche achetée en fin de cycle peut arriver après la panne. Si votre volume est régulier, commandez la suivante dès que la jauge passe sous un quart, pas quand l'imprimante s'arrête. Le stock d'encre est le seul stock de bureau qui mérite d'être un peu trop plein.</p>
+        <h2>Marques et prix : ce que « discount » veut dire ici</h2>
+        <p>Clairefontaine, Stabilo, Exacompta, Ricoh, Posca, Canson : le catalogue mélange la papeterie d'usage quotidien et la papeterie d'école. Le positionnement est discount, avec un engagement de rembourser la différence si vous trouvez moins cher ailleurs. Concrètement, cela impose de comparer sur la référence exacte et non sur la photo. Un bloc de 80 g et un bloc de 90 g ne sont pas le même produit, même s'ils se ressemblent en ligne.</p>
+        <p>L'offre de bienvenue et les cadeaux annuels valent surtout pour un premier panier déjà constitué. Prenez-les comme une remise sur ce que vous alliez commander, jamais comme une raison d'ajouter une ligne.</p>
+        <h2>Livraison : le seuil change tout le panier</h2>
+        <p>La livraison à domicile est offerte à partir de 99 € HT, en 24/48 h. Ce seuil doit se lire avant de valider, et pas après : compléter un panier avec un article à 8 € n'a de sens que si cet article figure déjà sur votre liste. Sur environ 1 800 000 colis par an, l'entreprise annonce 98 % de livraisons abouties. C'est un chiffre qui compte surtout en période de rentrée, quand une commande en retard bloque un service entier.</p>
+        <h2>Ce qu'il ne faut pas commander</h2>
+        <p>Trois pièges reviennent. Le premier est le lot de cartouches pour une imprimante que vous remplacerez avant de l'avoir usé. Le deuxième est le mobilier acheté sans avoir mesuré la hauteur sous tablette ni la largeur de passage. Le troisième est le doublon de rentrée, quand deux services commandent la même chose la même semaine sans se parler.</p>
+        <ul>
+            <li>Un seul format de papier à la fois : deux formats ouverts, c'est deux stocks qui vieillissent.</li>
+            <li>Les étiquettes se choisissent sur la planche, pas sur la couleur : vérifiez le nombre de vignettes par feuille.</li>
+            <li>Pour le classement, partez du format des documents déjà imprimés, pas de l'armoire que vous voulez remplir.</li>
+            <li>Testez une référence d'encre avant d'en acheter trois : un modèle compatible mal accepté se repère au premier mois.</li>
+            <li>Gardez les références récurrentes dans un mémo : c'est ce qui fait la différence entre un catalogue de 100 000 produits et une commande juste.</li>
+        </ul>
+        <blockquote><p>Un catalogue de 100 000 produits ne vous demande pas d'acheter plus. Il vous demande de savoir quelle référence vous remplacez.</p></blockquote>
+        <h2>En résumé</h2>
+        <p>Établissez la liste par famille, traitez l'encre et le papier en premier, gardez le mobilier pour une commande séparée, puis vérifiez le seuil de <strong>99 € HT</strong> avant de valider. Les prix, les remises et le seuil de livraison évoluent : la fiche produit fait foi au moment de la commande.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/aaa1Ia9AV86XWw68305UaoMiDYw1rXybmWiF4IW9nPswFgVqTf0xRZ1bBj_a_bx2VkQUId2yFvV0CzmPzGeZJmrA3_aLRp5_bPWkLsZKsOiXRA_c_c?url=https%3A%2F%2Fwww.welcomeoffice.com" target="_blank" rel="sponsored nofollow noopener">Voir la boutique Welcome Office</a></p>
+        </div>
+        <p>Les familles de produits et les conditions citées ici viennent des pages consultées sur la boutique. Les stocks et les tarifs changent : vérifiez la fiche avant de commander.</p>
+        <p style="font-size:13px;color:#888;">Welcomeoffice 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/aaa1Ia9AV86XWw68305UaoMiDYw1rXybmWiF4IW9nPswFgVqTf0xRZ1bBj_a_bx2VkQUId2yFvV0CzmPzGeZJmrA3_aLRp5_bPWkLsZKsOiXRA_c_c?url=https%3A%2F%2Fwww.welcomeoffice.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Petal Picks</h4>
+                <p>Gentle, independent reviews for beauty, style, home and wellness. Made for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Beauty &amp; Skin</a>
+                <a href="../index.html#cats-sec">Style &amp; Wardrobe</a>
+                <a href="../index.html#cats-sec">Home &amp; Comfort</a>
+                <a href="../index.html#cats-sec">Wellness &amp; Move</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Petal Picks. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

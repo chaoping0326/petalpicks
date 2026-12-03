@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>e.l.f. UK: the two thresholds that decide every basket | Petal Picks</title>
+    <meta name="description" content="Free shipping at £25 and a free lip gloss at £30 shape how an e.l.f. UK order should be built. What to put in the basket, and what to leave out.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --bg:#FFF6F9; --card:#fff; --ink:#3D2E44; --ink-soft:#6E5C72; --rose:#F27FB0; --rose-soft:#FFDCEA; --lav:#B49BE6; --lav-soft:#ECE6FF; --mint-soft:#DFF6EE; --peach-soft:#FFE9DC; --shadow:0 18px 40px rgba(186,140,180,.18); --t:all .3s cubic-bezier(.2,.8,.2,1); }
+        body { font-family:'Nunito',sans-serif; background:var(--bg); color:var(--ink); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Fredoka',sans-serif; font-weight:600; line-height:1.15; }
+        .container { max-width:1060px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:99; padding:14px 0; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; background:rgba(255,255,255,.78); backdrop-filter:blur(14px); border-radius:999px; padding:10px 12px 10px 24px; box-shadow:var(--shadow); }
+        .logo { font-family:'Fredoka',sans-serif; font-size:22px; font-weight:700; text-decoration:none; color:var(--ink); }
+        .logo span { color:var(--rose); }
+        .nav-links a { text-decoration:none; font-weight:700; font-size:14.5px; color:var(--ink-soft); padding:9px 16px; border-radius:999px; transition:var(--t); }
+        .nav-links a:hover { background:var(--rose-soft); color:var(--ink); }
+        .article { max-width:760px; margin:44px auto 0; }
+        .chip { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:13px; padding:7px 16px; border-radius:999px; background:var(--rose-soft); color:#b04d7c; margin-bottom:18px; }
+        .article h1 { font-size:44px; margin-bottom:24px; }
+        .article p { font-size:17px; color:var(--ink-soft); margin-bottom:20px; }
+        .article h2 { font-size:27px; margin:38px 0 14px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:9px; font-size:16px; }
+        .note { background:var(--lav-soft); border-radius:24px; padding:22px 26px; margin:28px 0; }
+        .note h4 { font-size:16px; margin-bottom:8px; color:#6a4db8; }
+        .note p { margin:0; font-size:15.5px; }
+        table { width:100%; border-collapse:separate; border-spacing:0; margin:26px 0; background:#fff; border-radius:20px; overflow:hidden; box-shadow:var(--shadow); }
+        th,td { padding:13px 16px; text-align:left; font-size:15px; }
+        th { background:var(--lav-soft); font-family:'Fredoka',sans-serif; font-weight:600; color:#5f45a0; }
+        td { border-top:1px solid #F1E9F3; }
+        .verdict { background:linear-gradient(135deg,#FFE3EF,#E9E2FF); border-radius:28px; padding:30px 32px; margin:34px 0; text-align:center; }
+        .verdict h4 { font-family:'Fredoka',sans-serif; font-size:14px; letter-spacing:1px; text-transform:uppercase; color:#7a5cc4; margin-bottom:6px; }
+        .verdict .n { font-family:'Fredoka',sans-serif; font-size:48px; font-weight:700; color:var(--rose); }
+        .verdict p { margin:12px 0 0; font-size:16px; color:var(--ink); }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin:34px 0; }
+        .pros,.cons { border-radius:26px; padding:26px; }
+        .pros { background:var(--mint-soft); }
+        .cons { background:var(--peach-soft); }
+        .pros h3,.cons h3 { font-size:18px; margin-bottom:14px; }
+        .pros h3 { color:#2e7d63; } .cons h3 { color:#c26a3c; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:8px; }
+        .cta { background:#fff; border-radius:30px; padding:40px 32px; margin:44px 0; text-align:center; box-shadow:var(--shadow); }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--ink-soft); font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:16px; text-decoration:none; padding:16px 36px; border-radius:999px; background:var(--rose); color:#fff; box-shadow:0 12px 26px rgba(242,127,176,.4); transition:var(--t); }
+        .btn:hover { transform:translateY(-3px); }
+        .related { margin-top:52px; }
+        .related h2 { font-size:22px; margin-bottom:18px; }
+        .related a { display:block; background:#fff; border-radius:18px; padding:16px 22px; margin-bottom:12px; text-decoration:none; font-family:'Fredoka',sans-serif; font-weight:600; color:var(--ink); box-shadow:var(--shadow); transition:var(--t); }
+        .related a:hover { transform:translateX(5px); color:var(--rose); }
+        footer { padding:52px 0 30px; margin-top:20px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:30px; }
+        .foot-col h4 { font-size:16px; margin-bottom:14px; }
+        .foot-col p,.foot-col a { color:var(--ink-soft); font-size:14.5px; }
+        .foot-col a { display:block; text-decoration:none; margin-bottom:9px; transition:var(--t); }
+        .foot-col a:hover { color:var(--rose); }
+        .copyright { text-align:center; color:var(--ink-soft); font-size:13px; padding-top:20px; border-top:1px solid rgba(180,155,230,.25); }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Petal<span>&picks</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="chip">Beauty</span>
+    <h1>e.l.f. UK: the two thresholds that decide every basket</h1>
+        <p>Two numbers decide almost every e.l.f. order in the UK, and neither of them is a discount code. Delivery is free from £25, and a £30 basket adds a lip gloss at no charge. The shelf underneath those numbers runs from £4 to £30, so the difference between a considered order and a forgettable one is usually one small item placed in the right slot.</p>
+        <h2>The two thresholds, read together</h2>
+        <p>The store states both offers plainly: shipping on us with orders £25 and over, and pick one lip gloss product with a £30+ purchase, no code needed at checkout. Stacked, they mean a £30 basket travels free and carries an extra gloss. A £24.99 basket pays delivery and carries nothing extra. The gap between those two carts is not £5 of product. It is £5, plus a delivery charge, plus a gloss, and that is the whole strategy in one sentence.</p>
+        <p>A third offer belongs to the same family: 15% off a first purchase. That one is worth holding back. Spend it on the order that already clears both thresholds, rather than on a small test order that forces a second delivery charge a fortnight later.</p>
+        <h2>What the price ladder looks like</h2>
+        <table>
+            <thead><tr><th>Price band</th><th>What it does in a basket</th><th>How to use it</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>£4–£6</td><td>The filler zone: small items that close a gap without inflating the order.</td><td>Use one, rarely three, to reach a threshold.</td></tr>
+            <tr>
+            <td>£7–£9</td><td>The gift tier, where the £9 Glow Reviver Lip Oil Glimmer in Candy Coded sits.</td><td>This is the band that makes a £30 basket feel generous.</td></tr>
+            <tr>
+            <td>£10–£12</td><td>Mid-range singles: primers, palettes, base products.</td><td>One of these plus two small items clears £30 without effort.</td></tr>
+            <tr>
+            <td>£25</td><td>The free-shipping line.</td><td>Below it, delivery quietly eats the saving.</td></tr>
+            <tr>
+            <td>£30</td><td>The free-lip-gloss line.</td><td>Aim here, not at £25.</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/6477Wc_bCB_av5uKDRL8FGpQeZ6A5bcNK3j2NcnZvPXr6Z86eBl4aJKYsE727p58baXLfXDSxyeX1Rr6FvRvaoIehRiOs4Y82WM8OHttSMrA_c_c?url=https%3A%2F%2Fwww.elfcosmetics.co.uk%2F" target="_blank" rel="sponsored nofollow noopener">Shop Elfcosmetics</a>.</p>
+        <p>The bands are wide because the catalogue is not priced in a straight line. What matters is not the exact figure on any one item but which band it lands in, and whether the item is doing a job. A £5 item that gets a basket from £26 to £31 earns its place. A £5 item bought alongside a £28 basket that was already complete earns nothing but clutter.</p>
+        <h2>Start with the base, then the colour</h2>
+        <p>"Shop All Primers" is given its own doorway on the homepage, and "Build Your Skin Routine" sits right beside it. That tells you how the range is organised: base first, colour second, gifts and seasonal sets last. For a basket built around a present, that order feels backwards, yet it is still the most reliable sequence. Choose the one base product the recipient will actually finish, then wrap colour around it, then let the free gloss fill the top of the box.</p>
+        <p>The peel story is the one that needs explaining. "WE REINVENTED THE PEEL" and "PEEL FOR SMOOTH FEELS" are the lines the page leads with, and the longest product description on it belongs to a long-wear, peel-off lip liner stain for sculpted lips. If you are buying for someone who does not follow the range, that is the item to describe in one sentence before you hand it over. A peel-off liner stain is not self-explanatory on the box.</p>
+        <h2>Where the advent calendar fits</h2>
+        <p>The express advent calendar is the seasonal item with the least flexibility. Its value is fixed at the moment of purchase: a set number of small pieces, arranged for someone who wants to try a bit of everything. It is a poor gift for a person with a settled routine and a good one for a teenager building a first drawer of makeup. Buy it early if you want it, because the format does not survive the season, and treat its listed price as the ceiling rather than the anchor of the basket.</p>
+        <h2>What to leave in the cart</h2>
+        <ul>
+            <li>A second lip gloss at the £9 tier, when the free one is already covering that job.</li>
+            <li>Duplicate base products: a spare primer is only a bargain if the first one is empty.</li>
+            <li>Full-size sets bought to reach £30. The threshold is triggered at £30, not scaled with it, so overshooting buys nothing extra.</li>
+            <li>Trend shades chosen for the packaging in a gift guide. The recipient's routine is a better filter than the campaign.</li>
+        </ul>
+        <h2>A basket that lands on the line</h2>
+        <p>One mid-range item at £12, a £9 gloss-tier piece, a £5 small item and a £4 add-on come to exactly £30. That basket pays no delivery, triggers the free gloss, and contains four distinct things rather than one expensive one. Swap the £12 item for an £11 one and the total drops to £29, which still clears shipping but loses the gloss; adding another £4 item to reach £33 recovers the gloss and costs more than the gloss is worth. The arithmetic is crude, and it is exactly the kind of crude arithmetic that keeps a gift order under control.</p>
+        <h2>If you are shopping the gift guide</h2>
+        <p>The gift guide, Holy Grail Gifts and the seasonal headings do the browsing for you, but they are organised around campaign themes rather than prices. Read them as a shortlist, then check each item against the two thresholds and the band table. "The more e.l.f., the merrier" is the honest description of the range: several small, specific pieces will beat one large purchase for almost any recipient, because the fun of the brand is in the variety rather than in a single hero product.</p>
+        <blockquote><p>The cheapest way to shop e.l.f. is not the biggest discount. It is the order that lands exactly on the two thresholds the store already publishes.</p></blockquote>
+        <h2>The order to place</h2>
+        <p>Build the base, add one piece of colour, close the gap with a single small item, and stop the moment the basket crosses £30. If it is a first order, apply the 15% and take the gloss. If it is not, the two thresholds are still the only discount that matters. Everything else on the homepage, from the gift guide to the advent calendar, is a way of choosing what goes in the box, not a reason to make the box bigger.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/6477Wc_bCB_av5uKDRL8FGpQeZ6A5bcNK3j2NcnZvPXr6Z86eBl4aJKYsE727p58baXLfXDSxyeX1Rr6FvRvaoIehRiOs4Y82WM8OHttSMrA_c_c?url=https%3A%2F%2Fwww.elfcosmetics.co.uk%2F" target="_blank" rel="sponsored nofollow noopener">Shop e.l.f. UK</a></p>
+        </div>
+        <p>A £30 basket, one free gloss, no delivery charge, four useful things inside. That is the version of an e.l.f. order worth repeating, and it is available to anyone who reads the two lines at the top of the site before adding anything to the cart.</p>
+        <p style="font-size:13px;color:#888;">Elfcosmetics 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/6477Wc_bCB_av5uKDRL8FGpQeZ6A5bcNK3j2NcnZvPXr6Z86eBl4aJKYsE727p58baXLfXDSxyeX1Rr6FvRvaoIehRiOs4Y82WM8OHttSMrA_c_c?url=https%3A%2F%2Fwww.elfcosmetics.co.uk%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Petal Picks</h4>
+                <p>Gentle, independent reviews for beauty, style, home and wellness. Made for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Beauty &amp; Skin</a>
+                <a href="../index.html#cats-sec">Style &amp; Wardrobe</a>
+                <a href="../index.html#cats-sec">Home &amp; Comfort</a>
+                <a href="../index.html#cats-sec">Wellness &amp; Move</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Petal Picks. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simon Miller: build one look, not five separate purchases | Petal Picks</title>
+    <meta name="description" content="The Simon Miller homepage sells an outfit, not a grid. How to read the embellished coat, the taffeta skirt and the tassel bags before buying any of them.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --bg:#FFF6F9; --card:#fff; --ink:#3D2E44; --ink-soft:#6E5C72; --rose:#F27FB0; --rose-soft:#FFDCEA; --lav:#B49BE6; --lav-soft:#ECE6FF; --mint-soft:#DFF6EE; --peach-soft:#FFE9DC; --shadow:0 18px 40px rgba(186,140,180,.18); --t:all .3s cubic-bezier(.2,.8,.2,1); }
+        body { font-family:'Nunito',sans-serif; background:var(--bg); color:var(--ink); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Fredoka',sans-serif; font-weight:600; line-height:1.15; }
+        .container { max-width:1060px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:99; padding:14px 0; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; background:rgba(255,255,255,.78); backdrop-filter:blur(14px); border-radius:999px; padding:10px 12px 10px 24px; box-shadow:var(--shadow); }
+        .logo { font-family:'Fredoka',sans-serif; font-size:22px; font-weight:700; text-decoration:none; color:var(--ink); }
+        .logo span { color:var(--rose); }
+        .nav-links a { text-decoration:none; font-weight:700; font-size:14.5px; color:var(--ink-soft); padding:9px 16px; border-radius:999px; transition:var(--t); }
+        .nav-links a:hover { background:var(--rose-soft); color:var(--ink); }
+        .article { max-width:760px; margin:44px auto 0; }
+        .chip { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:13px; padding:7px 16px; border-radius:999px; background:var(--rose-soft); color:#b04d7c; margin-bottom:18px; }
+        .article h1 { font-size:44px; margin-bottom:24px; }
+        .article p { font-size:17px; color:var(--ink-soft); margin-bottom:20px; }
+        .article h2 { font-size:27px; margin:38px 0 14px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:9px; font-size:16px; }
+        .note { background:var(--lav-soft); border-radius:24px; padding:22px 26px; margin:28px 0; }
+        .note h4 { font-size:16px; margin-bottom:8px; color:#6a4db8; }
+        .note p { margin:0; font-size:15.5px; }
+        table { width:100%; border-collapse:separate; border-spacing:0; margin:26px 0; background:#fff; border-radius:20px; overflow:hidden; box-shadow:var(--shadow); }
+        th,td { padding:13px 16px; text-align:left; font-size:15px; }
+        th { background:var(--lav-soft); font-family:'Fredoka',sans-serif; font-weight:600; color:#5f45a0; }
+        td { border-top:1px solid #F1E9F3; }
+        .verdict { background:linear-gradient(135deg,#FFE3EF,#E9E2FF); border-radius:28px; padding:30px 32px; margin:34px 0; text-align:center; }
+        .verdict h4 { font-family:'Fredoka',sans-serif; font-size:14px; letter-spacing:1px; text-transform:uppercase; color:#7a5cc4; margin-bottom:6px; }
+        .verdict .n { font-family:'Fredoka',sans-serif; font-size:48px; font-weight:700; color:var(--rose); }
+        .verdict p { margin:12px 0 0; font-size:16px; color:var(--ink); }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin:34px 0; }
+        .pros,.cons { border-radius:26px; padding:26px; }
+        .pros { background:var(--mint-soft); }
+        .cons { background:var(--peach-soft); }
+        .pros h3,.cons h3 { font-size:18px; margin-bottom:14px; }
+        .pros h3 { color:#2e7d63; } .cons h3 { color:#c26a3c; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:8px; }
+        .cta { background:#fff; border-radius:30px; padding:40px 32px; margin:44px 0; text-align:center; box-shadow:var(--shadow); }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--ink-soft); font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:16px; text-decoration:none; padding:16px 36px; border-radius:999px; background:var(--rose); color:#fff; box-shadow:0 12px 26px rgba(242,127,176,.4); transition:var(--t); }
+        .btn:hover { transform:translateY(-3px); }
+        .related { margin-top:52px; }
+        .related h2 { font-size:22px; margin-bottom:18px; }
+        .related a { display:block; background:#fff; border-radius:18px; padding:16px 22px; margin-bottom:12px; text-decoration:none; font-family:'Fredoka',sans-serif; font-weight:600; color:var(--ink); box-shadow:var(--shadow); transition:var(--t); }
+        .related a:hover { transform:translateX(5px); color:var(--rose); }
+        footer { padding:52px 0 30px; margin-top:20px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:30px; }
+        .foot-col h4 { font-size:16px; margin-bottom:14px; }
+        .foot-col p,.foot-col a { color:var(--ink-soft); font-size:14.5px; }
+        .foot-col a { display:block; text-decoration:none; margin-bottom:9px; transition:var(--t); }
+        .foot-col a:hover { color:var(--rose); }
+        .copyright { text-align:center; color:var(--ink-soft); font-size:13px; padding-top:20px; border-top:1px solid rgba(180,155,230,.25); }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Petal<span>&picks</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="chip">Sportswear</span>
+    <h1>Simon Miller: build one look, not five separate purchases</h1>
+        <p>Simon Miller's homepage does not open with a category grid. It opens with a look: an embellished coat, a sequin mule, a metal clutch and a taffeta skirt, priced apart and photographed together under a single “SHOP NOW” button. That is the argument of the whole store in one banner — the pieces are sold individually, but they are meant to be judged as an outfit. Shopping it like an ordinary multi-brand site, one item at a time, is how you end up with a coat that has nothing to sit next to.</p>
+        <h2>The shop is an outfit, not a catalogue</h2>
+        <p>The navigation lists Dresses, Bags, Tops, Shoes and Skirts as separate collections, and then immediately breaks that logic with edits: New Arrivals, The Holiday Collection, and a seasonal story called Candy Village that gets its own “SHOP NOW” tile several times over. The merchandising is telling you something useful. Categories exist so you can find a replacement; edits exist so you can buy a whole look. If you are shopping for one specific thing — a bag, a pair of shoes — use the category. If you are shopping because you liked the banner, stay in the edit, because that is where the pieces were chosen to work together.</p>
+        <h2>Six pieces and what each one needs</h2>
+        <table>
+            <thead><tr><th>Piece</th><th>Type</th><th>Works with</th><th>Watch out</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Esme Embellished Coat, Lemon Yellow</td><td>Outerwear</td><td>a plain base in black or cream</td><td>reads as evening only, so it is one coat not a daily coat</td></tr>
+            <tr>
+            <td>Effie Taffeta Skirt, Chartreuse</td><td>Skirts</td><td>a fitted knit or a cropped top</td><td>taffeta holds volume at the hip, so check the seat</td></tr>
+            <tr>
+            <td>Gianna Taffeta Tassel Mini Dress, Black Multi</td><td>Dresses</td><td>the metal clutch and a plain shoe</td><td>tassels and embellishment compete if you add more</td></tr>
+            <tr>
+            <td>Sequined Arrow Mule, Chestnut Silver</td><td>Shoes</td><td>cropped hems and bare ankles</td><td>with a metallic clutch it is one shine too many</td></tr>
+            <tr>
+            <td>Metal Concha Clutch, Silver</td><td>Bags</td><td>the mule, and a matte outfit</td><td>hard shell, so check it takes your phone</td></tr>
+            <tr>
+            <td>Carved Fish Bag, Lucky Red</td><td>Bags</td><td>an all-black outfit, as the only colour</td><td>a novelty shape that dates faster than the coat</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/d944fCjp5xEu4UKX0ATYIttON_aiB_buP36N7WxC7g7gg0DXy0aJeV5rzbdm76aLrCUBj5hFz6X7p3skIjCUUCmUWdUnYrhy7CsLI1yIlRhA_c_c?url=https%3A%2F%2Fwww.simonmillerusa.com" target="_blank" rel="sponsored nofollow noopener">Shop Simonmillerusa</a>.</p>
+        <p>Each piece is strong on its own, and each one has a condition attached. The coat needs a quiet base. The skirt needs a tight top. The mule needs a hem that shows the ankle. The clutch needs a matte outfit to sit against. Nothing here is difficult to wear; the difficulty is that these pieces do not combine at random, which is why the homepage photographs them in fixed groups.</p>
+        <h2>The materials tell you the season</h2>
+        <p>Four materials run through the range and each behaves differently. Taffeta — the Effie skirt, the Gianna mini dress — holds a shape and makes noise when you move, so it is for occasions and small rooms rather than a commute. Velvet, in the Moxie jacket, presses flat where a bag strap sits. Faux leather, in the Nora fringe dress, is the most forgiving of the three in rain and the least forgiving in heat. Sequin and metallic yarn, on the mule and the Roni tassel sweater, catch light and also catch on knitwear. Buy two pieces from the same material family and you get a set; buy across families and you get contrast.</p>
+        <h2>Tassels are the house signature, and the constraint</h2>
+        <p>Tassels appear on the Gianna dress, the Tassel Boxy Clutch and the Roni sweater, and they are the fastest way to recognise the brand in a room. They are also the fastest way to overdo an outfit. A tasselled bag with a tasselled dress is a costume; a tasselled bag with a plain coat is a signature. The same applies to the concha hardware on the Metal Concha Clutch — shell-shaped metal reads best when nothing else on you is metal. The rule for this store is one loud element per outfit, and the rest of the look built to support it.</p>
+        <h2>Lengths, sizes and the fitting you cannot do online</h2>
+        <p>The two things you cannot judge from a styled photograph are length and swing. A mini dress with tassels behaves differently on a 5'2" frame than on a 5'10" one, and a flared skirt that looks cropped on the model may sit at the knee on you. Before ordering, read the stated length and composition on the product page, and check whether the piece is lined — taffeta and velvet almost always need it, faux leather rarely does. Then decide the return plan before the parcel arrives.</p>
+        <ul>
+            <li>Shop the edit, not the category, if you liked the banner: the pieces were chosen to go together.</li>
+            <li>Buy one loud piece per outfit — the tassel bag or the embellished coat, not both.</li>
+            <li>Check the length on the product page before you judge the fit from the photograph.</li>
+            <li>Keep the receipt plan explicit: outerwear and occasion dresses are the two categories most often returned unworn.</li>
+            <li>Ignore the size on the label and use the stated measurements — velvet and taffeta have almost no give.</li>
+        </ul>
+        <h2>What not to buy first</h2>
+        <p>Three pieces are the wrong entry point. The Esme embellished coat is the most distinctive thing on the site and the least versatile — it needs a wardrobe that can support it, not a wardrobe it has to carry. The Carved Fish Bag is the most seasonal; a novelty shape in Lucky Red will look like a different decision in February. And the sequin mule is the piece most likely to be worn once, because a sequinned shoe with a metallic bag and a taffeta dress is three occasions on one evening.</p>
+        <blockquote><p>The homepage is not selling ten products. It is selling one outfit and letting you buy it in instalments.</p></blockquote>
+        <h2>The order that works</h2>
+        <p>If you want the brand's look without the whole bill, build it in this sequence. First a base you already own — black, fitted, quiet. Then the piece that carries the outfit, which for most people is the bag, because a bag survives weight changes and seasons. Then the shoe, once you know which hem you will wear it with. Then the outerwear, and only when you have somewhere to wear it. That order keeps every purchase usable with something you already have.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/d944fCjp5xEu4UKX0ATYIttON_aiB_buP36N7WxC7g7gg0DXy0aJeV5rzbdm76aLrCUBj5hFz6X7p3skIjCUUCmUWdUnYrhy7CsLI1yIlRhA_c_c?url=https%3A%2F%2Fwww.simonmillerusa.com" target="_blank" rel="sponsored nofollow noopener">Shop Simon Miller</a></p>
+        </div>
+        <p>Pieces, materials and collection names here come from the current homepage and its product tiles; prices sit on each product page and change with the season, so the figure at checkout is the one that applies. Fit claims come from stated measurements, not from styled images.</p>
+        <p style="font-size:13px;color:#888;">Simonmillerusa 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/d944fCjp5xEu4UKX0ATYIttON_aiB_buP36N7WxC7g7gg0DXy0aJeV5rzbdm76aLrCUBj5hFz6X7p3skIjCUUCmUWdUnYrhy7CsLI1yIlRhA_c_c?url=https%3A%2F%2Fwww.simonmillerusa.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Petal Picks</h4>
+                <p>Gentle, independent reviews for beauty, style, home and wellness. Made for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Beauty &amp; Skin</a>
+                <a href="../index.html#cats-sec">Style &amp; Wardrobe</a>
+                <a href="../index.html#cats-sec">Home &amp; Comfort</a>
+                <a href="../index.html#cats-sec">Wellness &amp; Move</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Petal Picks. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

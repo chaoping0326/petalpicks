@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valmont: Match the Routine Step to the Product Line | Petal Picks</title>
+    <meta name="description" content="Valmont sells four energizing icons, each in a different routine position. Read the step and the skin type first, and the list gets shorter and cheaper.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --bg:#FFF6F9; --card:#fff; --ink:#3D2E44; --ink-soft:#6E5C72; --rose:#F27FB0; --rose-soft:#FFDCEA; --lav:#B49BE6; --lav-soft:#ECE6FF; --mint-soft:#DFF6EE; --peach-soft:#FFE9DC; --shadow:0 18px 40px rgba(186,140,180,.18); --t:all .3s cubic-bezier(.2,.8,.2,1); }
+        body { font-family:'Nunito',sans-serif; background:var(--bg); color:var(--ink); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Fredoka',sans-serif; font-weight:600; line-height:1.15; }
+        .container { max-width:1060px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:99; padding:14px 0; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; background:rgba(255,255,255,.78); backdrop-filter:blur(14px); border-radius:999px; padding:10px 12px 10px 24px; box-shadow:var(--shadow); }
+        .logo { font-family:'Fredoka',sans-serif; font-size:22px; font-weight:700; text-decoration:none; color:var(--ink); }
+        .logo span { color:var(--rose); }
+        .nav-links a { text-decoration:none; font-weight:700; font-size:14.5px; color:var(--ink-soft); padding:9px 16px; border-radius:999px; transition:var(--t); }
+        .nav-links a:hover { background:var(--rose-soft); color:var(--ink); }
+        .article { max-width:760px; margin:44px auto 0; }
+        .chip { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:13px; padding:7px 16px; border-radius:999px; background:var(--rose-soft); color:#b04d7c; margin-bottom:18px; }
+        .article h1 { font-size:44px; margin-bottom:24px; }
+        .article p { font-size:17px; color:var(--ink-soft); margin-bottom:20px; }
+        .article h2 { font-size:27px; margin:38px 0 14px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:9px; font-size:16px; }
+        .note { background:var(--lav-soft); border-radius:24px; padding:22px 26px; margin:28px 0; }
+        .note h4 { font-size:16px; margin-bottom:8px; color:#6a4db8; }
+        .note p { margin:0; font-size:15.5px; }
+        table { width:100%; border-collapse:separate; border-spacing:0; margin:26px 0; background:#fff; border-radius:20px; overflow:hidden; box-shadow:var(--shadow); }
+        th,td { padding:13px 16px; text-align:left; font-size:15px; }
+        th { background:var(--lav-soft); font-family:'Fredoka',sans-serif; font-weight:600; color:#5f45a0; }
+        td { border-top:1px solid #F1E9F3; }
+        .verdict { background:linear-gradient(135deg,#FFE3EF,#E9E2FF); border-radius:28px; padding:30px 32px; margin:34px 0; text-align:center; }
+        .verdict h4 { font-family:'Fredoka',sans-serif; font-size:14px; letter-spacing:1px; text-transform:uppercase; color:#7a5cc4; margin-bottom:6px; }
+        .verdict .n { font-family:'Fredoka',sans-serif; font-size:48px; font-weight:700; color:var(--rose); }
+        .verdict p { margin:12px 0 0; font-size:16px; color:var(--ink); }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin:34px 0; }
+        .pros,.cons { border-radius:26px; padding:26px; }
+        .pros { background:var(--mint-soft); }
+        .cons { background:var(--peach-soft); }
+        .pros h3,.cons h3 { font-size:18px; margin-bottom:14px; }
+        .pros h3 { color:#2e7d63; } .cons h3 { color:#c26a3c; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:8px; }
+        .cta { background:#fff; border-radius:30px; padding:40px 32px; margin:44px 0; text-align:center; box-shadow:var(--shadow); }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--ink-soft); font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:16px; text-decoration:none; padding:16px 36px; border-radius:999px; background:var(--rose); color:#fff; box-shadow:0 12px 26px rgba(242,127,176,.4); transition:var(--t); }
+        .btn:hover { transform:translateY(-3px); }
+        .related { margin-top:52px; }
+        .related h2 { font-size:22px; margin-bottom:18px; }
+        .related a { display:block; background:#fff; border-radius:18px; padding:16px 22px; margin-bottom:12px; text-decoration:none; font-family:'Fredoka',sans-serif; font-weight:600; color:var(--ink); box-shadow:var(--shadow); transition:var(--t); }
+        .related a:hover { transform:translateX(5px); color:var(--rose); }
+        footer { padding:52px 0 30px; margin-top:20px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:30px; }
+        .foot-col h4 { font-size:16px; margin-bottom:14px; }
+        .foot-col p,.foot-col a { color:var(--ink-soft); font-size:14.5px; }
+        .foot-col a { display:block; text-decoration:none; margin-bottom:9px; transition:var(--t); }
+        .foot-col a:hover { color:var(--rose); }
+        .copyright { text-align:center; color:var(--ink-soft); font-size:13px; padding-top:20px; border-top:1px solid rgba(180,155,230,.25); }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Petal<span>&picks</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="chip">Skincare</span>
+    <h1>Valmont: Match the Routine Step to the Product Line</h1>
+        <p>A <strong>Valmont</strong> basket usually starts with the wrong question. People ask which cream is best before they have asked which step is missing, and the homepage quietly answers the second question: four products sit under one line about iconic energizing solutions, and each belongs to a different point in a routine. Read the step first and the list gets short. Read the bottle first and the basket gets expensive without getting better.</p>
+        <h2>The Step Comes Before the Product</h2>
+        <p>A routine is a sequence, not a collection: cleanse, tone, treat, moisturise, and once or twice a week a mask. Five positions, and most shelves are already full at three of them. So the useful question is not what to add but where the gap is. Skin that feels tight after washing and shiny by noon usually has a hydration gap, and the answer to that is a cream, not a stronger serum. Skin whose complaint is texture and dullness has a renewal gap, which is a weekly job rather than a daily one. Skin where make-up settles into fine lines by mid-afternoon has a plumping gap. Three complaints, three different positions, and the four products on the page do not all answer the same one.</p>
+        <h2>Four Products, Four Positions</h2>
+        <p>The table is the shortest version of the page. Products are named as the site names them, and the routine position decides the order of purchase. Prices on the individual product pages are the only figures worth trusting.</p>
+        <table>
+            <thead><tr><th>Routine position</th><th>Product</th><th>What it is</th><th>Buy it when</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>1. Tone</td><td>Vital Falls</td><td>A vitalizing and softening toner, the step between cleansing and treating</td><td>Skin feels tight after cleansing, or the next product sits on top of the skin instead of sinking in</td></tr>
+            <tr>
+            <td>2. Treat</td><td>Moisturizing Booster</td><td>A plumping hydrating serum, the layer that carries water into the routine</td><td>Fine lines look deeper than they are, or make-up settles into texture by mid-afternoon</td></tr>
+            <tr>
+            <td>3. Moisturise</td><td>Hydra3 Regenetic</td><td>A total hydration anti-aging cream, the sealing step</td><td>A serum is already in place and comfort still runs out by evening</td></tr>
+            <tr>
+            <td>4. Renew, weekly</td><td>Prime Renewing Pack</td><td>An instant radiance-replenishing mask, a top-up rather than a daily step</td><td>The complaint is dullness and texture rather than dryness</td></tr>
+            <tr>
+            <td>Before step one</td><td>V-Skin Diagnosis</td><td>The site's guided diagnosis, which ends in a suggested routine</td><td>Before the first order, not after the fourth</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/28c5F6LmxDzpX1wfnuai1rXTS076pXU4samQZO4u5HvWdrTgwIzvw786KxJeAJFg8OELQVPvCJExnbaKvLLmzIKYcA0cgfyqcAflhGsQDw_c_c?url=https%3A%2F%2Fwww.valmontcosmetics.com" target="_blank" rel="sponsored nofollow noopener">Shop Valmont</a>.</p>
+        <h2>Skin Type Decides Which Two of the Four</h2>
+        <p>Nobody needs all four at once, whatever the set photography suggests. Dry and dehydrated skin gets the most from the booster and the cream, because both are about water and both are used daily; the toner becomes optional and the mask a monthly treat. Combination skin that turns oily through the T-zone tends to do better with the toner and the mask, keeping the daily cream light. Skin more concerned with firmness than with shine tends to want the cream and the serum, with the mask as the step that makes the other two look as if they are working. The claim is not that one product is better, but that two well-chosen positions do more for a face than four competing for the same one.</p>
+        <p>There is a cheap way to test that. Find the product you already own and like in the table, and ask what the position next to it is. If the space is empty, that is the purchase. If it is already filled by another brand, the honest answer is that Valmont is a replacement, and replacements wait until the current bottle is finished.</p>
+        <h2>What the Diagnosis Is For</h2>
+        <p>The page offers <strong>V-Skin Diagnosis</strong> and names it twice, which is a fair hint about intended use: it belongs before the basket, not after it. Treat it as a structured set of questions rather than an oracle — how the skin behaves by midday, how it reacts to something new, what the actual complaint is in plain words. The value is in the order it imposes. A diagnosis that says start with a toner and add a serum in a month is worth more than a list of eleven products, because it gives the routine somewhere to go and a way to tell whether it arrived.</p>
+        <p>Two housekeeping notes before checkout. Set the shipping location and the language first: the storefront is split into regions, and assortment and pricing follow that selector, so a basket built before it can look different at the end. And if a delivery is late, read the order status in the account area; that page is where the store keeps it.</p>
+        <h2>Four Things Not to Buy First</h2>
+        <ul>
+            <li>A second serum. Two serums layered together are a chemistry experiment; one serum plus one cream is a routine. Add the second only when the first has been used long enough to judge, which means a month, not a week.</li>
+            <li>The mask as a starter. A weekly mask on top of a routine with no daily moisturiser is decoration. It is the fourth purchase, not the first.</li>
+            <li>A full set because it looks cheaper per bottle. Sets pay off only when every position inside them is a position you were going to fill. If two of the four duplicate what is already on the shelf, the saving is arithmetic on paper.</li>
+            <li>Two sizes of the same thing at once. A travel size to test, bought together with the full size, tells you nothing about which one your skin reacted to.</li>
+        </ul>
+        <h2>The Order to Buy In, If You Buy Slowly</h2>
+        <p>If the budget covers one product a month, the sequence is toner, serum, cream, mask — with one exception. When the complaint is dryness rather than dullness, start with the cream and let the toner wait. That exception is most of the skill. The rest is patience: four to six weeks per position, no two new products in the same fortnight, and a note on the phone about what actually changed. A routine that gets judged can be corrected; one that is only accumulated cannot.</p>
+        <blockquote><p>Buy the position, not the product. Four icons are four different jobs, and a routine with a hole in it is not fixed by a fifth bottle doing the same job as the second.</p></blockquote>
+        <h2>A Four-Product Routine, Written Out</h2>
+        <p>Morning: cleanse, Vital Falls, Moisturizing Booster, Hydra3 Regenetic, then sun protection from whatever brand you already trust, because the page does not pretend to replace that step. Evening: cleanse, toner, serum, cream, and on one chosen night the Prime Renewing Pack instead of the serum. That is a full routine built from four products, and it is deliberately boring. Boring is what a routine looks like when it works. If after six weeks the skin still reads as dull, the missing position is renewal, not another cream; if it reads as tight, the missing position is water, and the booster is already the answer. The four products are not a range to collect. They are a sequence with four slots, and the correct number to own at the start is two.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/28c5F6LmxDzpX1wfnuai1rXTS076pXU4samQZO4u5HvWdrTgwIzvw786KxJeAJFg8OELQVPvCJExnbaKvLLmzIKYcA0cgfyqcAflhGsQDw_c_c?url=https%3A%2F%2Fwww.valmontcosmetics.com" target="_blank" rel="sponsored nofollow noopener">Shop Valmont</a></p>
+        </div>
+        <p>Start with the two positions your skin is actually complaining about, give them six weeks, and let the third purchase be decided by the mirror rather than by the homepage. The diagnosis, the shipping selector and the order history cost nothing to use before the first bottle. The products will still be there next month, at whatever the page then says they cost.</p>
+        <p style="font-size:13px;color:#888;">Valmont 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/28c5F6LmxDzpX1wfnuai1rXTS076pXU4samQZO4u5HvWdrTgwIzvw786KxJeAJFg8OELQVPvCJExnbaKvLLmzIKYcA0cgfyqcAflhGsQDw_c_c?url=https%3A%2F%2Fwww.valmontcosmetics.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Petal Picks</h4>
+                <p>Gentle, independent reviews for beauty, style, home and wellness. Made for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Beauty &amp; Skin</a>
+                <a href="../index.html#cats-sec">Style &amp; Wardrobe</a>
+                <a href="../index.html#cats-sec">Home &amp; Comfort</a>
+                <a href="../index.html#cats-sec">Wellness &amp; Move</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Petal Picks. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

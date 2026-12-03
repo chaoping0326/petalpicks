@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pracovní oblečení: nakupovat podle profese, ne podle katalogu | Petal Picks</title>
+    <meta name="description" content="Jak vybrat pracovní oblečení a obuv: začněte profesí a obuví, ověřte normy a vrstvení, potisk firemního loga řešte až nakonec.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --bg:#FFF6F9; --card:#fff; --ink:#3D2E44; --ink-soft:#6E5C72; --rose:#F27FB0; --rose-soft:#FFDCEA; --lav:#B49BE6; --lav-soft:#ECE6FF; --mint-soft:#DFF6EE; --peach-soft:#FFE9DC; --shadow:0 18px 40px rgba(186,140,180,.18); --t:all .3s cubic-bezier(.2,.8,.2,1); }
+        body { font-family:'Nunito',sans-serif; background:var(--bg); color:var(--ink); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Fredoka',sans-serif; font-weight:600; line-height:1.15; }
+        .container { max-width:1060px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:99; padding:14px 0; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; background:rgba(255,255,255,.78); backdrop-filter:blur(14px); border-radius:999px; padding:10px 12px 10px 24px; box-shadow:var(--shadow); }
+        .logo { font-family:'Fredoka',sans-serif; font-size:22px; font-weight:700; text-decoration:none; color:var(--ink); }
+        .logo span { color:var(--rose); }
+        .nav-links a { text-decoration:none; font-weight:700; font-size:14.5px; color:var(--ink-soft); padding:9px 16px; border-radius:999px; transition:var(--t); }
+        .nav-links a:hover { background:var(--rose-soft); color:var(--ink); }
+        .article { max-width:760px; margin:44px auto 0; }
+        .chip { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:13px; padding:7px 16px; border-radius:999px; background:var(--rose-soft); color:#b04d7c; margin-bottom:18px; }
+        .article h1 { font-size:44px; margin-bottom:24px; }
+        .article p { font-size:17px; color:var(--ink-soft); margin-bottom:20px; }
+        .article h2 { font-size:27px; margin:38px 0 14px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:9px; font-size:16px; }
+        .note { background:var(--lav-soft); border-radius:24px; padding:22px 26px; margin:28px 0; }
+        .note h4 { font-size:16px; margin-bottom:8px; color:#6a4db8; }
+        .note p { margin:0; font-size:15.5px; }
+        table { width:100%; border-collapse:separate; border-spacing:0; margin:26px 0; background:#fff; border-radius:20px; overflow:hidden; box-shadow:var(--shadow); }
+        th,td { padding:13px 16px; text-align:left; font-size:15px; }
+        th { background:var(--lav-soft); font-family:'Fredoka',sans-serif; font-weight:600; color:#5f45a0; }
+        td { border-top:1px solid #F1E9F3; }
+        .verdict { background:linear-gradient(135deg,#FFE3EF,#E9E2FF); border-radius:28px; padding:30px 32px; margin:34px 0; text-align:center; }
+        .verdict h4 { font-family:'Fredoka',sans-serif; font-size:14px; letter-spacing:1px; text-transform:uppercase; color:#7a5cc4; margin-bottom:6px; }
+        .verdict .n { font-family:'Fredoka',sans-serif; font-size:48px; font-weight:700; color:var(--rose); }
+        .verdict p { margin:12px 0 0; font-size:16px; color:var(--ink); }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin:34px 0; }
+        .pros,.cons { border-radius:26px; padding:26px; }
+        .pros { background:var(--mint-soft); }
+        .cons { background:var(--peach-soft); }
+        .pros h3,.cons h3 { font-size:18px; margin-bottom:14px; }
+        .pros h3 { color:#2e7d63; } .cons h3 { color:#c26a3c; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:8px; }
+        .cta { background:#fff; border-radius:30px; padding:40px 32px; margin:44px 0; text-align:center; box-shadow:var(--shadow); }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--ink-soft); font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:16px; text-decoration:none; padding:16px 36px; border-radius:999px; background:var(--rose); color:#fff; box-shadow:0 12px 26px rgba(242,127,176,.4); transition:var(--t); }
+        .btn:hover { transform:translateY(-3px); }
+        .related { margin-top:52px; }
+        .related h2 { font-size:22px; margin-bottom:18px; }
+        .related a { display:block; background:#fff; border-radius:18px; padding:16px 22px; margin-bottom:12px; text-decoration:none; font-family:'Fredoka',sans-serif; font-weight:600; color:var(--ink); box-shadow:var(--shadow); transition:var(--t); }
+        .related a:hover { transform:translateX(5px); color:var(--rose); }
+        footer { padding:52px 0 30px; margin-top:20px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:30px; }
+        .foot-col h4 { font-size:16px; margin-bottom:14px; }
+        .foot-col p,.foot-col a { color:var(--ink-soft); font-size:14.5px; }
+        .foot-col a { display:block; text-decoration:none; margin-bottom:9px; transition:var(--t); }
+        .foot-col a:hover { color:var(--rose); }
+        .copyright { text-align:center; color:var(--ink-soft); font-size:13px; padding-top:20px; border-top:1px solid rgba(180,155,230,.25); }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Petal<span>&picks</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="chip">Lifestyle</span>
+    <h1>Pracovní oblečení: nakupovat podle profese, ne podle katalogu</h1>
+        <p>Pracovní oděv se nevybírá podle toho, co se líbí, ale podle toho, co vydrží směnu. Na e-shopu s širokým sortimentem pro všechny profese to platí dvojnásob: čím větší nabídka, tím snáz se stane, že košík naplníte bundami a mikinami, a nakonec zjistíte, že chybí to jediné, co jste potřebovali — obuv, ve které se dá stát osm hodin. Následující postup je o pořadí, ne o konkrétních kusech.</p>
+        <h2>Nejdřív profese, potom katalog</h2>
+        <p>Sortiment je rozdělený podle kategorií, ale skutečný filtr je jiný: kde budete pracovat a co tam na vás bude působit. Dílna, stavba, chladírenský provoz, sklad s vysokozdvižnými vozíky, servis elektroniky — každé z těchto prostředí má jiný nárok na viditelnost, na ochranu a na to, jak často se oděv pere. Napište si tři věty: kde pracuji, co tam hrozí, jak dlouho jsem venku. Teprve potom otevírejte kategorie.</p>
+        <p>Tím se vyhnete nejčastější chybě, kterou je nákup podle názvu. Výstražná bunda v žluto-modré kombinaci je skvělá věc — pokud pracujete tam, kde je viditelnost potřeba. Ve vnitřním provozu je to jen světlý kus oblečení, který se rychle ušpiní a hůř se čistí.</p>
+        <h2>Obuv rozhoduje o všem ostatním</h2>
+        <p>Z celého nákupu je obuv nejméně odpustitelná položka. Špatná bunda se dá převléknout, špatná obuv se projeví po páté hodině a už se s tím nic nenadělá. Sortiment tu má jasné značení: bezpečnostní obuv s označením S3S, polobotky v provedení ESD pro práci s elektronikou, zimní varianta do chladu. Právě tohle označení je první věc, kterou je potřeba u sebe zkontrolovat, ne poslední.</p>
+        <p>Zimní provedení a běžné provedení nejsou dva stupně kvality, ale dvě různé věci. Zimní obuv v temperovaném skladu znamená nohu v teple tam, kde to není potřeba. Letní obuv venku v lednu znamená prochladlé prsty a ztuhlý krok, který je sám o sobě riziko. Kupujte podle toho, kde budete v lednu opravdu stát.</p>
+        <h2>Co ověřit před objednávkou</h2>
+        <table>
+            <thead><tr><th>Co ověřit</th><th>Proč to rozhoduje</th><th>Kdy je to klíčové</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Označení obuvi (S3S, ESD)</td><td>Určuje, jestli obuv obstojí v konkrétním provozu</td><td>Vždy, u obuvi jako u první položky</td></tr>
+            <tr>
+            <td>Střih a velikost</td><td>Pracovní oděv se nosí přes další vrstvy, ne na tričko</td><td>Když pod bundu potřebujete mikinu</td></tr>
+            <tr>
+            <td>Viditelnost</td><td>Musí být vidět za šera, deště a mlhy</td><td>Když pracujete u cesty, na stavbě nebo v provozu s vozíky</td></tr>
+            <tr>
+            <td>Voděodolnost bundy</td><td>Rozhoduje, kolik hodin venku vydržíte v suchu</td><td>Když jste venku celou směnu, ne cestou z auta</td></tr>
+            <tr>
+            <td>Možnost potisku loga</td><td>Logo na oděvu je samostatná zakázka s vlastním termínem</td><td>Když objednáváte pro tým nebo firmu</td></tr>
+            <tr>
+            <td>Vrácení do 30 dnů</td><td>Umožňuje vyzkoušet velikost bez rizika</td><td>Když objednáváte velikost poprvé</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/a8f0AuMSMJBRCMoUGyTkLZSOR2ohTPiYSdFLyVoBxZ_bcEoehiqeVK1vxH6nsR0_brzus3aynaxcybQ0tdbW_aUXqZH96rF1XMXhUS_asV5XPA_c_c?url=https%3A%2F%2Fwww.rucedozadu.cz%2F" target="_blank" rel="sponsored nofollow noopener">Shop Rucedozadu</a>.</p>
+        <p>Drobné položky mají vlastní logiku. Rukavice se kupují ve dvou párech na sezónu, protože jedna se vždy ztratí nebo promočí. Vesta přes bundu je levnější způsob, jak zvýšit viditelnost, než kupovat druhou výstražnou bundu. Cena doplňků je nízká, ale jejich absence dokáže zastavit práci víc než cokoli jiného.</p>
+        <h2>Vrstvení: zima není jedna bunda</h2>
+        <p>Zimní pracovní oděv funguje jako soustava vrstev, ne jako jeden tlustý kus. Spodní vrstva odvádí pot, střední drží teplo, svrchní chrání před větrem a vodou. Proto se v nabídce potkávají zimní bundy, třívrstvé laminátové bundy a softshellové kusy vedle sebe — nejsou to konkurenti, ale různé pozice v té soustavě. Pokud koupíte jen jednu bundu a nic pod ni, budete v ní v prosinci mrznout a v březnu se potit.</p>
+        <p>Praktický důsledek pro objednávku je ten, že velikost se neurčuje podle postavy, ale podle toho, co pod oděvem skutečně nosíte. Změřte se v tom, v čem budete pracovat, nebo si vezměte míry o jednu vrstvu výš. Vrácení do 30 dnů je záchranná síť, ne plán — objednat dvě velikosti a jednu vrátit je rozumné jen tehdy, když víte, že vrácení opravdu proběhne.</p>
+        <h2>Firemní logo a týmová objednávka</h2>
+        <p>Pokud objednáváte pro partu, pořadí se mění. Nejdřív se rozhodne, kdo co dostane a v jaké velikosti, potom se vybere oděv, který jde potisknout, a teprve nakonec se řeší samotný potisk. Opačný postup — vybrat oděv, nechat potisknout a pak zjistit, že dvě velikosti chybí — je nejdražší varianta, protože potištěný kus už vrátit nelze.</p>
+        <p>U větší objednávky se vyplatí držet jednotný střih napříč profesemi, ne jednotný kus. Skladník a elektrikář nepotřebují stejnou bundu, ale je dobré, aby měli stejnou barvu a stejné logo. Tým, kde každý vypadá jinak, působí u zákazníka jako náhodná parta, i když odvádí stejně dobrou práci.</p>
+        <h2>Doprava, vrácení a co z toho plyne</h2>
+        <p>E-shop uvádí dopravu v ČR zdarma, vrácení nebo výměnu do 30 dnů a věrnostní odměny. První dvě věci mají přímý dopad na to, jak objednávat: doprava zdarma znamená, že nemá smysl skládat objednávku na etapy, a 30 dnů znamená, že velikost lze vyzkoušet doma v klidu. Věrnostní odměny jsou příjemný doplněk, ale nemají rozhodovat o tom, co si koupíte — odměna za nákup, který jste nepotřebovali, není odměna.</p>
+        <blockquote><p>Kupujte obuv podle provozu a oblečení podle vrstev. Značka na bundě práci nezastane.</p></blockquote>
+        <h2>Co patří do košíku jako první</h2>
+        <ul>
+            <li>Obuv jako první položka, vybraná podle označení a podle toho, kde v lednu skutečně stojíte.</li>
+            <li>Jedna svrchní vrstva odpovídající počasí, ne jedna bunda na celý rok.</li>
+            <li>Střední vrstva, kterou lze sundat, když se směna oteplí nebo se zvedne výkon.</li>
+            <li>Rukavice, které jdou použít i na jemnou práci, ne jen na hrubou manipulaci.</li>
+            <li>Kalhoty s pásem, který sedí i s druhou vrstvou pod sebou.</li>
+            <li>Vesta pro viditelnost tam, kde stačí vesta, místo druhé výstražné bundy.</li>
+            <li>Logo až jako poslední, až když sedí velikosti i střihy.</li>
+        </ul>
+        <h2>Co nekupovat</h2>
+        <p>Nekupujte celou sadu najednou. Pracovní oděv se opotřebovává nerovnoměrně a sada složená v jednom dni obvykle obsahuje jednu položku, kterou nikdy nenosíte. Nekupujte výstražné kusy, pokud je nepotřebujete. Nekupujte obuv bez vyzkoušení ve velikosti, kterou jste u této značky ještě neměli. A nekupujte zimní vybavení v lednu — v lednu se kupuje to, co zbylo.</p>
+        <p>Sekce Novinky a Doporučujeme jsou řazené podle data nebo podle obchodu, ne podle vaší potřeby. Projít je má smysl jednou, na začátku, kdy hledáte inspiraci; při samotné objednávce už jen zdržují. Rozhodnutí o tom, co potřebujete, má vzniknout dřív, než otevřete e-shop.</p>
+        <h2>Rozumné pořadí nákupu</h2>
+        <p>Napište si, kde pracujete a co tam hrozí. Vyberte obuv podle označení a podle ročního období. Potom řešte vrstvy — spodní, střední, svrchní — a velikost určete podle toho, co pod oděvem nosíte. Nakonec přidejte doplňky, rukavice a drobnosti, a teprve u týmové objednávky řešte logo. Ceny a dostupnost se mění, takže aktuální údaje najdete na stránce konkrétního produktu.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/a8f0AuMSMJBRCMoUGyTkLZSOR2ohTPiYSdFLyVoBxZ_bcEoehiqeVK1vxH6nsR0_brzus3aynaxcybQ0tdbW_aUXqZH96rF1XMXhUS_asV5XPA_c_c?url=https%3A%2F%2Fwww.rucedozadu.cz%2F" target="_blank" rel="sponsored nofollow noopener">Přejít do obchodu Rucedozadu</a></p>
+        </div>
+        <p>Názvy produktových řad, označení obuvi, kategorie a podmínky dopravy a vrácení pocházejí ze stránek obchodu. Pořadí nákupu a doporučení k vrstvení jsou redakční.</p>
+        <p style="font-size:13px;color:#888;">Rucedozadu 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/a8f0AuMSMJBRCMoUGyTkLZSOR2ohTPiYSdFLyVoBxZ_bcEoehiqeVK1vxH6nsR0_brzus3aynaxcybQ0tdbW_aUXqZH96rF1XMXhUS_asV5XPA_c_c?url=https%3A%2F%2Fwww.rucedozadu.cz%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Petal Picks</h4>
+                <p>Gentle, independent reviews for beauty, style, home and wellness. Made for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Beauty &amp; Skin</a>
+                <a href="../index.html#cats-sec">Style &amp; Wardrobe</a>
+                <a href="../index.html#cats-sec">Home &amp; Comfort</a>
+                <a href="../index.html#cats-sec">Wellness &amp; Move</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Petal Picks. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

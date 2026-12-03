@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>North Sails: 30 Prozent Apparel, 10 Prozent One Design | Petal Picks</title>
+    <meta name="description" content="Zwei Zahlen, zwei Charaktere: „bis zu 30 %“ auf Kleidung ist eine Obergrenze, 10 % auf One Design Segel sind eine feste Rate. Was das für den Korb heißt.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --bg:#FFF6F9; --card:#fff; --ink:#3D2E44; --ink-soft:#6E5C72; --rose:#F27FB0; --rose-soft:#FFDCEA; --lav:#B49BE6; --lav-soft:#ECE6FF; --mint-soft:#DFF6EE; --peach-soft:#FFE9DC; --shadow:0 18px 40px rgba(186,140,180,.18); --t:all .3s cubic-bezier(.2,.8,.2,1); }
+        body { font-family:'Nunito',sans-serif; background:var(--bg); color:var(--ink); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Fredoka',sans-serif; font-weight:600; line-height:1.15; }
+        .container { max-width:1060px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:99; padding:14px 0; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; background:rgba(255,255,255,.78); backdrop-filter:blur(14px); border-radius:999px; padding:10px 12px 10px 24px; box-shadow:var(--shadow); }
+        .logo { font-family:'Fredoka',sans-serif; font-size:22px; font-weight:700; text-decoration:none; color:var(--ink); }
+        .logo span { color:var(--rose); }
+        .nav-links a { text-decoration:none; font-weight:700; font-size:14.5px; color:var(--ink-soft); padding:9px 16px; border-radius:999px; transition:var(--t); }
+        .nav-links a:hover { background:var(--rose-soft); color:var(--ink); }
+        .article { max-width:760px; margin:44px auto 0; }
+        .chip { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:13px; padding:7px 16px; border-radius:999px; background:var(--rose-soft); color:#b04d7c; margin-bottom:18px; }
+        .article h1 { font-size:44px; margin-bottom:24px; }
+        .article p { font-size:17px; color:var(--ink-soft); margin-bottom:20px; }
+        .article h2 { font-size:27px; margin:38px 0 14px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:9px; font-size:16px; }
+        .note { background:var(--lav-soft); border-radius:24px; padding:22px 26px; margin:28px 0; }
+        .note h4 { font-size:16px; margin-bottom:8px; color:#6a4db8; }
+        .note p { margin:0; font-size:15.5px; }
+        table { width:100%; border-collapse:separate; border-spacing:0; margin:26px 0; background:#fff; border-radius:20px; overflow:hidden; box-shadow:var(--shadow); }
+        th,td { padding:13px 16px; text-align:left; font-size:15px; }
+        th { background:var(--lav-soft); font-family:'Fredoka',sans-serif; font-weight:600; color:#5f45a0; }
+        td { border-top:1px solid #F1E9F3; }
+        .verdict { background:linear-gradient(135deg,#FFE3EF,#E9E2FF); border-radius:28px; padding:30px 32px; margin:34px 0; text-align:center; }
+        .verdict h4 { font-family:'Fredoka',sans-serif; font-size:14px; letter-spacing:1px; text-transform:uppercase; color:#7a5cc4; margin-bottom:6px; }
+        .verdict .n { font-family:'Fredoka',sans-serif; font-size:48px; font-weight:700; color:var(--rose); }
+        .verdict p { margin:12px 0 0; font-size:16px; color:var(--ink); }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin:34px 0; }
+        .pros,.cons { border-radius:26px; padding:26px; }
+        .pros { background:var(--mint-soft); }
+        .cons { background:var(--peach-soft); }
+        .pros h3,.cons h3 { font-size:18px; margin-bottom:14px; }
+        .pros h3 { color:#2e7d63; } .cons h3 { color:#c26a3c; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:8px; }
+        .cta { background:#fff; border-radius:30px; padding:40px 32px; margin:44px 0; text-align:center; box-shadow:var(--shadow); }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--ink-soft); font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:16px; text-decoration:none; padding:16px 36px; border-radius:999px; background:var(--rose); color:#fff; box-shadow:0 12px 26px rgba(242,127,176,.4); transition:var(--t); }
+        .btn:hover { transform:translateY(-3px); }
+        .related { margin-top:52px; }
+        .related h2 { font-size:22px; margin-bottom:18px; }
+        .related a { display:block; background:#fff; border-radius:18px; padding:16px 22px; margin-bottom:12px; text-decoration:none; font-family:'Fredoka',sans-serif; font-weight:600; color:var(--ink); box-shadow:var(--shadow); transition:var(--t); }
+        .related a:hover { transform:translateX(5px); color:var(--rose); }
+        footer { padding:52px 0 30px; margin-top:20px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:30px; }
+        .foot-col h4 { font-size:16px; margin-bottom:14px; }
+        .foot-col p,.foot-col a { color:var(--ink-soft); font-size:14.5px; }
+        .foot-col a { display:block; text-decoration:none; margin-bottom:9px; transition:var(--t); }
+        .foot-col a:hover { color:var(--rose); }
+        .copyright { text-align:center; color:var(--ink-soft); font-size:13px; padding-top:20px; border-top:1px solid rgba(180,155,230,.25); }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Petal<span>&picks</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="chip">Sportswear</span>
+    <h1>North Sails: 30 Prozent Apparel, 10 Prozent One Design</h1>
+        <p>Auf der Startseite stehen zwei Angebote direkt untereinander. Das erste lautet bis zu 30 Prozent auf Apparel und Sailing Gear, das zweite 10 Prozent auf One Design Segel plus kostenlose Lieferung. Zwei Zahlen, zwei völlig verschiedene Charaktere — und wer sie gleich behandelt, rechnet sich den Einkauf schön. Die eine Zahl ist eine Obergrenze über hunderte Artikel, die andere eine feste Rate auf eine kleine Auswahl. Der Unterschied entscheidet, welcher Warenkorb am Ende wirklich günstiger ist.</p>
+        <h2>Warum nur eine Zahl „bis zu“ sagt</h2>
+        <p>„Bis zu 30 Prozent“ heißt: irgendwo im Sortiment sind 30 Prozent erreicht, und viele Artikel liegen darunter. „10 Prozent auf One Design Segel“ heißt: 10 Prozent, für alle Segel dieser Kategorie, ohne Ausnahme nach oben oder unten. Marketingtechnisch ist die erste Formulierung die stärkere, kaufmännisch ist die zweite die verlässlichere. Wenn du wissen willst, was eine Aktion dir bringt, schau nicht auf die große Zahl, sondern darauf, ob ein „bis zu“ davorsteht. Diese eine Regel erklärt fast jede Rabattseite im Netz.</p>
+        <h2>Die Hebel und was sie voraussetzen</h2>
+        <table>
+            <thead><tr><th>Hebel</th><th>Zahl</th><th>Voraussetzung</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Apparel</td><td>bis zu 30 %</td><td>Black-Friday-Aktion, gilt je Artikel unterschiedlich</td></tr>
+            <tr>
+            <td>Sailing Gear</td><td>bis zu 30 %</td><td>gleiche Aktion, andere Kollektion</td></tr>
+            <tr>
+            <td>One Design Segel</td><td>10 %, Lieferung frei</td><td>gilt für Segel dieser Kategorie, nicht für alle Segeltypen</td></tr>
+            <tr>
+            <td>Newsletter</td><td>10 % auf die nächste Apparel-Bestellung</td><td>Segel und North Actionsports Group sind ausgeschlossen</td></tr>
+            <tr>
+            <td>Mitgliedskonto</td><td>Mitgliederangebote, Deals und Events</td><td>nur nach Login sichtbar</td></tr>
+            <tr>
+            <td>Aktionsseiten</td><td>„Save across all of North“</td><td>Apparel, Sailing Gear und Segel in einer Aktion gebündelt</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/669bjYLzrSx3ZnoyH2Wj08aEvxVdr7QWoVH3o2tk1ig57o62JisuZF_a5vmrzNzliAVP8BY6dp0oFk_bU8dmojrJ42xVVJQne6_bGkLmkaRDA_c_c?url=https%3A%2F%2Fwww.northsails.com%2Fen-dach%2F" target="_blank" rel="sponsored nofollow noopener">Shop Northsails</a>.</p>
+        <h2>10 Prozent auf Segel sind die ehrlichere Zahl</h2>
+        <p>Ein Segel ist kein Modeprodukt, das nach der Saison im Regal liegt, und die Rabattlogik ist entsprechend anders: 10 Prozent plus kostenlose Lieferung sind bei einem hochpreisigen Segel in absoluten Zahlen mehr als 30 Prozent auf ein T-Shirt. Wer ohnehin ein One-Design-Segel braucht, findet hier die kalkulierbarste Position der ganzen Aktion, weil es keine Staffelung gibt. Wer nur „mal schauen“ will, sollte wissen, dass Segel in dieser Kategorie nicht nach Größe, sondern nach Klasse bestellt werden — die Angaben dazu stehen auf den jeweiligen Seiten, nicht in der Rabattzeile.</p>
+        <h2>Der Newsletter-Code ist kein Generalschlüssel</h2>
+        <p>Der Shop lockt mit 10 Prozent Rabatt auf die nächste Apparel-Bestellung, wenn man sich für den Newsletter anmeldet — und schließt im selben Satz Segel und Produkte der North Actionsports Group aus. Das ist eine klare Ansage: Der Code ist ein Kleidungscode. Wer ihn auf ein Segel anwenden will, wird scheitern, und wer ihn mit der laufenden Aktion kombinieren möchte, sollte das im Warenkorb prüfen statt anzunehmen. Der zweite, ebenso unsichtbare Hebel ist die Anmeldung: Mitglieder sehen Angebote, Deals und Events, die Gäste nicht zu Gesicht bekommen.</p>
+        <h2>Wintermode mit Segelwurzeln</h2>
+        <p>Die neue Saison läuft unter dem Titel „Winter Style with Sailing Roots“, und dahinter stehen zwei Linien. <strong>Archive</strong> ist die Herrenlinie: Wollmischungen, Vintage-Branding, Details aus der Segelgarderobe. <strong>Ocean Outdoor</strong> ist die Damenlinie: kräftige Texturen, Cocooning-Schnitte, erdige Wintertöne. Beide gehören in die Kategorie „Stadt-zu-Küste“, also Kleidung, die nach Hafen aussieht, ohne für die Regatta gebaut zu sein. Wer Funktionskleidung für echte Bedingungen sucht, sollte stattdessen im Sailing Gear stöbern — dort greift dieselbe 30-Prozent-Aktion, aber auf Ausrüstung statt auf Mode.</p>
+        <h2>Die Segelkompetenz als Hintergrund</h2>
+        <p>Der Shop führt unter „Featured Stories“ eine Meldung, die den Anspruch der Marke belegt: Tom Laperche hat die 13. Route du Rhum gewonnen, auf seinem ersten Versuch, mit der 32-Meter-Trimaran SVR Lazartigue, nach 6 Tagen, 13 Stunden, 27 Minuten und 40 Sekunden auf der Uhr. Solche Ergebnisse sind kein Kaufargument für eine Winterjacke, aber sie erklären, warum die Marke überhaupt Kleidung verkauft, die nach Segeln aussieht: Die Kleidung erbt die Glaubwürdigkeit der Segel. Wer die Serie „Wings & Waves“ verfolgt, findet dort die zweite Staffel — Hintergrundmaterial, das nichts rabattiert, aber die Marke einordnet.</p>
+        <h2>Was „Save across all of North“ zusammenfasst</h2>
+        <p>Über den zwei Rabattzeilen steht eine Formel, die den Aufbau des Shops in drei Worten erklärt: Apparel, Sailing Gear, One Design Sails. Eine Aktion, drei Produktwelten, drei verschiedene Prozentlogiken. Wer das einmal verstanden hat, kann jede Unterseite einordnen, ohne sie zu öffnen — und erkennt sofort, dass ein Klick auf „Shop Black Friday“ in eine andere Preiswelt führt als ein Klick auf „Discover Sails“. Genau diese Trennung ist der Grund, warum sich ein gemeinsamer Warenkorb selten so verhält, wie man es beim Anblick des Banners erwartet.</p>
+        <h2>Kleidung nach Anlass, nicht nach Rabatt</h2>
+        <p>Der Shop beschreibt die neue Mode selbst mit „city-to-coast style“, also Kleidung für den Weg zwischen Stadt und Küste. Das ist die nützlichste Einordnung, die man beim Kauf mitnehmen kann: Wenn du eine Jacke für den Arbeitsweg und das Wochenende am Wasser suchst, passt Archive oder Ocean Outdoor und die 30 Prozent sind ein echter Vorteil. Wenn du eine Jacke für Regen, Gischt und acht Stunden auf dem Vorschiff suchst, ist die Modepositionierung die falsche Spur, und du gehörst ins Sailing Gear — dort gelten dieselben bis zu 30 Prozent, aber auf Ausrüstung, die dafür gebaut ist.</p>
+        <h2>Sechs Prüfungen vor dem Kauf</h2>
+        <ul>
+            <li>Lies bei Kleidung das „bis zu“ mit: Der Rabatt gilt pro Artikel, nicht pauschal.</li>
+            <li>Rechne Segel mit 10 Prozent und freier Lieferung, nicht mit den 30 Prozent der Kleidung.</li>
+            <li>Setze den Newsletter-Code ausschließlich auf Apparel ein, nie auf Segel.</li>
+            <li>Prüfe im Warenkorb, ob Code und Aktion sich überhaupt kombinieren lassen.</li>
+            <li>Logge dich ein, bevor du Preise vergleichst, damit Mitgliederangebote sichtbar werden.</li>
+            <li>Trenne Mode von Ausrüstung: Archive und Ocean Outdoor sind Wintermode, Sailing Gear ist Funktion.</li>
+        </ul>
+        <blockquote><p>Wer die große Zahl liest und die kleine Bedingung überliest, kauft am Ende den Artikel, der am wenigsten reduziert ist.</p></blockquote>
+        <h2>Der Warenkorb in der richtigen Reihenfolge</h2>
+        <p>Entscheide zuerst, ob du Kleidung oder Segel brauchst, und behandle die beiden als getrennte Bestellungen. Bei Kleidung: Artikel prüfen, Newsletter-Code nur wenn er sich verträgt, und die neue Linie nur dann, wenn du wirklich eine Jacke für die Stadt brauchst. Bei Segeln: feste 10 Prozent plus freie Lieferung einkalkulieren und die Klassifizierung auf der Produktseite lesen, bevor du bestellst. Und wenn beides ansteht, bestelle zweimal — zwei Rechnungen mit je einer klaren Rabattlogik sind billiger als eine Rechnung, in der ein Code auf die falsche Hälfte des Sortiments trifft.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/669bjYLzrSx3ZnoyH2Wj08aEvxVdr7QWoVH3o2tk1ig57o62JisuZF_a5vmrzNzliAVP8BY6dp0oFk_bU8dmojrJ42xVVJQne6_bGkLmkaRDA_c_c?url=https%3A%2F%2Fwww.northsails.com%2Fen-dach%2F" target="_blank" rel="sponsored nofollow noopener">Zum Shop</a></p>
+        </div>
+        <p>Rabatte, Ausschlüsse und Lieferbedingungen sind Angaben der Aktionsseiten und können sich ändern. Prüfe die Bedingungen im Warenkorb, bevor du bestellst.</p>
+        <p style="font-size:13px;color:#888;">Northsails 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/669bjYLzrSx3ZnoyH2Wj08aEvxVdr7QWoVH3o2tk1ig57o62JisuZF_a5vmrzNzliAVP8BY6dp0oFk_bU8dmojrJ42xVVJQne6_bGkLmkaRDA_c_c?url=https%3A%2F%2Fwww.northsails.com%2Fen-dach%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Petal Picks</h4>
+                <p>Gentle, independent reviews for beauty, style, home and wellness. Made for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Beauty &amp; Skin</a>
+                <a href="../index.html#cats-sec">Style &amp; Wardrobe</a>
+                <a href="../index.html#cats-sec">Home &amp; Comfort</a>
+                <a href="../index.html#cats-sec">Wellness &amp; Move</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Petal Picks. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flowpay: jak poznat, jestli vám provozní kapitál sedne | Petal Picks</title>
+    <meta name="description" content="Co si v nabídce financování přečíst, jaká data mít připravená a které otázky rozhodnou dřív než podpis smlouvy. Praktický postup krok za krokem.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --bg:#FFF6F9; --card:#fff; --ink:#3D2E44; --ink-soft:#6E5C72; --rose:#F27FB0; --rose-soft:#FFDCEA; --lav:#B49BE6; --lav-soft:#ECE6FF; --mint-soft:#DFF6EE; --peach-soft:#FFE9DC; --shadow:0 18px 40px rgba(186,140,180,.18); --t:all .3s cubic-bezier(.2,.8,.2,1); }
+        body { font-family:'Nunito',sans-serif; background:var(--bg); color:var(--ink); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Fredoka',sans-serif; font-weight:600; line-height:1.15; }
+        .container { max-width:1060px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:99; padding:14px 0; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; background:rgba(255,255,255,.78); backdrop-filter:blur(14px); border-radius:999px; padding:10px 12px 10px 24px; box-shadow:var(--shadow); }
+        .logo { font-family:'Fredoka',sans-serif; font-size:22px; font-weight:700; text-decoration:none; color:var(--ink); }
+        .logo span { color:var(--rose); }
+        .nav-links a { text-decoration:none; font-weight:700; font-size:14.5px; color:var(--ink-soft); padding:9px 16px; border-radius:999px; transition:var(--t); }
+        .nav-links a:hover { background:var(--rose-soft); color:var(--ink); }
+        .article { max-width:760px; margin:44px auto 0; }
+        .chip { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:13px; padding:7px 16px; border-radius:999px; background:var(--rose-soft); color:#b04d7c; margin-bottom:18px; }
+        .article h1 { font-size:44px; margin-bottom:24px; }
+        .article p { font-size:17px; color:var(--ink-soft); margin-bottom:20px; }
+        .article h2 { font-size:27px; margin:38px 0 14px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:9px; font-size:16px; }
+        .note { background:var(--lav-soft); border-radius:24px; padding:22px 26px; margin:28px 0; }
+        .note h4 { font-size:16px; margin-bottom:8px; color:#6a4db8; }
+        .note p { margin:0; font-size:15.5px; }
+        table { width:100%; border-collapse:separate; border-spacing:0; margin:26px 0; background:#fff; border-radius:20px; overflow:hidden; box-shadow:var(--shadow); }
+        th,td { padding:13px 16px; text-align:left; font-size:15px; }
+        th { background:var(--lav-soft); font-family:'Fredoka',sans-serif; font-weight:600; color:#5f45a0; }
+        td { border-top:1px solid #F1E9F3; }
+        .verdict { background:linear-gradient(135deg,#FFE3EF,#E9E2FF); border-radius:28px; padding:30px 32px; margin:34px 0; text-align:center; }
+        .verdict h4 { font-family:'Fredoka',sans-serif; font-size:14px; letter-spacing:1px; text-transform:uppercase; color:#7a5cc4; margin-bottom:6px; }
+        .verdict .n { font-family:'Fredoka',sans-serif; font-size:48px; font-weight:700; color:var(--rose); }
+        .verdict p { margin:12px 0 0; font-size:16px; color:var(--ink); }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin:34px 0; }
+        .pros,.cons { border-radius:26px; padding:26px; }
+        .pros { background:var(--mint-soft); }
+        .cons { background:var(--peach-soft); }
+        .pros h3,.cons h3 { font-size:18px; margin-bottom:14px; }
+        .pros h3 { color:#2e7d63; } .cons h3 { color:#c26a3c; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:8px; }
+        .cta { background:#fff; border-radius:30px; padding:40px 32px; margin:44px 0; text-align:center; box-shadow:var(--shadow); }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--ink-soft); font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:16px; text-decoration:none; padding:16px 36px; border-radius:999px; background:var(--rose); color:#fff; box-shadow:0 12px 26px rgba(242,127,176,.4); transition:var(--t); }
+        .btn:hover { transform:translateY(-3px); }
+        .related { margin-top:52px; }
+        .related h2 { font-size:22px; margin-bottom:18px; }
+        .related a { display:block; background:#fff; border-radius:18px; padding:16px 22px; margin-bottom:12px; text-decoration:none; font-family:'Fredoka',sans-serif; font-weight:600; color:var(--ink); box-shadow:var(--shadow); transition:var(--t); }
+        .related a:hover { transform:translateX(5px); color:var(--rose); }
+        footer { padding:52px 0 30px; margin-top:20px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:30px; }
+        .foot-col h4 { font-size:16px; margin-bottom:14px; }
+        .foot-col p,.foot-col a { color:var(--ink-soft); font-size:14.5px; }
+        .foot-col a { display:block; text-decoration:none; margin-bottom:9px; transition:var(--t); }
+        .foot-col a:hover { color:var(--rose); }
+        .copyright { text-align:center; color:var(--ink-soft); font-size:13px; padding-top:20px; border-top:1px solid rgba(180,155,230,.25); }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Petal<span>&picks</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="chip">Lifestyle</span>
+    <h1>Flowpay: jak poznat, jestli vám provozní kapitál sedne</h1>
+        <p>Nejdřív čísla, potom nabídka. Než se zaregistrujete u poskytovatele provozního kapitálu, potřebujete vědět tři věci: kolik peněz chybí, na jak dlouho a z čeho je vrátíte. Flowpay na stránce slibuje „lepší způsob financování“ a nabídku postavenou na datech o vaší firmě. Směr je to rozumný, ale kvalitu nabídky nepoznáte podle toho, jak rychle přiletí – poznáte ji podle toho, jak podrobně je rozepsaná.</p>
+        <h2>Když chybí peníze na provoz, ne na růst</h2>
+        <p>V citacích na stránce se objevují dva typické případy: klient, který financováním pokrývá provozní výdaje v zimní mimosezóně, a druhý, který platí kontejnerové dodávky materiálu. Oba řeší totéž – časový nesoulad mezi výdajem a příjmem. To je přesně situace, kdy krátkodobý kapitál pomůže. Nákup stroje, který se splácí pět let, nebo krytí ztráty, která se bude opakovat každý měsíc, tím ale nevyřešíte; jen odsunete rozhodnutí o něco dál.</p>
+        <h2>Co musí být v nabídce vidět</h2>
+        <p>Stránka zmiňuje personalizovanou nabídku s úplným rozpisem splátek. Právě ten rozpis je dokument, který rozhoduje. Když v něm chybí jediná z položek v tabulce níže, požádejte o doplnění – ne o přibližnou verzi po telefonu.</p>
+        <table>
+            <thead><tr><th>Co porovnat</th><th>Proč to rozhoduje</th><th>Kde to hledat</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Celková zaplacená částka</td><td>Úrok a poplatky se snadno schovají do delšího splácení</td><td>Součet všech splátek, ne jen uváděná sazba</td></tr>
+            <tr>
+            <td>Délka splácení</td><td>Kratší doba znamená vyšší měsíční zátěž</td><td>Rozpis splátek po měsících</td></tr>
+            <tr>
+            <td>Vázanost na obrat</td><td>Pevná splátka v slabém měsíci bolí nejvíc</td><td>Podmínky čerpání a splácení</td></tr>
+            <tr>
+            <td>Rychlost peněz</td><td>Kapitál, který dorazí po sezóně, je drahý</td><td>Harmonogram čerpání</td></tr>
+            <tr>
+            <td>Poplatky mimo splátku</td><td>Zpracování, předčasné splacení, změny</td><td>Ceník a smluvní dokumentace</td></tr>
+            <tr>
+            <td>Scénář výpadku</td><td>Sankce, nebo odklad splátek</td><td>Smluvní podmínky</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/6ac1GDuUFul3OGdM1XNczrg0iBBwj56WhfwYCpiNQGc9uCVZYU2dtphsJ7_amMo0NtrH_aT2aHmwHmve_b5VCUUm7EE4TpDQNqiVQKKH207oQ_c_c?url=https%3A%2F%2Fwww.flowpay.io%2Fcz" target="_blank" rel="sponsored nofollow noopener">Shop Flowpay</a>.</p>
+        <p>Tabulka není o tom, co je drahé. Je o tom, co se dá spočítat. Poskytovatel, který odmítne dodat součet všech splátek písemně, vám nešetří čas, ale informace.</p>
+        <h2>Data, podle kterých se rozhoduje</h2>
+        <p>V jedné z citací klient oceňuje, že firma byla posouzena podle aktuálních dat, a ne podle daňových přiznání z doby, kdy se trh choval jinak. To je věcný argument: čím čerstvější data máte, tím méně se nabídka opírá o odhady. Připravte si obraty po měsících, marži podle skupin zboží, stav pohledávek a zásob a hlavně křivku sezónnosti. Kdo umí popsat, kdy mu peníze přitékají a kdy odtékají, dostane nabídku, která odpovídá realitě.</p>
+        <h2>Registrace v minutách, rozhodnutí v hlavě</h2>
+        <p>Založení účtu je otázka minut a nabídka má být hotová obratem – stránka to tak popisuje. Rychlost je příjemná, ale nesmí zkrátit vaše ověřování. Před podpisem si přečtěte, co se stane, když se příjmy propadnou, jestli lze splatit dřív a bez penalizace a jestli je financování zajištěné. Tři otázky a tři písemné odpovědi vám dají lepší přehled než jakákoli recenze.</p>
+        <h2>Šest položek, které si nachystejte</h2>
+        <ul>
+            <li>Obrat po měsících za poslední rok, ne jen za kalendářní rok.</li>
+            <li>Marže podle skupin zboží – průměr přes celý sortiment zkresluje.</li>
+            <li>Pohledávky: kdo dluží, kolik a jak dlouho po splatnosti.</li>
+            <li>Zásoby: kolik peněz leží ve skladu před sezónou.</li>
+            <li>Sezónní křivka: které měsíce jsou slabé a proč.</li>
+            <li>Fixní náklady, které běží i v nejhorším měsíci roku.</li>
+        </ul>
+        <p>Projděte si seznam ještě před registrací. Ušetříte tím kolo dotazů a hlavně zjistíte, jestli o své firmě vůbec máte čísla, která poskytovatel bude chtít vidět.</p>
+        <h2>Jak číst splátkový kalendář</h2>
+        <p>Rozpis splátek říká víc než sazba. Podívejte se, jestli jsou splátky stejně vysoké, nebo se v průběhu mění, jestli první platba přichází hned po čerpání a jestli poslední splátka nepřináší dorovnání. Právě na konci kalendáře se obvykle schová rozdíl mezi tím, co jste slyšeli, a tím, co skutečně zaplatíte. Vytiskněte si ho a porovnejte s nabídkou jiného poskytovatele řádek po řádku, ne jednou částkou.</p>
+        <h2>Srovnání s bankou</h2>
+        <p>Bankovní úvěr bývá levnější, ale posuzuje se podle historie a zajištění; alternativa postavená na datech o provozu má jinou logiku i jiné tempo. V praxi to znamená, že se nevyplatí ptát se jen „kolik to stojí“, ale „jak rychle peníze potřebuji a co za tu rychlost zaplatím“. Pro sezónní výdaj, který se vrací za dva měsíce, bývá rychlost rozhodující; pro investici do vybavení naopak hraje roli cena a délka splácení.</p>
+        <h2>Kolik si vzít, aby to nebolelo</h2>
+        <p>Výše čerpání se počítá od nejslabšího měsíce, ne od nejsilnějšího. Když si vezmete částku podle dobrého kvartálu, budete v tom špatném splácet z rezervy – a rezerva je přesně to, co jste si chtěli nechat. Praktické pravidlo zní: čerpejte tolik, aby splátka v nejslabším měsíci zůstala nižší než volný peněžní tok, který v něm běžně zbývá.</p>
+        <p>Druhé pravidlo se týká délky. Kratší splácení je levnější, ale křehčí: jeden pozdě zaplacený odběratel dokáže rozložit celý plán. Delší splácení stojí víc, ale dává prostor. Rozhodujte se podle toho, jak spolehlivě umíte odhadnout příjmy na tři měsíce dopředu – ne podle toho, jak rychle chcete mít dluh z krku.</p>
+        <p>Třetí pravidlo: rezervu si nechte. Kapitál, po kterém na účtu nezůstane ani koruna, je nejdražší varianta, protože první nečekaný výdaj vás pošle zpátky k další žádosti – a tentokrát v horší pozici, s delší historií a menším manévrovacím prostorem.</p>
+        <h2>Tři chyby, které se opakují</h2>
+        <p>První: krátkodobá půjčka použitá na investici. Druhá: rozhodnutí podle měsíční splátky bez součtu za celou dobu. Třetí: podpis bez scénáře, co dělat, když přijde slabý kvartál. Ani jedna z těch chyb není o poskytovateli, všechny tři jsou o přípravě.</p>
+        <h2>Kdy je lepší říct ne</h2>
+        <p>Financování má smysl tam, kde dokážete spočítat návratnost. Když peníze pokryjí sezónní výdaj a v sezóně se vrátí, je to nástroj. Když jen posouvají dluh do dalšího měsíce, je to past s hezkým rozhraním. Platí i opak: pokud je marže taková, že splátku zaplatí jen mimořádně dobrý měsíc, je špatné zadání – ať už nabídku dostanete od kohokoli.</p>
+        <blockquote><p>Nejlepší nabídka není nejrychlejší. Je to ta, které rozumíte do poslední položky.</p></blockquote>
+        <h2>Než odešlete žádost</h2>
+        <p>Sepište tři čísla: kolik potřebujete, na kolik měsíců a kolik nejvýš jste schopni zaplatit v nejslabším měsíci. Tím získáte filtr, který platí u každého poskytovatele na trhu. Nabídku na stránce si pak přečtěte jako celek – rozpis splátek, poplatky, podmínky, scénáře. A pokud něčemu nerozumíte, ptejte se před registrací, protože u financování je rozdíl mezi dotazem a podpisem celý rozdíl.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/6ac1GDuUFul3OGdM1XNczrg0iBBwj56WhfwYCpiNQGc9uCVZYU2dtphsJ7_amMo0NtrH_aT2aHmwHmve_b5VCUUm7EE4TpDQNqiVQKKH207oQ_c_c?url=https%3A%2F%2Fwww.flowpay.io%2Fcz" target="_blank" rel="sponsored nofollow noopener">Prohlédnout Flowpay</a></p>
+        </div>
+        <p>Podmínky a ceny se mění, proto si aktuální nabídku i smluvní dokumentaci ověřte přímo na stránce.</p>
+        <p style="font-size:13px;color:#888;">Flowpay 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/6ac1GDuUFul3OGdM1XNczrg0iBBwj56WhfwYCpiNQGc9uCVZYU2dtphsJ7_amMo0NtrH_aT2aHmwHmve_b5VCUUm7EE4TpDQNqiVQKKH207oQ_c_c?url=https%3A%2F%2Fwww.flowpay.io%2Fcz" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Petal Picks</h4>
+                <p>Gentle, independent reviews for beauty, style, home and wellness. Made for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Beauty &amp; Skin</a>
+                <a href="../index.html#cats-sec">Style &amp; Wardrobe</a>
+                <a href="../index.html#cats-sec">Home &amp; Comfort</a>
+                <a href="../index.html#cats-sec">Wellness &amp; Move</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Petal Picks. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

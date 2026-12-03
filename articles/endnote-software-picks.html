@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EndNote: six features, two very different buyers | Petal Picks</title>
+    <meta name="description" content="EndNote sells reference management to individuals, universities and government teams. Which of its six features to test first, and which buying route fits you.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --bg:#FFF6F9; --card:#fff; --ink:#3D2E44; --ink-soft:#6E5C72; --rose:#F27FB0; --rose-soft:#FFDCEA; --lav:#B49BE6; --lav-soft:#ECE6FF; --mint-soft:#DFF6EE; --peach-soft:#FFE9DC; --shadow:0 18px 40px rgba(186,140,180,.18); --t:all .3s cubic-bezier(.2,.8,.2,1); }
+        body { font-family:'Nunito',sans-serif; background:var(--bg); color:var(--ink); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Fredoka',sans-serif; font-weight:600; line-height:1.15; }
+        .container { max-width:1060px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:99; padding:14px 0; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; background:rgba(255,255,255,.78); backdrop-filter:blur(14px); border-radius:999px; padding:10px 12px 10px 24px; box-shadow:var(--shadow); }
+        .logo { font-family:'Fredoka',sans-serif; font-size:22px; font-weight:700; text-decoration:none; color:var(--ink); }
+        .logo span { color:var(--rose); }
+        .nav-links a { text-decoration:none; font-weight:700; font-size:14.5px; color:var(--ink-soft); padding:9px 16px; border-radius:999px; transition:var(--t); }
+        .nav-links a:hover { background:var(--rose-soft); color:var(--ink); }
+        .article { max-width:760px; margin:44px auto 0; }
+        .chip { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:13px; padding:7px 16px; border-radius:999px; background:var(--rose-soft); color:#b04d7c; margin-bottom:18px; }
+        .article h1 { font-size:44px; margin-bottom:24px; }
+        .article p { font-size:17px; color:var(--ink-soft); margin-bottom:20px; }
+        .article h2 { font-size:27px; margin:38px 0 14px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:9px; font-size:16px; }
+        .note { background:var(--lav-soft); border-radius:24px; padding:22px 26px; margin:28px 0; }
+        .note h4 { font-size:16px; margin-bottom:8px; color:#6a4db8; }
+        .note p { margin:0; font-size:15.5px; }
+        table { width:100%; border-collapse:separate; border-spacing:0; margin:26px 0; background:#fff; border-radius:20px; overflow:hidden; box-shadow:var(--shadow); }
+        th,td { padding:13px 16px; text-align:left; font-size:15px; }
+        th { background:var(--lav-soft); font-family:'Fredoka',sans-serif; font-weight:600; color:#5f45a0; }
+        td { border-top:1px solid #F1E9F3; }
+        .verdict { background:linear-gradient(135deg,#FFE3EF,#E9E2FF); border-radius:28px; padding:30px 32px; margin:34px 0; text-align:center; }
+        .verdict h4 { font-family:'Fredoka',sans-serif; font-size:14px; letter-spacing:1px; text-transform:uppercase; color:#7a5cc4; margin-bottom:6px; }
+        .verdict .n { font-family:'Fredoka',sans-serif; font-size:48px; font-weight:700; color:var(--rose); }
+        .verdict p { margin:12px 0 0; font-size:16px; color:var(--ink); }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin:34px 0; }
+        .pros,.cons { border-radius:26px; padding:26px; }
+        .pros { background:var(--mint-soft); }
+        .cons { background:var(--peach-soft); }
+        .pros h3,.cons h3 { font-size:18px; margin-bottom:14px; }
+        .pros h3 { color:#2e7d63; } .cons h3 { color:#c26a3c; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:8px; }
+        .cta { background:#fff; border-radius:30px; padding:40px 32px; margin:44px 0; text-align:center; box-shadow:var(--shadow); }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--ink-soft); font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:16px; text-decoration:none; padding:16px 36px; border-radius:999px; background:var(--rose); color:#fff; box-shadow:0 12px 26px rgba(242,127,176,.4); transition:var(--t); }
+        .btn:hover { transform:translateY(-3px); }
+        .related { margin-top:52px; }
+        .related h2 { font-size:22px; margin-bottom:18px; }
+        .related a { display:block; background:#fff; border-radius:18px; padding:16px 22px; margin-bottom:12px; text-decoration:none; font-family:'Fredoka',sans-serif; font-weight:600; color:var(--ink); box-shadow:var(--shadow); transition:var(--t); }
+        .related a:hover { transform:translateX(5px); color:var(--rose); }
+        footer { padding:52px 0 30px; margin-top:20px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:30px; }
+        .foot-col h4 { font-size:16px; margin-bottom:14px; }
+        .foot-col p,.foot-col a { color:var(--ink-soft); font-size:14.5px; }
+        .foot-col a { display:block; text-decoration:none; margin-bottom:9px; transition:var(--t); }
+        .foot-col a:hover { color:var(--rose); }
+        .copyright { text-align:center; color:var(--ink-soft); font-size:13px; padding-top:20px; border-top:1px solid rgba(180,155,230,.25); }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Petal<span>&picks</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="chip">Software</span>
+    <h1>EndNote: six features, two very different buyers</h1>
+        <p>EndNote’s homepage makes a fork before it makes a pitch. Under the headline “Building ideas, one citation at a time” sit two clearly different audiences — Individuals on one side, Universities & Libraries and Organizations & Government on the other — and the six capabilities in the middle are the same for both. That structure is the most useful thing on the page, because it tells you the decision is not “which reference manager” so much as “which of two purchase routes am I on”. An individual researcher with 400 PDFs and a university library buying for 20,000 people need the same features and a completely different process, and this article takes them in that order.</p>
+        <h2>The six features, translated into problems</h2>
+        <p>Feature lists are written in the vendor’s language, so it helps to read each item as the problem it removes. <strong>One-Click Capture</strong> is the problem of re-typing a reference you already have. <strong>Smart Organization</strong> is the problem of a folder of PDFs named final_v3. <strong>Citation Styles</strong> is the problem of reformatting a bibliography for a journal that wants a different style at the last minute. <strong>Cloud Sync</strong> is the problem of two machines that disagree. <strong>Team Collaboration</strong> is the problem of co-authors editing the same library. <strong>Seamless Integration</strong> is the problem of the word processor and the reference manager not speaking. If four of those six are not your problem, you may not need a reference manager at all.</p>
+        <table>
+            <thead><tr><th>Feature</th><th>The problem it removes</th><th>Who feels it most</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>One-Click Capture</td><td>Re-keying references by hand</td><td>Anyone importing more than a dozen sources a week</td></tr>
+            <tr>
+            <td>Smart Organization</td><td>Unfindable PDFs and untagged libraries</td><td>Long projects with hundreds of sources</td></tr>
+            <tr>
+            <td>Citation Styles</td><td>Reformatting a bibliography per journal</td><td>Anyone submitting to more than one outlet</td></tr>
+            <tr>
+            <td>Cloud Sync</td><td>Two devices, two libraries</td><td>People who work across an office and a home machine</td></tr>
+            <tr>
+            <td>Team Collaboration</td><td>Co-authors overwriting each other</td><td>Supervisors, labs and multi-author papers</td></tr>
+            <tr>
+            <td>Seamless Integration</td><td>Copy-paste between tools</td><td>Anyone writing in Word or a similar editor</td></tr>
+            <tr>
+            <td>EndNote Fusion</td><td>Fragmented work across tools — check what it covers</td><td>Buyers deciding whether to wait or upgrade</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/1928Nib8e59eXtKXlIwjno_boPBrxfZDkFXX9LFbwhhfu39GWs_axou12lhczbfGj7Re8JX9AaFWPCZ8pQyV9pYFy3GHdAgXo4zgl2xKd_ajA_c_c?url=https%3A%2F%2Fwww.endnote.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Endnote</a>.</p>
+        <h2>If you are buying for yourself</h2>
+        <p>The individual route is a single decision made against your own workflow, and it should be made in a week rather than a month of reading. The test is narrow: capture ten references from the sources you actually use, organise them the way your next paper needs them, insert five citations into a document, change the citation style once, and open the library on a second device. Every one of those steps maps to a feature named on the page. What you are looking for is not whether each step works but where it snags, because the snag is what you will live with for the length of a thesis. A tool that saves ninety seconds per citation and costs four seconds of friction is worth having; the reverse is not.</p>
+        <h2>If you are buying for an institution</h2>
+        <p>The institutional sentence on the page is unusually plain: EndNote “enables academic institutions and libraries to provide students and faculty with a reference management solution that supports their research endeavors”. That is a description of a deployment, not a product, and it is why the route runs through a conversation with the sales team at endnote.sales@clarivate.com rather than a checkout button. The questions a library or a government research office has to ask are different in kind: how licences are counted, how access is authenticated, what happens at renewal, how support is routed, and whether the tool can be standardised across departments that already use something else.</p>
+        <h2>What “Fusion is here” means for timing</h2>
+        <p>“EndNote Fusion is here” sits at the top of the page as a release announcement, and its position matters more than its wording. A new release is the moment when a buyer’s question changes from “does this tool do the job” to “does this version do the job, and is the version I am being quoted the new one”. For an individual, that is a matter of confirming what you are downloading. For an institution, it is a matter of confirming what is in the licence being negotiated and what the upgrade path looks like from whatever is installed on staff machines today. Neither question is answered on the homepage, and both are worth asking before a renewal date rather than after.</p>
+        <h2>Citation styles are the retention feature</h2>
+        <p>Of the six, Citation Styles is the one that quietly decides whether a tool survives in use, because it is the feature that gets exercised at the worst possible moment — the day before submission, when the target journal changes its requirements. A reference manager that captures beautifully and formats painfully will be abandoned, and a library that formats correctly across the outlets its researchers actually submit to will be kept even if its interface is dull. When comparing, test with three real journal styles you use rather than with a demo style, and check what happens to an existing bibliography when you switch: the whole point is that switching should not mean rebuilding.</p>
+        <ul>
+            <li>Run the five-step test on your own sources before reading any comparison: capture, organise, cite, restyle, sync.</li>
+            <li>Check that the citation styles you actually submit under are supported, not just one demo style.</li>
+            <li>Test the second device early — sync problems surface slowly and hurt most mid-project.</li>
+            <li>Confirm which version you are buying while a new release is being announced.</li>
+            <li>For a team, ask how co-authors’ edits are reconciled before you standardise on it.</li>
+            <li>For an institution, get licence counting, authentication and renewal terms in writing from sales.</li>
+        </ul>
+        <blockquote><p>Reference managers are judged on the day before submission, not on the day of purchase.</p></blockquote>
+        <h2>What the page does not price</h2>
+        <p>The homepage states no price at all, which is a deliberate split: the individual path and the institutional path are quoted in different places and by different means, and the second one is a negotiation rather than a figure. That makes it worth arriving at the conversation with a number in mind — how many people, for how long, and what the cost of the current arrangement is, including the hours spent fixing bibliographies by hand. Without that, an institutional quote has nothing to be compared against except another quote, and the cheapest option wins by default.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/1928Nib8e59eXtKXlIwjno_boPBrxfZDkFXX9LFbwhhfu39GWs_axou12lhczbfGj7Re8JX9AaFWPCZ8pQyV9pYFy3GHdAgXo4zgl2xKd_ajA_c_c?url=https%3A%2F%2Fwww.endnote.com%2F" target="_blank" rel="sponsored nofollow noopener">Explore EndNote</a></p>
+        </div>
+        <p>The short version: individuals should test six features against one week of real work and buy on the snags, institutions should treat the purchase as a deployment and start with sales. Either way, confirm what the current release includes before you commit, because “Fusion is here” is an announcement about timing as much as about features.</p>
+        <p style="font-size:13px;color:#888;">Endnote 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/1928Nib8e59eXtKXlIwjno_boPBrxfZDkFXX9LFbwhhfu39GWs_axou12lhczbfGj7Re8JX9AaFWPCZ8pQyV9pYFy3GHdAgXo4zgl2xKd_ajA_c_c?url=https%3A%2F%2Fwww.endnote.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Petal Picks</h4>
+                <p>Gentle, independent reviews for beauty, style, home and wellness. Made for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Beauty &amp; Skin</a>
+                <a href="../index.html#cats-sec">Style &amp; Wardrobe</a>
+                <a href="../index.html#cats-sec">Home &amp; Comfort</a>
+                <a href="../index.html#cats-sec">Wellness &amp; Move</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Petal Picks. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

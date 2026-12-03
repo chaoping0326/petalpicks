@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bottle of Italy: sechs Flaschen, sechs Aufgaben | Petal Picks</title>
+    <meta name="description" content="Ein Weinkarton wird nach Rollen gepackt, nicht nach Regionen. Wie sechs Flaschen den Schwellenwert von 149 € füllen, ohne dass eine überflüssig ist.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --bg:#FFF6F9; --card:#fff; --ink:#3D2E44; --ink-soft:#6E5C72; --rose:#F27FB0; --rose-soft:#FFDCEA; --lav:#B49BE6; --lav-soft:#ECE6FF; --mint-soft:#DFF6EE; --peach-soft:#FFE9DC; --shadow:0 18px 40px rgba(186,140,180,.18); --t:all .3s cubic-bezier(.2,.8,.2,1); }
+        body { font-family:'Nunito',sans-serif; background:var(--bg); color:var(--ink); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Fredoka',sans-serif; font-weight:600; line-height:1.15; }
+        .container { max-width:1060px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:99; padding:14px 0; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; background:rgba(255,255,255,.78); backdrop-filter:blur(14px); border-radius:999px; padding:10px 12px 10px 24px; box-shadow:var(--shadow); }
+        .logo { font-family:'Fredoka',sans-serif; font-size:22px; font-weight:700; text-decoration:none; color:var(--ink); }
+        .logo span { color:var(--rose); }
+        .nav-links a { text-decoration:none; font-weight:700; font-size:14.5px; color:var(--ink-soft); padding:9px 16px; border-radius:999px; transition:var(--t); }
+        .nav-links a:hover { background:var(--rose-soft); color:var(--ink); }
+        .article { max-width:760px; margin:44px auto 0; }
+        .chip { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:13px; padding:7px 16px; border-radius:999px; background:var(--rose-soft); color:#b04d7c; margin-bottom:18px; }
+        .article h1 { font-size:44px; margin-bottom:24px; }
+        .article p { font-size:17px; color:var(--ink-soft); margin-bottom:20px; }
+        .article h2 { font-size:27px; margin:38px 0 14px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:9px; font-size:16px; }
+        .note { background:var(--lav-soft); border-radius:24px; padding:22px 26px; margin:28px 0; }
+        .note h4 { font-size:16px; margin-bottom:8px; color:#6a4db8; }
+        .note p { margin:0; font-size:15.5px; }
+        table { width:100%; border-collapse:separate; border-spacing:0; margin:26px 0; background:#fff; border-radius:20px; overflow:hidden; box-shadow:var(--shadow); }
+        th,td { padding:13px 16px; text-align:left; font-size:15px; }
+        th { background:var(--lav-soft); font-family:'Fredoka',sans-serif; font-weight:600; color:#5f45a0; }
+        td { border-top:1px solid #F1E9F3; }
+        .verdict { background:linear-gradient(135deg,#FFE3EF,#E9E2FF); border-radius:28px; padding:30px 32px; margin:34px 0; text-align:center; }
+        .verdict h4 { font-family:'Fredoka',sans-serif; font-size:14px; letter-spacing:1px; text-transform:uppercase; color:#7a5cc4; margin-bottom:6px; }
+        .verdict .n { font-family:'Fredoka',sans-serif; font-size:48px; font-weight:700; color:var(--rose); }
+        .verdict p { margin:12px 0 0; font-size:16px; color:var(--ink); }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin:34px 0; }
+        .pros,.cons { border-radius:26px; padding:26px; }
+        .pros { background:var(--mint-soft); }
+        .cons { background:var(--peach-soft); }
+        .pros h3,.cons h3 { font-size:18px; margin-bottom:14px; }
+        .pros h3 { color:#2e7d63; } .cons h3 { color:#c26a3c; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:8px; }
+        .cta { background:#fff; border-radius:30px; padding:40px 32px; margin:44px 0; text-align:center; box-shadow:var(--shadow); }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--ink-soft); font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:16px; text-decoration:none; padding:16px 36px; border-radius:999px; background:var(--rose); color:#fff; box-shadow:0 12px 26px rgba(242,127,176,.4); transition:var(--t); }
+        .btn:hover { transform:translateY(-3px); }
+        .related { margin-top:52px; }
+        .related h2 { font-size:22px; margin-bottom:18px; }
+        .related a { display:block; background:#fff; border-radius:18px; padding:16px 22px; margin-bottom:12px; text-decoration:none; font-family:'Fredoka',sans-serif; font-weight:600; color:var(--ink); box-shadow:var(--shadow); transition:var(--t); }
+        .related a:hover { transform:translateX(5px); color:var(--rose); }
+        footer { padding:52px 0 30px; margin-top:20px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:30px; }
+        .foot-col h4 { font-size:16px; margin-bottom:14px; }
+        .foot-col p,.foot-col a { color:var(--ink-soft); font-size:14.5px; }
+        .foot-col a { display:block; text-decoration:none; margin-bottom:9px; transition:var(--t); }
+        .foot-col a:hover { color:var(--rose); }
+        .copyright { text-align:center; color:var(--ink-soft); font-size:13px; padding-top:20px; border-top:1px solid rgba(180,155,230,.25); }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Petal<span>&picks</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="chip">Lifestyle</span>
+    <h1>Bottle of Italy: sechs Flaschen, sechs Aufgaben</h1>
+        <p>Ein Karton Wein wird selten schlecht, weil eine Flasche zu teuer war, sondern weil drei davon dieselbe Aufgabe hatten. Bei 25.000 Etiketten und Lieferung in 97 Länder ist die Auswahl kein Problem; das Problem ist die Zusammenstellung. Der brauchbare Weg führt deshalb nicht über die Appellation, sondern über sechs Rollen: ein Wein für den Dienstag, ein Wein für den Sonntag, eine Flasche mit Kohlensäure, eine süße Flasche, eine Flasche für Gäste und ein Öl, das den Karton schließt. Wer so packt, hat nie zwei Flaschen, die dasselbe können.</p>
+        <h2>Der Schwellenwert rechnet immer mit</h2>
+        <p>Für Lieferungen nach Deutschland gilt der Europaschwellwert: versandkostenfrei ab <strong>149 €</strong>. In Italien liegt er bei <strong>99 €</strong>. Darunter beginnen die Kosten bei <strong>6,90 €</strong> für Europa und <strong>5,90 €</strong> für Italien; für USA, Großbritannien und die Schweiz starten sie bei <strong>39,90 €</strong> und richten sich nach Flaschenzahl und Gewicht. Die Rechnung ist stumpf: ein Karton für 145 € ist teurer als einer für 149 €, und die fehlende Flasche ist fast immer die billigste im ganzen Karton.</p>
+        <h2>Rollen statt Regionen</h2>
+        <p>Die Tabelle ist der eigentliche Einkaufszettel. Sie sagt nicht, welche Region gut ist, sondern welche Aufgabe noch offen ist — und daran entscheidet sich, ob der Karton nach zwei Wochen leer ist oder nach zwei Jahren.</p>
+        <table>
+            <thead><tr><th>Rolle</th><th>Was sie leistet</th><th>Preisband</th><th>Wie viele</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Dienstag</td><td>Unkomplizierter Roter oder Weißer zum Essen</td><td>10 – 20 €</td><td>zwei Flaschen</td></tr>
+            <tr>
+            <td>Sonntag</td><td>Die eine Flasche, die man bewusst öffnet</td><td>20 – 50 €</td><td>eine Flasche</td></tr>
+            <tr>
+            <td>Aperitif</td><td>Prosecco di Valdobbiadene oder Franciacorta</td><td>10 – 50 €</td><td>eine Flasche</td></tr>
+            <tr>
+            <td>Süßes Ende</td><td>Dessertwein, der ein Glas bleibt und keine Flasche</td><td>20 – 50 €</td><td>eine Flasche</td></tr>
+            <tr>
+            <td>Gast</td><td>Eine Flasche, die man zeigen kann, ohne zu erklären</td><td>über 50 €</td><td>eine Flasche</td></tr>
+            <tr>
+            <td>Lücke</td><td>Olivenöl oder ein Feinkostartikel statt einer siebten Flasche</td><td>unter 20 €</td><td>ein Glas</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/9431o0ej49rrCsPMT45gJXCaVKlFRU8nuWzwwijy_aK7r_bcgHfQgf5toW17JYqO82B9ewxk_bR8Z0A2AYKPfn2aGkdjV9YXdZWXbZtB_bvcyA_c_c?url=https%3A%2F%2Fbottleofitaly.com%2Fde" target="_blank" rel="sponsored nofollow noopener">Shop Bottleofitaly</a>.</p>
+        <h2>25.000 Etiketten sind nicht gleich verteilt</h2>
+        <p>Die Zahl auf der Startseite täuscht ein wenig über die Struktur hinweg. Rotweine tragen mit über 7.800 Etiketten den größten Teil des Katalogs, Spirituosen liegen bei über 8.500, Weißweine bei rund 4.500, Schaumweine bei über 3.300. Für den Karton heißt das: Die breite Auswahl liegt im Roten und im Spirituosenregal, nicht in den Nischen. Wer einen Weißwein oder eine Flasche für den Aperitif sucht, sollte deshalb früher eine Entscheidung treffen, statt weiter zu blättern — die Auswahl wird dort nicht größer, nur die Zeit kürzer.</p>
+        <h2>Was eine Flasche kosten darf</h2>
+        <p>Der Shop filtert nach Preisen — unter 10 €, 10 bis 20 €, 20 bis 50 €, über 50 € — und führt zusätzlich eine Auswahl nach Preis-Leistung. Diesen Filter sollte man vor dem Regionsfilter ziehen, weil er die einzige Grenze setzt, die man wirklich kontrolliert. Vier Preisbänder, sechs Rollen: zwei Flaschen aus dem Mittelfeld tragen den Alltag, eine Flasche aus dem oberen Band trägt den Sonntag, und alles über 50 € bleibt bei einer einzigen Flasche pro Bestellung, sonst kippt der Karton in eine Sammlung.</p>
+        <h2>Der Bruch ist der Fehler, den man nicht sieht</h2>
+        <p>Glas ist das, was auf dem Weg kaputtgeht, und die Seite behandelt es ernster als alles andere. Der Versandkarton <strong>Bottle Guard</strong> ist so gebaut, dass die Flasche nicht an die Wand schlägt, jede Flasche bekommt ein Wachssiegel in wechselnder Farbe, und die Etiketten lagern im temperierten Lager. Die Sendungen sind versichert: bei Bruch oder Verlust wird kostenlos nachgeliefert, und die Sendungsverfolgung läuft vom Lager bis zur Tür. Das ist der Teil, der den Aufpreis gegenüber dem Supermarkt erklärt — nicht der Wein, sondern die Wahrscheinlichkeit, dass er heil ankommt.</p>
+        <h2>24 bis 48 Stunden, und was danach kommt</h2>
+        <p>Die Kommissionierung beginnt direkt nach dem Kauf; in den letzten 24 Monaten wurden über <strong>95 %</strong> der Bestellungen innerhalb von 24 bis 48 Stunden an den Spediteur übergeben. Danach zählt das Zielland, nicht der Shop. Für eine Bestellung mit Termin heißt das: in der ersten Wochenhälfte bestellen und eine Referenz wählen, die als verfügbar geführt wird, nicht eine, die gerade im Zulauf ist. Ein Geschenk bestellt man eine Woche vorher, nicht am Vortag.</p>
+        <h2>Fünf Prozent und zehn Prozent</h2>
+        <p>Zwei Rabatte sind echt und leicht zu übersehen. Der Newsletter gibt <strong>5 %</strong> auf die erste Bestellung ab 50 € Warenwert. Einige Partnerkantinen — Colosi, Giorgi, Distilleria Mazzetti — liegen zusätzlich rund <strong>10 %</strong> unter dem regulären Preis. Dazu kommt, dass die Preise automatisch nach Mehrwertsteuer und Verbrauchsteuer des Ziellandes berechnet werden, weshalb zwei Körbe mit gleichem Warenkorb unterschiedlich viel kosten können. Bezahlt wird per Karte, PayPal, Apple Pay, Google Pay, Amazon Pay, Überweisung oder Nachnahme.</p>
+        <h2>Was nicht in den ersten Karton gehört</h2>
+        <p>Die <strong>Mystery Box</strong> ist der Gegenentwurf zum geplanten Karton: Man überlässt die Auswahl dem Haus. Das ist vergnüglich, wenn keine Vorgabe existiert, und teuer, wenn eine existiert. Großformate und Sabrage-Zubehör gehören in die zweite Bestellung, weil sie eine Gelegenheit brauchen und keine Rolle im Alltag haben. Und die prämierten Etiketten — Vitae, Bibenda, Gambero Rosso, Veronelli, Wine Spectator oder Robert Parker — hebt man sich auf, bis man weiß, wie das Haus verschickt.</p>
+        <h2>Der erste Karton</h2>
+        <ul>
+            <li>Ziel landen und Sprache oben auf der Seite einstellen, bevor Sie Preise lesen.</li>
+            <li>Auf 149 € für Deutschland kommen und die Lücke mit Olivenöl schließen, nicht mit einer siebten Flasche.</li>
+            <li>Zwei Flaschen aus dem Band 10 bis 20 €, eine aus 20 bis 50 €, höchstens eine über 50 €.</li>
+            <li>Eine Flasche mit Kohlensäure und eine süße Flasche einplanen — sonst fehlt der Karton an zwei Abenden.</li>
+            <li>Die 5 % aus dem Newsletter ab 50 € mitnehmen und die rund 10 % der Partnerkantinen prüfen.</li>
+            <li>Für einen Termin in der Wochenmitte bestellen und die Verfügbarkeit der Referenz im Karton prüfen.</li>
+        </ul>
+        <h2>Der Karton, der zwei Wochen trägt</h2>
+        <p>Sechs Flaschen mit sechs Rollen sind am Ende billiger als acht Flaschen mit drei Rollen, weil keine davon stehen bleibt. Zwei Alltagsweine, ein Sonntagswein, eine Flasche Kohlensäure, eine süße Flasche und ein Öl: Das ist die Zusammenstellung, die den Schwellenwert erreicht, ohne dass eine einzige Position nur zum Auffüllen gekauft wurde. Und es ist die Zusammenstellung, an der man nach zwei Wochen ablesen kann, welche Rolle tatsächlich gefehlt hat.</p>
+        <blockquote><p>Der Schwellenwert ist eine Rechnung, kein Grund. Eine Flasche mehr, die keine Aufgabe hat, kostet immer mehr als 6,90 € Versand.</p></blockquote>
+        <h2>Kurzfassung</h2>
+        <p>Rollen zuerst, dann Preise, dann Regionen. Zwei Flaschen Alltag, eine Sonntagsflasche, eine Kohlensäure, eine süße Flasche, ein Öl zum Schließen — und die Bestellung landet bei 149 €, ohne dass etwas überflüssig ist. Versand bei 6,90 € nach Europa, 5,90 € in Italien, versichert und mit Nachverfolgung.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/9431o0ej49rrCsPMT45gJXCaVKlFRU8nuWzwwijy_aK7r_bcgHfQgf5toW17JYqO82B9ewxk_bR8Z0A2AYKPfn2aGkdjV9YXdZWXbZtB_bvcyA_c_c?url=https%3A%2F%2Fbottleofitaly.com%2Fde" target="_blank" rel="sponsored nofollow noopener">Zum Shop</a></p>
+        </div>
+        <p>Preise, Schwellenwerte und Lieferzeiten wurden beim Besuch des Shops gelesen. Sie hängen vom Zielland, der Mehrwertsteuer und den Verbrauchsteuern ab und können sich ändern, deshalb vor dem Bestellen die Summe im Warenkorb prüfen.</p>
+        <p style="font-size:13px;color:#888;">Bottleofitaly 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/9431o0ej49rrCsPMT45gJXCaVKlFRU8nuWzwwijy_aK7r_bcgHfQgf5toW17JYqO82B9ewxk_bR8Z0A2AYKPfn2aGkdjV9YXdZWXbZtB_bvcyA_c_c?url=https%3A%2F%2Fbottleofitaly.com%2Fde" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Petal Picks</h4>
+                <p>Gentle, independent reviews for beauty, style, home and wellness. Made for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Beauty &amp; Skin</a>
+                <a href="../index.html#cats-sec">Style &amp; Wardrobe</a>
+                <a href="../index.html#cats-sec">Home &amp; Comfort</a>
+                <a href="../index.html#cats-sec">Wellness &amp; Move</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Petal Picks. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

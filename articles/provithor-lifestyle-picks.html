@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Provithor: Growkits, Trüffel und Microdosing wählen | Petal Picks</title>
+    <meta name="description" content="Growkit, frische Trüffel, Sclerotia oder Microdosing: Wie die Produkte bei Provithor zusammenhängen, was sie kosten und was vor dem Kauf zu klären ist.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --bg:#FFF6F9; --card:#fff; --ink:#3D2E44; --ink-soft:#6E5C72; --rose:#F27FB0; --rose-soft:#FFDCEA; --lav:#B49BE6; --lav-soft:#ECE6FF; --mint-soft:#DFF6EE; --peach-soft:#FFE9DC; --shadow:0 18px 40px rgba(186,140,180,.18); --t:all .3s cubic-bezier(.2,.8,.2,1); }
+        body { font-family:'Nunito',sans-serif; background:var(--bg); color:var(--ink); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Fredoka',sans-serif; font-weight:600; line-height:1.15; }
+        .container { max-width:1060px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:99; padding:14px 0; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; background:rgba(255,255,255,.78); backdrop-filter:blur(14px); border-radius:999px; padding:10px 12px 10px 24px; box-shadow:var(--shadow); }
+        .logo { font-family:'Fredoka',sans-serif; font-size:22px; font-weight:700; text-decoration:none; color:var(--ink); }
+        .logo span { color:var(--rose); }
+        .nav-links a { text-decoration:none; font-weight:700; font-size:14.5px; color:var(--ink-soft); padding:9px 16px; border-radius:999px; transition:var(--t); }
+        .nav-links a:hover { background:var(--rose-soft); color:var(--ink); }
+        .article { max-width:760px; margin:44px auto 0; }
+        .chip { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:13px; padding:7px 16px; border-radius:999px; background:var(--rose-soft); color:#b04d7c; margin-bottom:18px; }
+        .article h1 { font-size:44px; margin-bottom:24px; }
+        .article p { font-size:17px; color:var(--ink-soft); margin-bottom:20px; }
+        .article h2 { font-size:27px; margin:38px 0 14px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:9px; font-size:16px; }
+        .note { background:var(--lav-soft); border-radius:24px; padding:22px 26px; margin:28px 0; }
+        .note h4 { font-size:16px; margin-bottom:8px; color:#6a4db8; }
+        .note p { margin:0; font-size:15.5px; }
+        table { width:100%; border-collapse:separate; border-spacing:0; margin:26px 0; background:#fff; border-radius:20px; overflow:hidden; box-shadow:var(--shadow); }
+        th,td { padding:13px 16px; text-align:left; font-size:15px; }
+        th { background:var(--lav-soft); font-family:'Fredoka',sans-serif; font-weight:600; color:#5f45a0; }
+        td { border-top:1px solid #F1E9F3; }
+        .verdict { background:linear-gradient(135deg,#FFE3EF,#E9E2FF); border-radius:28px; padding:30px 32px; margin:34px 0; text-align:center; }
+        .verdict h4 { font-family:'Fredoka',sans-serif; font-size:14px; letter-spacing:1px; text-transform:uppercase; color:#7a5cc4; margin-bottom:6px; }
+        .verdict .n { font-family:'Fredoka',sans-serif; font-size:48px; font-weight:700; color:var(--rose); }
+        .verdict p { margin:12px 0 0; font-size:16px; color:var(--ink); }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin:34px 0; }
+        .pros,.cons { border-radius:26px; padding:26px; }
+        .pros { background:var(--mint-soft); }
+        .cons { background:var(--peach-soft); }
+        .pros h3,.cons h3 { font-size:18px; margin-bottom:14px; }
+        .pros h3 { color:#2e7d63; } .cons h3 { color:#c26a3c; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:8px; }
+        .cta { background:#fff; border-radius:30px; padding:40px 32px; margin:44px 0; text-align:center; box-shadow:var(--shadow); }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--ink-soft); font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:16px; text-decoration:none; padding:16px 36px; border-radius:999px; background:var(--rose); color:#fff; box-shadow:0 12px 26px rgba(242,127,176,.4); transition:var(--t); }
+        .btn:hover { transform:translateY(-3px); }
+        .related { margin-top:52px; }
+        .related h2 { font-size:22px; margin-bottom:18px; }
+        .related a { display:block; background:#fff; border-radius:18px; padding:16px 22px; margin-bottom:12px; text-decoration:none; font-family:'Fredoka',sans-serif; font-weight:600; color:var(--ink); box-shadow:var(--shadow); transition:var(--t); }
+        .related a:hover { transform:translateX(5px); color:var(--rose); }
+        footer { padding:52px 0 30px; margin-top:20px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:30px; }
+        .foot-col h4 { font-size:16px; margin-bottom:14px; }
+        .foot-col p,.foot-col a { color:var(--ink-soft); font-size:14.5px; }
+        .foot-col a { display:block; text-decoration:none; margin-bottom:9px; transition:var(--t); }
+        .foot-col a:hover { color:var(--rose); }
+        .copyright { text-align:center; color:var(--ink-soft); font-size:13px; padding-top:20px; border-top:1px solid rgba(180,155,230,.25); }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Petal<span>&picks</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="chip">Lifestyle</span>
+    <h1>Provithor: Growkits, Trüffel und Microdosing wählen</h1>
+        <p>Wer bei Provithor zum ersten Mal bestellt, steht vor einer Auswahl, die keine Produktliste ist, sondern eine Zeitachse. Frische Trüffel sind in Tagen verbraucht, ein Growkit braucht Wochen, eine Harvest Box Monate, und Microdosing-Produkte werden in ganz anderen Mengen dosiert als alles andere im Shop. Wer diese vier Formen verwechselt, kauft das Richtige zum falschen Zeitpunkt — und das ist bei diesen Produkten teurer als bei fast allem anderen.</p>
+        <h2>Erst die Form, dann die Sorte</h2>
+        <p>Die erste Frage ist nicht, welche Sorte, sondern wie viel Zeit zwischen Bestellung und Verwendung liegt. Wer am Wochenende etwas vorhat, braucht kein Growkit, sondern frische Trüffel. Wer über Monate kleine Mengen testen will, braucht keine Harvest Box, sondern ein Microdosing-Produkt. Und wer den Anbau selbst kennenlernen will, kauft ein Kit, obwohl er es auch als fertiges Produkt bekommen könnte. Die Reihenfolge der Entscheidung sollte immer Form, Menge, Sorte sein.</p>
+        <table>
+            <thead><tr><th>Produkt</th><th>Preis</th><th>Zeit bis zur Nutzung</th><th>Für wen</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Fresh magic truffles</td><td>€8,95</td><td>sofort</td><td>Erster Test, kleine Menge, kurzfristige Planung</td></tr>
+            <tr>
+            <td>Magic Mushroom Grow Kit (Classic)</td><td>€24,95</td><td>mehrere Wochen</td><td>Wer den Anbau einmal selbst durchlaufen will</td></tr>
+            <tr>
+            <td>Magic Mushroom Grow Kit (recommended)</td><td>€24,95</td><td>mehrere Wochen</td><td>Dasselbe mit der Empfehlung des Shops</td></tr>
+            <tr>
+            <td>Magic Mushroom Mini Grow Kits</td><td>€49,95</td><td>mehrere Wochen</td><td>Wer mehrere Ansätze parallel laufen lassen will</td></tr>
+            <tr>
+            <td>Magical Sclerotium Harvest Box</td><td>€39,95</td><td>Monate</td><td>Wer langfristig ernten statt einmal konsumieren will</td></tr>
+            <tr>
+            <td>Microdosing XP – Psilol</td><td>€5,95</td><td>sofort</td><td>Sehr kleine, genau abzählbare Mengen</td></tr>
+            <tr>
+            <td>Mondo Microdose 10 x 1g</td><td>€13,95</td><td>sofort</td><td>Wer eine feste Portionierung sucht</td></tr>
+            <tr>
+            <td>Microdosing Starter Set</td><td>Preis auf der Produktseite</td><td>sofort</td><td>Der günstigste Einstieg in die Microdosing-Linie</td></tr>
+            <tr>
+            <td>Lion's Mane Extract</td><td>€29,95</td><td>sofort</td><td>Wer kein Psilocybin-Produkt sucht</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/5350Zk5zw412bOCyvuQ8fWaSpb_bIlpE3YAsZFSuv30Gsaxf1rzAcPKwu_acDwrP5sthBxRoFu0CiEFtuJuqW3Nj0ZBIsIuKP7oXcbogpSmQ_c_c?url=https%3A%2F%2Fprovithor.com" target="_blank" rel="sponsored nofollow noopener">Shop Provithor</a>.</p>
+        <p>Die Preisspanne ist eng: zwischen €5,95 und €49,95 liegt alles, was der Shop anbietet. Das macht die Entscheidung nicht leichter, sondern schwerer, weil der Preis kaum als Filter funktioniert. Der einzige sinnvolle Filter ist die Zeit, die man tatsächlich aufbringen will — und die Bereitschaft, sich vorher mit Wirkung, Dosierung und rechtlicher Lage im eigenen Land auseinanderzusetzen.</p>
+        <h2>Frische Trüffel: kurz haltbar, sofort einsatzbereit</h2>
+        <p>Frische Trüffel für €8,95 sind der günstigste Einstieg und der Artikel, bei dem die Zeit ab Lieferung eine Rolle spielt. Sie sind nicht dafür gedacht, wochenlang im Schrank zu liegen, und wer sie bestellt, sollte den Verbrauch schon geplant haben. Für einen ersten, vorsichtigen Kontakt mit sehr kleiner Menge sind sie die naheliegende Wahl: wenig Risiko im Geldbeutel, klare Portion, kein Anbauprojekt, das monatelang Platz braucht.</p>
+        <h2>Growkits: Wochen statt Stunden</h2>
+        <p>Die Growkits gibt es in drei Varianten: Classic und Recommended für jeweils €24,95 sowie die Mini Grow Kits für €49,95. Der Preisunterschied zwischen den beiden €24,95-Kits liegt nicht in der Menge, sondern in der Empfehlung des Shops — wer sich nicht einlesen will, nimmt die empfohlene Variante. Die Mini Kits sind dann sinnvoll, wenn man mehrere Durchläufe parallel starten will oder Erfahrung mit dem Ablauf hat. Für einen einzelnen ersten Versuch ist der Aufpreis auf €49,95 selten gerechtfertigt.</p>
+        <p>Wichtiger als das Kit ist der Platz. Ein Growkit braucht eine Ecke, in der Temperatur und Luftfeuchtigkeit einigermaßen stabil bleiben, und diese Ecke sollte niemandem im Haushalt im Weg sein. Wer keinen solchen Platz hat, sollte ehrlich zur fertigen Variante greifen, statt ein Kit zu kaufen und nach zwei Wochen aufzugeben. Der Shop formuliert das auf seiner eigenen Seite deutlich: Die eigene Gesundheit kommt zuerst — und zu dieser Reihenfolge gehört auch, die eigenen Möglichkeiten realistisch einzuschätzen.</p>
+        <h2>Sclerotia und Harvest Box: die Langzeitvariante</h2>
+        <p>Die Magical Sclerotium Harvest Box für €39,95 ist das Produkt mit dem längsten Zeithorizont. Sie ist für alle gedacht, die nicht einmal ernten, sondern über Monate immer wieder kleine Mengen entnehmen wollen. Wer dagegen kurzfristig etwas braucht, ist mit frischen Trüffeln für €8,95 deutlich besser bedient. Diese beiden Produkte werden am häufigsten verwechselt, obwohl sie gegensätzliche Erwartungen bedienen: das eine ist ein Vorrat, das andere ein Verbrauchsartikel.</p>
+        <h2>Microdosing: kleine Mengen, klare Regeln</h2>
+        <p>Die Microdosing-Linie ist preislich der günstigste Teil des Shops und inhaltlich der anspruchsvollste. Microdosing XP – Psilol kostet €5,95, das Mondo Microdose 10 x 1g €13,95, dazu kommt das Microdosing Starter Set, dessen Preis auf der Produktseite steht. Der Reiz liegt in der festen Portionierung: Man muss nicht abwiegen, sondern nimmt eine definierte Einheit. Genau deshalb braucht diese Kategorie die klarsten Regeln — feste Einnahmetage, keine Steigerung aus Gewohnheit, keine Kombination mit anderen Substanzen oder Medikamenten.</p>
+        <p>Der Shop stellt eine ganze Wissenssektion bereit, darunter einen Überblick über Studien zu Psilocybin. Das ist der Teil, den man vor dem Kauf lesen sollte, nicht danach. Wer Microdosing als Alltagslösung für Schlafprobleme, Konzentration oder Stimmung betrachtet, sollte den ersten Schritt mit einer Ärztin oder einem Arzt besprechen — nicht weil das Produkt besonders riskant wäre, sondern weil die Erwartung an das Produkt meist das eigentliche Problem ist.</p>
+        <h2>Lion's Mane: das Produkt ohne Psilocybin</h2>
+        <p>Das Lion's Mane Extract für €29,95 ist der Artikel, der am häufigsten falsch eingeordnet wird. Es ist kein psilocybinhaltiges Produkt und gehört nicht zur selben Kategorie wie Trüffel, Growkits oder Sclerotia. Es steht im Shop neben diesen Produkten, hat aber eine völlig andere Funktion und Zielgruppe. Wer eine psychedelische Erfahrung sucht, wird hier nicht fündig; wer pflanzliche Extrakte sucht, sollte es getrennt von der übrigen Bestellung betrachten.</p>
+        <h2>Versand, Zahlung und Diskretion</h2>
+        <p>Der Shop versendet seit 2019 diskret, akzeptiert Zahlung per Banküberweisung oder Kreditkarte, und die Preise enthalten die Steuer, während die Versandkosten an der Kasse berechnet werden. Für den ersten Kontakt ist das relevant: Eine Überweisung dauert länger als eine Karte, und wer kurzfristig frische Trüffel bestellt, sollte die Laufzeit einplanen. Bei einigen Sets zeigt der Shop zusätzlich einen durchgestrichenen Preis neben dem aktuellen — das ist ein laufender Rabatt, kein dauerhafter Listenpreis, und die Konditionen können sich ändern.</p>
+        <p>Die rechtliche Lage ist von Land zu Land unterschiedlich und ändert sich. Wer bestellt, sollte vorher klären, ob der Besitz und die Einfuhr der jeweiligen Produkte am eigenen Wohnort zulässig sind, und die Lieferung nicht als selbstverständlich behandeln. Der Shop liefert diskret, aber Diskretion ist keine rechtliche Freigabe. Diese Prüfung gehört vor die Bestellung, nicht danach.</p>
+        <h2>Was vor dem Kauf zu klären ist</h2>
+        <ul>
+            <li>Die rechtliche Lage am eigenen Wohnort, nicht die des Versandlandes.</li>
+            <li>Ob du in den nächsten Tagen oder in den nächsten Monaten konsumieren willst — das entscheidet zwischen Trüffeln und Growkit.</li>
+            <li>Ob du den Platz und die Geduld für einen Anbau über Wochen hast.</li>
+            <li>Ob du ein psilocybinhaltiges Produkt oder ein Extrakt wie Lion's Mane suchst.</li>
+            <li>Ob du Medikamente nimmst oder psychische Vorerkrankungen hast — dann zuerst mit einer Ärztin oder einem Arzt sprechen.</li>
+        </ul>
+        <blockquote><p>Bei diesen Produkten entscheidet nicht der Warenkorb, sondern der Kalender: Wer die Zeitachse falsch einschätzt, kauft am Bedarf vorbei.</p></blockquote>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/5350Zk5zw412bOCyvuQ8fWaSpb_bIlpE3YAsZFSuv30Gsaxf1rzAcPKwu_acDwrP5sthBxRoFu0CiEFtuJuqW3Nj0ZBIsIuKP7oXcbogpSmQ_c_c?url=https%3A%2F%2Fprovithor.com" target="_blank" rel="sponsored nofollow noopener">Zum Shop von Provithor</a></p>
+        </div>
+        <p>Bestimme zuerst die Form, dann die Menge, dann die Sorte: frische Trüffel für den kurzfristigen Test, ein Growkit für den Anbau, die Harvest Box für den Vorrat, die Microdosing-Linie für feste kleine Einheiten. Preise und Aktionen ändern sich, deshalb gilt der Preis auf der Produktseite; und die Frage nach der eigenen Gesundheit und der rechtlichen Lage sollte vor dem ersten Klick geklärt sein, nicht danach.</p>
+        <p style="font-size:13px;color:#888;">Provithor 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/5350Zk5zw412bOCyvuQ8fWaSpb_bIlpE3YAsZFSuv30Gsaxf1rzAcPKwu_acDwrP5sthBxRoFu0CiEFtuJuqW3Nj0ZBIsIuKP7oXcbogpSmQ_c_c?url=https%3A%2F%2Fprovithor.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Petal Picks</h4>
+                <p>Gentle, independent reviews for beauty, style, home and wellness. Made for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Beauty &amp; Skin</a>
+                <a href="../index.html#cats-sec">Style &amp; Wardrobe</a>
+                <a href="../index.html#cats-sec">Home &amp; Comfort</a>
+                <a href="../index.html#cats-sec">Wellness &amp; Move</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Petal Picks. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

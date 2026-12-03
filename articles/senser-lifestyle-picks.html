@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping a Cold-Weather Sale: What 30% Off Should and Should Not Buy | Petal Picks</title>
+    <meta name="description" content="A seasonal markdown rewards the wrong shopper by default. How to read a winter sale, judge composition, and pick the pieces that survive past February.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --bg:#FFF6F9; --card:#fff; --ink:#3D2E44; --ink-soft:#6E5C72; --rose:#F27FB0; --rose-soft:#FFDCEA; --lav:#B49BE6; --lav-soft:#ECE6FF; --mint-soft:#DFF6EE; --peach-soft:#FFE9DC; --shadow:0 18px 40px rgba(186,140,180,.18); --t:all .3s cubic-bezier(.2,.8,.2,1); }
+        body { font-family:'Nunito',sans-serif; background:var(--bg); color:var(--ink); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Fredoka',sans-serif; font-weight:600; line-height:1.15; }
+        .container { max-width:1060px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:99; padding:14px 0; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; background:rgba(255,255,255,.78); backdrop-filter:blur(14px); border-radius:999px; padding:10px 12px 10px 24px; box-shadow:var(--shadow); }
+        .logo { font-family:'Fredoka',sans-serif; font-size:22px; font-weight:700; text-decoration:none; color:var(--ink); }
+        .logo span { color:var(--rose); }
+        .nav-links a { text-decoration:none; font-weight:700; font-size:14.5px; color:var(--ink-soft); padding:9px 16px; border-radius:999px; transition:var(--t); }
+        .nav-links a:hover { background:var(--rose-soft); color:var(--ink); }
+        .article { max-width:760px; margin:44px auto 0; }
+        .chip { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:13px; padding:7px 16px; border-radius:999px; background:var(--rose-soft); color:#b04d7c; margin-bottom:18px; }
+        .article h1 { font-size:44px; margin-bottom:24px; }
+        .article p { font-size:17px; color:var(--ink-soft); margin-bottom:20px; }
+        .article h2 { font-size:27px; margin:38px 0 14px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:9px; font-size:16px; }
+        .note { background:var(--lav-soft); border-radius:24px; padding:22px 26px; margin:28px 0; }
+        .note h4 { font-size:16px; margin-bottom:8px; color:#6a4db8; }
+        .note p { margin:0; font-size:15.5px; }
+        table { width:100%; border-collapse:separate; border-spacing:0; margin:26px 0; background:#fff; border-radius:20px; overflow:hidden; box-shadow:var(--shadow); }
+        th,td { padding:13px 16px; text-align:left; font-size:15px; }
+        th { background:var(--lav-soft); font-family:'Fredoka',sans-serif; font-weight:600; color:#5f45a0; }
+        td { border-top:1px solid #F1E9F3; }
+        .verdict { background:linear-gradient(135deg,#FFE3EF,#E9E2FF); border-radius:28px; padding:30px 32px; margin:34px 0; text-align:center; }
+        .verdict h4 { font-family:'Fredoka',sans-serif; font-size:14px; letter-spacing:1px; text-transform:uppercase; color:#7a5cc4; margin-bottom:6px; }
+        .verdict .n { font-family:'Fredoka',sans-serif; font-size:48px; font-weight:700; color:var(--rose); }
+        .verdict p { margin:12px 0 0; font-size:16px; color:var(--ink); }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin:34px 0; }
+        .pros,.cons { border-radius:26px; padding:26px; }
+        .pros { background:var(--mint-soft); }
+        .cons { background:var(--peach-soft); }
+        .pros h3,.cons h3 { font-size:18px; margin-bottom:14px; }
+        .pros h3 { color:#2e7d63; } .cons h3 { color:#c26a3c; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:8px; }
+        .cta { background:#fff; border-radius:30px; padding:40px 32px; margin:44px 0; text-align:center; box-shadow:var(--shadow); }
+        .cta h3 { font-size:26px; margin-bottom:10px; }
+        .cta p { color:var(--ink-soft); font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Fredoka',sans-serif; font-weight:600; font-size:16px; text-decoration:none; padding:16px 36px; border-radius:999px; background:var(--rose); color:#fff; box-shadow:0 12px 26px rgba(242,127,176,.4); transition:var(--t); }
+        .btn:hover { transform:translateY(-3px); }
+        .related { margin-top:52px; }
+        .related h2 { font-size:22px; margin-bottom:18px; }
+        .related a { display:block; background:#fff; border-radius:18px; padding:16px 22px; margin-bottom:12px; text-decoration:none; font-family:'Fredoka',sans-serif; font-weight:600; color:var(--ink); box-shadow:var(--shadow); transition:var(--t); }
+        .related a:hover { transform:translateX(5px); color:var(--rose); }
+        footer { padding:52px 0 30px; margin-top:20px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; margin-bottom:30px; }
+        .foot-col h4 { font-size:16px; margin-bottom:14px; }
+        .foot-col p,.foot-col a { color:var(--ink-soft); font-size:14.5px; }
+        .foot-col a { display:block; text-decoration:none; margin-bottom:9px; transition:var(--t); }
+        .foot-col a:hover { color:var(--rose); }
+        .copyright { text-align:center; color:var(--ink-soft); font-size:13px; padding-top:20px; border-top:1px solid rgba(180,155,230,.25); }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Petal<span>&picks</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <span class="chip">Lifestyle</span>
+    <h1>Shopping a Cold-Weather Sale: What 30% Off Should and Should Not Buy</h1>
+        <p>Winter sales are the only markdowns where the discount and the weather pull in opposite directions. The reduction arrives when you finally need the coat, and it stays available long after the season that justified it has gone. Senser is currently framing its sale around cold-weather wardrobe pieces with up to 30% off, which is enough to change a decision but not enough to excuse a bad one. The useful questions are therefore not about the percentage but about the garment.</p>
+        <h2>A markdown is a statement about timing, not about quality</h2>
+        <p>Up to 30% off is a ceiling, never an average: one piece in the collection carries that number and the rest sit below it. Before you build a basket around the headline, sort the sale by the actual reduction and look at how many items sit near the top. A deep discount on an unusual colour or an extreme cut is usually the shop telling you something about demand, not generosity. The same reduction on a plain black knit means the season simply moved on, which is the kind of discount worth taking.</p>
+        <p>A seasonal markdown also tells you which sizes are left. A piece offered in a full run at 30% did not sell as expected; one offered in two sizes sold out and the leftovers are the tail of the curve. Neither is a reason to buy, but the first explains a fit that photographs differently from how it behaves, so read the size notes twice.</p>
+        <h2>Which cold-weather pieces actually earn their place</h2>
+        <table>
+            <thead><tr><th>Piece</th><th>How often it gets worn</th><th>What to check before buying</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Wool or wool-blend coat</td><td>Daily for four months</td><td>Fibre percentage, sewn-in lining</td></tr>
+            <tr>
+            <td>Mid-layer knit</td><td>Three seasons, indoors too</td><td>Pilling, shape after a wash</td></tr>
+            <tr>
+            <td>Outer shell or parka</td><td>Only in real cold or rain</td><td>Sealed seams, hood structure, cuff closure</td></tr>
+            <tr>
+            <td>Boots with a real sole</td><td>Daily on wet ground</td><td>Tread depth, re-proofable upper</td></tr>
+            <tr>
+            <td>Scarf, hat, gloves</td><td>Every single day</td><td>Not an afterthought in cheap fibre</td></tr>
+            <tr>
+            <td>Occasion coat</td><td>Twice a winter</td><td>Layers over what you wear</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/eed2g8bVIV0hxd8R5HYrFUGZUOFEe_a61be_a0PnZLkZR98tgPnXCIjPP712eTmT6RvhRK5_aFBnHk61hgi5er_bU7IdD9cVrDbDiUyXVIN0Zw_c_c?url=https%3A%2F%2Fwww.senser.net%2F" target="_blank" rel="sponsored nofollow noopener">Shop Senser</a>.</p>
+        <p>The middle rows are where a sale earns its keep. A coat and a pair of boots get worn more times before New Year than an occasion piece will in five, so a modest reduction on either is worth more than a dramatic one on something that hangs. If you only take one thing from this table, take the second column: <strong>cost per wear is a division you can do in your head</strong>, and it decides the purchase far more reliably than the tag does.</p>
+        <h2>Read the composition label before the styling</h2>
+        <p>In winter clothing the fibre list is the specification. Wool content below about half does not behave like wool — it will not hold warmth when damp and it will pill at the cuffs within a season. A coat whose shell is a synthetic blend can still be excellent if it is built for wind and rain, but it should be described that way and priced accordingly. Down needs a fill figure and a construction that keeps it from migrating into corners; without both, a puffer is a fashion item rather than a warm one. None of this is hidden: it is on the label, in the product copy, and usually in the care line at the bottom of the page.</p>
+        <p>Then look at the parts that are expensive to fix and cheap to specify. A sewn-in lining outlasts a tacked one, a two-way zip on a long coat is not a luxury, and lined pockets tell you how the interior was finished. Shoulder and armhole seams should lie flat; if they ripple on the hanger they will ripple on you.</p>
+        <h2>Five checks that replace a fitting room</h2>
+        <ul>
+            <li>Compare the measurements on the size chart with a coat you already own rather than with your body.</li>
+            <li>Check whether the sale price applies to the colour you want or only to the ones left in stock.</li>
+            <li>Confirm the return window and who pays for the return before you order two sizes.</li>
+            <li>Look at whether the piece is described as final sale, because that removes your only test.</li>
+            <li>Read the care instructions: anything that needs dry cleaning after every wear is a subscription, not a purchase.</li>
+            <li>Photograph the label when it arrives, so you can judge next season's equivalent against a real number.</li>
+        </ul>
+        <h2>The colour decision that outlives the discount</h2>
+        <p>Winter wardrobes are built from fewer pieces than summer ones, which makes colour a structural decision rather than a taste one. A camel, charcoal, navy or black coat works with everything you already own; a strong seasonal colour works with one outfit and needs a second coat to cover the rest. Deep discounts cluster on the second category, and that is not a coincidence. If you are buying your only winter coat this year, buy the boring colour at 15% rather than the interesting one at 30%, because the boring one will be worn four times as often.</p>
+        <h2>What to leave in the sale</h2>
+        <p>Leave anything you would not wear at full price in a different colour. Leave pieces that need an alteration you have not costed, because a discounted coat plus a sleeve shortening is often a full-price coat. Leave the third knit in the same weight, the boots you would not walk a kilometre in, and anything described as a trend piece — the phrase is a warning about lifespan, not a compliment.</p>
+        <blockquote><p>A winter sale is a test of whether you already knew what you needed. The discount only changes the price of a decision you should have made in October.</p></blockquote>
+        <h2>How to time the purchase</h2>
+        <p>Sale depth and size availability move in opposite directions, and the piece you want is usually the one that disappears first. If the item is a basic you will wear daily, buy when the reduction appears and stop watching; the extra ten per cent is not worth losing the size. If the item is optional, wait — seasonal sales deepen as the season ends, and the risk you carry is only that the decision is taken away from you, which for an optional purchase is no loss at all.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/eed2g8bVIV0hxd8R5HYrFUGZUOFEe_a61be_a0PnZLkZR98tgPnXCIjPP712eTmT6RvhRK5_aFBnHk61hgi5er_bU7IdD9cVrDbDiUyXVIN0Zw_c_c?url=https%3A%2F%2Fwww.senser.net%2F" target="_blank" rel="sponsored nofollow noopener">Shop the Senser sale</a></p>
+        </div>
+        <p>Senser presents the current promotion as up to 30% off across seasonal cold-weather favourites, and reductions, sizes and stock change as the collection sells through. Treat the percentage as a filter and the label as the specification; the price you see at checkout is the one that counts.</p>
+        <p style="font-size:13px;color:#888;">Senser 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/eed2g8bVIV0hxd8R5HYrFUGZUOFEe_a61be_a0PnZLkZR98tgPnXCIjPP712eTmT6RvhRK5_aFBnHk61hgi5er_bU7IdD9cVrDbDiUyXVIN0Zw_c_c?url=https%3A%2F%2Fwww.senser.net%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Petal Picks</h4>
+                <p>Gentle, independent reviews for beauty, style, home and wellness. Made for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Beauty &amp; Skin</a>
+                <a href="../index.html#cats-sec">Style &amp; Wardrobe</a>
+                <a href="../index.html#cats-sec">Home &amp; Comfort</a>
+                <a href="../index.html#cats-sec">Wellness &amp; Move</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Petal Picks. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>
